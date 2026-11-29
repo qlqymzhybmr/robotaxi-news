@@ -1,5 +1,70 @@
 [
   {
+    "date": "2026-11-29",
+    "items": [
+      {
+        "id": "2026-11-29-001",
+        "date": "2026-11-29",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：11月28日，荷兰RDW称FSD（监督版）4月获批以来未出现需监管介入的相关事件，Tesla须每月提交报告",
+        "summary_html": "<p>据荷兰 <b>BNR</b> 报道及 <b>@SawyerMerritt</b> 转述，荷兰车辆管理局 <b>RDW</b> 型式认证负责人 <b>Bernd van Nieuwenhoven</b> 在播客 <b>De Nationale Autoshow</b> 中表示，自 <b>4月初</b> 批准 <b>FSD（监督版）</b>（现更名 <b>Tesla Assisted Driving</b>）以来，<b>\"no relevant incidents\"</b> 被报告给 RDW、需要 RDW 介入；RDW 以 <b>\"almost real-time\"</b> 方式监测该系统，Tesla 还须 <b>每月</b> 正式提交报告。</p><p>该表述指的是严重到需要 RDW 采取行动的事件，RDW <b>未公布</b> 驾驶员接管次数等数据，也未更新里程数；此前 <b>6月</b> RDW 披露 <b>近40,000辆</b> Tesla 在获批后使用该系统行驶 <b>~2,400万公里</b>。欧盟 <b>TCMV</b> 将于 <b>12月15日</b> 会议「可能表决」是否把荷兰的批准扩展为全欧盟型式认证（11/28 已报）。</p>",
+        "source_name": "X @SawyerMerritt 2026-11-28",
+        "source_url": "https://x.com/SawyerMerritt/status/2126706906336989587",
+        "published_at": "2026-11-28",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-11-29-002",
+        "date": "2026-11-29",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：11月28日，马斯克称FSD v15将在1–2周内的小版本中加入在Reality View点选位置、车辆自动驶往（含选择车位）的功能",
+        "summary_html": "<p>据 Not a Tesla App，<b>11月28日</b> 马斯克在 X 回复已用 <b>FSD v15</b> 行驶 <b>1,000英里以上</b> 的车主 <b>@BLKMDL3</b> 时称，在 <b>Reality View</b> 中 <b>\"point at a spot on the screen … and have the car go there\"</b> 的功能将 <b>\"in a point release in a week or two\"</b> 推出；@SawyerMerritt 追问是否可借此精确选择停车位，马斯克回复 <b>\"Yeah\"</b>。</p><p>马斯克未说明具体版本号与适用硬件。FSD v15 于 <b>11月21日</b> 开始推送（11/22 已报），Tesla 称将随 <b>12月假日更新</b> 大范围推送。</p>",
+        "source_name": "Not a Tesla App 2026-11-28",
+        "source_url": "https://www.notateslaapp.com/news/5102/tesla-fsd-v15-to-get-point-to-drive-in-upcoming-update",
+        "published_at": "2026-11-28",
+        "rating": 1,
+        "lang": "en"
+      },
+      {
+        "id": "2026-11-29-003",
+        "date": "2026-11-29",
+        "company": "Momenta",
+        "company_slug": "momenta",
+        "group": "国内",
+        "sub_group": "国内智驾方案商",
+        "title": "Momenta：11月28日，工信部新闻宣传中心援引中汽协数据称Momenta 2026年前三季度城区NOA搭载量超63万辆，居行业第一",
+        "summary_html": "<p>据 TechWeb 等，<b>工业和信息化部新闻宣传中心</b> 援引 <b>中国汽车工业协会</b> 数据称，<b>2026年前三季度</b> Momenta <b>城区NOA搭载量超63万辆</b>，位居行业第一；同期国内城市 NOA 累计装载新车 <b>288.79万辆</b>，其中第三方供应商 <b>149.76万辆</b>，市占率超过 <b>50%</b>，<b>9月</b> 单月达 <b>57.9%</b>。另一份 <b>高工智能汽车研究院与《21世纪经济报道》</b> 榜单为 Momenta <b>63.22万辆</b>、华为 <b>46.50万辆</b>、小米 <b>28.67万辆</b>。</p><p>统计口径不一：按上险量统计的 1–9 月榜单中，<b>华为 51.95万台</b>、Momenta <b>51.82万台</b>，华为居首。以上为 L2 城区辅助驾驶数据，与 Robotaxi 运营无关。</p>",
+        "source_name": "AI-Club（转载）- 2026年前三季度城区NOA搭载量超63万辆，Momenta位居行业第一",
+        "source_url": "https://www.ai-club.cn/news-article/69558",
+        "published_at": "2026-11-28",
+        "rating": 1,
+        "lang": "zh"
+      },
+      {
+        "id": "2026-11-29-004",
+        "date": "2026-11-29",
+        "company": "行业",
+        "company_slug": "industry",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "德州 DMV：12家共登记3,998辆，全部玩家数量与VIN集合均无变化",
+        "summary_html": "<p><b>11月29日09:31前后北京时间</b>，逐家抓取德州 TxMCCS 官方登记快照，<b>12家请求全部成功</b>，快照日期均为当日。对比 <b>11月28日</b> 快照，12 家新增、移除 VIN 均为 <b>0</b>，数量与 VIN 集合均无变化；<b>Waymo 1,410辆</b>（I-PACE 881 / RT 529，按 VIN 前缀推断）、<b>Tesla Robotaxi 1,841辆</b>（Cybercab 1,107 / Model Y 734，按 VIN 前缀推断）。</p><p><b>Tesla Robotaxi 1,841辆</b>、<b>Waymo 1,410辆</b>、Avride 344、Aurora 91、Zoox 85、Gatik AI 64、Nuro 47、Kodiak Robotics 36、Torc Robotics 32、May Mobility 22、Waabi Logistics 13、Bot Auto TX 13。合计 <b>3,998辆</b>，对比9月3日基线（2,111辆）净增 <b>1,887辆</b>；Tesla 较基线（420辆）净增 1,421辆，登记数领先 Waymo <b>431辆</b>。这是12家已追踪玩家的合计，不是全州企业普查；<b>登记车辆不等于实际运营车队</b>，快照晚于09:00新闻截止，且为美国感恩节周末，不能推定登记变更的发生时刻；官方接口不返回车型字段。</p>",
+        "source_name": "Automated Motor Vehicles：Waymo登记接口",
+        "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies/07ebbc43-ae5b-42ca-a712-d9d5ce5b3516/automated-motor-vehicles?limit=100&offset=0",
+        "published_at": "2026-11-29",
+        "rating": 1,
+        "lang": "en"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "items": [
       {
