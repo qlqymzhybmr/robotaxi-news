@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-11-30",
+    "items": [
+      {
+        "id": "2026-11-30-001",
+        "date": "2026-11-30",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：11月29日，达拉斯网友称用Cybercab往返超市车费5美元、等车不到2分钟",
+        "summary_html": "<p><b>11月29日</b>（北京时间 11:53），<b>@XanderSky</b> 在 X 引用达拉斯网友 <b>Dallas Tesla David</b> 的帖子：用 <b>Cybercab</b> 往返超市购物 <b>\"5 dollar rides there and back\"</b>、<b>\"Sub 2 min wait times\"</b>，不用找停车位（来自X上网友自述）。</p><p>原帖未说明是单程还是往返 5 美元、具体时段与行程距离，属单一乘客体验。Cybercab 于 <b>11月19日</b> 在达拉斯向公众开放载客（11/20 已报）。</p>",
+        "source_name": "X @XanderSky 2026-11-29",
+        "source_url": "https://x.com/XanderSky/status/2126887134892118245",
+        "published_at": "2026-11-29",
+        "rating": 1,
+        "lang": "en"
+      },
+      {
+        "id": "2026-11-30-002",
+        "date": "2026-11-30",
+        "company": "行业",
+        "company_slug": "industry",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "德州 DMV：12家共登记3,999辆，Waymo新增1辆RT（1,410→1,411），其余11家数量与VIN集合均无变化",
+        "summary_html": "<p><b>11月30日09:31前后北京时间</b>，逐家抓取德州 TxMCCS 官方登记快照，<b>12家请求全部成功</b>，快照日期均为当日。对比 <b>11月29日</b> 快照，<b>Waymo 新增1个VIN、移除0个</b>，新增 VIN 前缀为 <b>L6TZB1G1</b>（与既有 <b>RT</b>（Zeekr/Ojai）车辆一致，按 VIN 前缀推断），<b>Waymo 1,411辆</b>（I-PACE 881 / RT 530）；其余 11 家新增、移除 VIN 均为 <b>0</b>，<b>Tesla Robotaxi 1,841辆</b>（Cybercab 1,107 / Model Y 734，按 VIN 前缀推断）。</p><p><b>Tesla Robotaxi 1,841辆</b>、<b>Waymo 1,411辆</b>、Avride 344、Aurora 91、Zoox 85、Gatik AI 64、Nuro 47、Kodiak Robotics 36、Torc Robotics 32、May Mobility 22、Waabi Logistics 13、Bot Auto TX 13。合计 <b>3,999辆</b>，对比9月3日基线（2,111辆）净增 <b>1,888辆</b>；Tesla 较基线（420辆）净增 1,421辆，Waymo 较基线（988辆）净增 423辆，Tesla 登记数领先 Waymo <b>430辆</b>。这是12家已追踪玩家的合计，不是全州企业普查；<b>登记车辆不等于实际运营车队</b>，快照晚于09:00新闻截止，不能推定登记变更的发生时刻；官方接口不返回车型字段。</p>",
+        "source_name": "Automated Motor Vehicles：Waymo登记接口",
+        "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies/07ebbc43-ae5b-42ca-a712-d9d5ce5b3516/automated-motor-vehicles?limit=100&offset=0",
+        "published_at": "2026-11-30",
+        "rating": 2,
+        "lang": "en"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "items": [
       {
