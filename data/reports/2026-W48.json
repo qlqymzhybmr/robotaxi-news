@@ -1,0 +1,137 @@
+{
+  "week_id": "2026-W48",
+  "date_range": "1124-1130",
+  "title": "（W48）无人驾驶行业1124-1130重要新闻",
+  "generated_at": "2026-11-30T13:57:57+08:00",
+  "sections": [
+    {
+      "name": "国外",
+      "entries": [
+        {
+          "company": "Waymo",
+          "company_slug": "waymo",
+          "headline_html": "<b>Waymo：旧金山乘客在车内发现上膛手枪；圣迭戈天文大潮期间避开易涝区域运营；NHTSA公布封闭高速车道召回文件；湾区因暴雨与天文大潮再次暂停载客</b>",
+          "sub_items": [
+            {
+              "label": "a",
+              "content_html": "<b>11月25日</b>，媒体报道旧金山一名乘客11月17日<b>在Waymo车内座位上发现一把上膛手枪</b>，联系客服后报警；Waymo称已通过行程数据锁定违规账户并采取措施，同时审查客服处理流程。",
+              "daily_ids": [
+                "2026-11-26-003"
+              ]
+            },
+            {
+              "label": "b",
+              "content_html": "<b>11月25日</b>，圣迭戈天文大潮期间，<b>Waymo临时避开易涝区域运营</b>，具体范围与结束时间未说明。",
+              "daily_ids": [
+                "2026-11-27-001"
+              ]
+            },
+            {
+              "label": "c",
+              "content_html": "<b>11月24日</b>，NHTSA公布Waymo封闭高速车道召回文件：<b>10月1日以来共11起Waymo驶入封闭高速车道</b>，均无碰撞或受伤，召回涉及4,488辆，最终补救措施仍在开发中。加州DMV 11月11日起禁止Waymo在加州freeway运营，Waymo已暂停全美freeway载客。",
+              "daily_ids": [
+                "2026-11-25-002"
+              ]
+            },
+            {
+              "label": "d",
+              "content_html": "<b>11月22日</b>，因暴雨与天文大潮，<b>Waymo宣布自11月23日凌晨起暂停湾区载客服务</b>，为一周内第二次，11月25日起逐步恢复。",
+              "daily_ids": [
+                "2026-11-24-001"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Tesla",
+          "company_slug": "tesla",
+          "headline_html": "<b>Tesla：荷兰RDW称FSD获批以来无需监管介入的事件；欧盟对FSD的讨论再次推迟至12月15日；达拉斯服务区扩至150平方英里</b>",
+          "sub_items": [
+            {
+              "label": "a",
+              "content_html": "<b>11月28日</b>，荷兰车辆管理局RDW称，<b>FSD（监督版）4月获批以来未出现需监管介入的相关事件</b>，RDW近实时监测该系统，Tesla须每月提交报告；RDW未公布接管次数等数据。",
+              "daily_ids": [
+                "2026-11-29-001"
+              ]
+            },
+            {
+              "label": "b",
+              "content_html": "<b>11月25日</b>，欧盟机动车技术委员会（TCMV）<b>对FSD全欧盟批准的讨论会议由12月1日推迟至12月15日</b>。目前已有12个欧盟国家批准，通过需至少15个成员国、合计占欧盟人口65%；若欧盟层面否决，各国已有批准将失效。",
+              "daily_ids": [
+                "2026-11-26-002"
+              ]
+            },
+            {
+              "label": "c",
+              "content_html": "<b>11月25日</b>，<b>达拉斯Robotaxi服务区由82扩至150平方英里</b>，向北覆盖Carrollton、Addison、Richardson，略大于沃斯堡；Tesla 8个无监督运营城市服务区合计~1,374平方英里。",
+              "daily_ids": [
+                "2026-11-26-001"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Nuro/Lucid/Uber",
+          "company_slug": "nuro",
+          "headline_html": "<b>Nuro/Lucid/Uber：Lucid Gravity Robotaxi在湾区开始无安全员道路测试，Uber计划2027年Q1上线</b>",
+          "sub_items": [
+            {
+              "label": "a",
+              "content_html": "<b>11月24日</b>，Nuro宣布<b>Lucid Gravity Robotaxi在湾区Palo Alto、Mountain View等4座城市开始无安全员公开道路测试</b>，下一步开放员工乘坐，2027年Q1在Uber上线（原定2026年）。Lucid提供整车，Nuro提供L4自动驾驶系统，车辆只通过Uber App提供服务。",
+              "daily_ids": [
+                "2026-11-25-001"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Zoox",
+          "company_slug": "zoox",
+          "headline_html": "<b>Zoox：专用Robotaxi在圣莫尼卡上路，先向员工开放</b>",
+          "sub_items": [
+            {
+              "label": "a",
+              "content_html": "<b>11月25日</b>，<b>Zoox专用Robotaxi在圣莫尼卡开始行驶</b>，初期仅向员工及亲友开放，洛杉矶公众Waitlist计划明年开放。Zoox 11月19日已宣布在洛杉矶开展Robotaxi测试。",
+              "daily_ids": [
+                "2026-11-26-005"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "国内",
+      "entries": [
+        {
+          "company": "小鹏",
+          "company_slug": "xpeng",
+          "headline_html": "<b>小鹏：广州开启主驾无安全员载客体验，计划年底部分区域开启主驾无人示范运营</b>",
+          "sub_items": [
+            {
+              "label": "a",
+              "content_html": "<b>11月25日</b>，<b>小鹏悠游在广州开启主驾无安全员载客体验</b>，以邀请码方式逐步开放，副驾是否保留安全员未说明；计划2026年底在部分区域开启主驾无人示范运营，首款定制车型YOYO-01计划2027年推出。小鹏10月26日获广州全域L4示范运营资质，此前内测阶段主驾配安全员。",
+              "daily_ids": [
+                "2026-11-26-007"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "曹操出行",
+          "company_slug": "caocao",
+          "headline_html": "<b>曹操出行：与阿联酋拉斯海马交通管理局签署Robotaxi测试MoU</b>",
+          "sub_items": [
+            {
+              "label": "a",
+              "content_html": "<b>11月25日</b>，与<b>阿联酋拉斯海马交通管理局签署合作备忘录</b>，将在当地开展Robotaxi与无人物流车测试试点；车辆数量、启动时间、是否配安全员及L4软件提供方均未披露。",
+              "daily_ids": [
+                "2026-11-28-003"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
