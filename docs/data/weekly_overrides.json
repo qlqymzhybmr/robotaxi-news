@@ -29,7 +29,7 @@
               },
               {
                 "label": "c",
-                "content_html": "<b>11月24日</b>，NHTSA公布Waymo于11月19日提交的安全召回报告（Safety Recall Report ），其显示自<b>10月1日以来共发生11起Waymo驶入封闭高速车道的事件</b>，召回涉及4,488辆车辆。此前11月11日，加州DMV下达禁令，以 \"imminent public safety hazard\" 为由，禁止Waymo在加州全部freeway运营，11月17日，Waymo暂停全美freeway运营",
+                "content_html": "<b>11月24日</b>，NHTSA公布Waymo于11月19日提交的安全召回报告（Safety Recall Report ），其显示自<b>10月1日以来共发生11起Waymo驶入封闭高速车道的事件</b>，召回涉及4,488辆车辆。此前11月11日，加州DMV下达禁令，以 \"imminent public safety hazard\" 为由，禁止Waymo在加州全部freeway运营，11月17日，Waymo暂停全美freeway运营，目前暂未恢复",
                 "daily_ids": [
                   "2026-11-25-002"
                 ]
@@ -60,11 +60,11 @@
           {
             "company": "Nuro/Lucid/Uber",
             "company_slug": "nuro",
-            "headline_html": "<b>Nuro/Lucid/Uber：Lucid Gravity Robotaxi在湾区开始无安全员道路测试，Uber计划2027年Q1上线</b>",
+            "headline_html": "<b>Nuro/Lucid/Uber：Robotaxi在湾区开始无安全员道路测试</b>",
             "sub_items": [
               {
                 "label": "a",
-                "content_html": "<b>11月24日</b>，Nuro宣布<b>Lucid Gravity Robotaxi在湾区Palo Alto、Mountain View等4座城市开始无安全员公开道路测试</b>，下一步开放员工乘坐，2027年Q1在Uber上线（原定2026年）。Lucid提供整车，Nuro提供L4自动驾驶系统，车辆只通过Uber App提供服务",
+                "content_html": "<b>11月24日</b>，Nuro宣布由Lucid制造的Robotaxi<b>在湾区Palo Alto, Mountain View, Los Altos 和 Sunnyvale 4座城市开始无安全员公开道路测试</b>，下一步开放员工乘坐，计划2027年Q1在Uber上线。此前于2025年12月开始在湾区进行有安全员路测。",
                 "daily_ids": [
                   "2026-11-25-001"
                 ]
@@ -74,11 +74,11 @@
           {
             "company": "Zoox",
             "company_slug": "zoox",
-            "headline_html": "<b>Zoox：专用Robotaxi在圣莫尼卡上路，先向员工开放</b>",
+            "headline_html": "<b>Zoox：在圣莫尼卡向员工开放，洛杉矶计划明年向公众开放Waitlist</b>",
             "sub_items": [
               {
                 "label": "a",
-                "content_html": "<b>11月25日</b>，<b>Zoox专用Robotaxi在圣莫尼卡开始行驶</b>，初期仅向员工及亲友开放，洛杉矶公众Waitlist计划明年开放。Zoox 11月19日已宣布在洛杉矶开展Robotaxi测试",
+                "content_html": "<b>11月25日</b>，<b>Zoox Robotaxi在圣莫尼卡开始载客运营</b>，但初期仅向员工及亲友开放，同时洛杉矶公众Waitlist计划明年开放。此前11月19日宣布在洛杉矶已开展Robotaxi测试",
                 "daily_ids": [
                   "2026-11-26-005"
                 ]
@@ -121,7 +121,7 @@
         ]
       }
     ],
-    "edited_at": "2026-11-30T06:27:40.827Z"
+    "edited_at": "2026-11-30T06:36:52.616Z"
   },
   {
     "week_id": "2026-W46",
