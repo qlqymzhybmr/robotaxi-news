@@ -1,5 +1,115 @@
 [
   {
+    "date": "2026-12-01",
+    "items": [
+      {
+        "id": "2026-12-01-001",
+        "date": "2026-12-01",
+        "company": "Nuro",
+        "company_slug": "nuro",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Nuro：11月30日，官方发布两位联合创始人乘坐Robotaxi完成首次公开道路无人乘坐的视频",
+        "summary_html": "<p><b>Nuro</b> 于 <b>11月30日</b>（北京时间 12月1日 00:00）在 X 发布视频，称联合创始人 <b>朱佳俊（@zhujiajun）</b> 与 <b>Dave Ferguson（@dfergusonnz）</b> 乘坐 Nuro Robotaxi 完成 <b>\"the very first driverless ride on public roads\"</b>，原文写明 <b>\"Public roads. No safety driver.\"</b>，车辆由 <b>Lucid</b> 制造，<b>\"available soon on @Uber\"</b>。</p><p>帖文未说明乘坐日期、城市与路线，也未说明员工乘坐是否已开始。此前 <b>11月24日</b>，Nuro 宣布 <b>Lucid Gravity</b> Robotaxi 在 <b>旧金山湾区</b> 开始无安全员公开道路测试，并称下一步是员工乘坐，计划 <b>2027年初</b> 登陆 Uber（11/25 已报）。</p>",
+        "source_name": "X @Nuro 2026-11-30",
+        "source_url": "https://x.com/nuro/status/2127432466713743675",
+        "published_at": "2026-11-30",
+        "rating": 1,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-01-002",
+        "date": "2026-12-01",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：11月30日，网友在佛州收费公路出口目击拖车运输Cybercab",
+        "summary_html": "<p><b>Sawyer Merritt</b> 于北京时间 <b>12月1日 05:28</b> 在 X 引用网友 <b>GigaCyberGuy</b> 的帖子：在 <b>佛罗里达收费公路（Florida Turnpike）SR 60 出口</b> 看到装载 <b>Cybercab</b> 的运输拖车，照片署名 <b>Jonathan Abramson（via Tesla Owners Florida）</b>；Sawyer 评论 <b>\"Cybercab rides are definitely launching in Florida soon\"</b>。</p><p>属网友目击，拖车目的地、车辆数量与用途未说明，Tesla 未公布佛州 Cybercab 载客时间表。11/28 曾有网友称在佛州 River Ranch 看到三卡车 Cybercab，当时因原帖未打开暂缓。</p>",
+        "source_name": "X @SawyerMerritt 2026-11-30",
+        "source_url": "https://x.com/SawyerMerritt/status/2127515104153608652",
+        "published_at": "2026-11-30",
+        "rating": 1,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-01-003",
+        "date": "2026-12-01",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：11月30日，休斯顿测试Cybercab首次被拍到运行FSD v15 Reality View界面",
+        "summary_html": "<p>据 <b>Not a Tesla App</b>（北京时间 <b>12月1日 05:58</b>），网友在 <b>休斯顿</b> 拍到一辆 <b>测试 Cybercab</b> 车内屏幕显示 <b>FSD v15</b> 的 <b>Reality View</b> 可视化界面，这是 Reality View 首次在 Tesla 专用 Robotaxi 车型上被看到。</p><p>报道未说明该车是否载客、车内是否有安全员。FSD v15 自 <b>11月下旬</b> 起向私家车推送（11/22 起已报）。</p>",
+        "source_name": "Not a Tesla App 2026-11-30",
+        "source_url": "https://www.notateslaapp.com/news/5110/tesla-cybercab-spotted-with-fsd-v15-reality-view-for-the-first-time",
+        "published_at": "2026-11-30",
+        "rating": 1,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-01-004",
+        "date": "2026-12-01",
+        "company": "行业",
+        "company_slug": "industry",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "日本：11月30日，国交省拟将自动驾驶车辆召回劝告对象扩大至系统开发企业，拟向2027年1月通常国会提交修法案",
+        "summary_html": "<p>据 <b>日本经济新闻</b>（<b>11月30日 16:45</b>，北京时间 15:45），日本 <b>国土交通省</b> 计划将自动驾驶车辆出现缺陷时的 <b>召回劝告（リコール勧告）</b> 对象从整车与零部件制造商扩大至 <b>自动驾驶系统开发企业</b>，理由是驾驶操作由 AI 承担；开发企业可能被要求承担 <b>迅速处置并修正软件缺陷</b> 的法定义务。政府拟将 <b>《道路运送车辆法》（道路運送車両法）修正案</b> 提交 <b>2027年1月</b> 召开的通常国会。</p><p><b>Nikkei Asia</b> 英文版（12月1日 01:42 JST）称适用对象为 <b>L4</b> 车辆。此前国交省检讨会曾讨论 L4 车 <b>\"事故1件\"</b> 即可行政处置的方案，有议员向国交省确认称「1件不一定召回、制度改正尚未决定」。目前为政府方针，法案尚未提交。</p>",
+        "source_name": "日本経済新聞 2026-11-30",
+        "source_url": "https://www.nikkei.com/article/DGXZQOUA282II0Y6A121C2000000/",
+        "published_at": "2026-11-30",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-01-005",
+        "date": "2026-12-01",
+        "company": "小马智行",
+        "company_slug": "xiaoma",
+        "group": "国内",
+        "sub_group": "国内 L4",
+        "title": "小马智行：11月30日，获批在湖南长沙开展第七代Robotaxi公开道路测试",
+        "summary_html": "<p><b>小马智行</b> 于 <b>11月30日</b>（北京时间 ~16:00）宣布获得监管批准，在 <b>湖南长沙</b> 开展 <b>第七代（Gen-7）Robotaxi</b> 公开道路测试，称测试将 <b>\"soon\"</b> 启动。长沙是小马智行在 <b>北京、上海、广州、深圳</b> 四个一线城市之外较早落地测试的国内城市。</p><p>公告未披露长沙测试车辆数、当地合作方、测试阶段是否配备安全员，也未给出商业运营时间表。公司同时称截至 <b>9月30日</b> 全球 Robotaxi 车队 <b>2,768辆</b>，仍按计划在年底前于全球 <b>20座城市</b> 部署 <b>3,500辆</b>。</p>",
+        "source_name": "StockTitan",
+        "source_url": "https://www.stocktitan.net/news/PONY/pony-ai-secures-regulatory-approval-to-begin-robotaxi-on-road-vibrw9bmggzb.html",
+        "published_at": "2026-11-30",
+        "rating": 3,
+        "lang": "zh"
+      },
+      {
+        "id": "2026-12-01-006",
+        "date": "2026-12-01",
+        "company": "文远知行",
+        "company_slug": "weride",
+        "group": "国内",
+        "sub_group": "国内 L4",
+        "title": "文远知行：11月30日，通过德凯评估获ISO 24089道路车辆软件升级工程认证",
+        "summary_html": "<p><b>文远知行</b> 于 <b>11月30日</b>（X 北京时间 15:07）宣布，经 <b>德凯（DEKRA）</b> 评估取得 <b>ISO 24089</b> 道路车辆软件升级工程认证，称是首家获得该认证的自动驾驶企业，用于规范其 <b>OTA</b> 软件升级流程。</p><p><b>ISO 24089</b> 由 ISO 于 <b>2023年2月</b> 发布，是汽车软件升级领域首版国际标准。文远知行此前于 <b>2023年</b> 取得 <b>ISO/SAE 21434</b> 网络安全工程认证；公司称业务覆盖 <b>13国60余城</b>。「首家」为公司自述，未见德凯独立公告。</p>",
+        "source_name": "X @WeRide_ai 2026-11-30",
+        "source_url": "https://x.com/WeRide_ai/status/2127298444117332138",
+        "published_at": "2026-11-30",
+        "rating": 2,
+        "lang": "zh"
+      },
+      {
+        "id": "2026-12-01-007",
+        "date": "2026-12-01",
+        "company": "行业",
+        "company_slug": "industry",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "德州 DMV：12家共登记4,025辆，Waymo新增26辆RT（1,411→1,437），其余11家数量与VIN集合均无变化",
+        "summary_html": "<p><b>12月1日09:31前后北京时间</b>，逐家抓取德州 TxMCCS 官方登记快照，<b>12家请求全部成功</b>，快照日期均为当日。对比 <b>11月30日</b> 快照，<b>Waymo 新增26个VIN、移除0个</b>，新增 VIN 前缀均为 <b>L6TZB1G1</b>（与既有 <b>RT</b>（Zeekr/Ojai）车辆一致，按 VIN 前缀推断），<b>Waymo 1,437辆</b>（I-PACE 881 / RT 556）；其余 11 家新增、移除 VIN 均为 <b>0</b>，<b>Tesla Robotaxi 1,841辆</b>（Cybercab 1,107 / Model Y 734，按 VIN 前缀推断）。</p><p><b>Tesla Robotaxi 1,841辆</b>、<b>Waymo 1,437辆</b>、Avride 344、Aurora 91、Zoox 85、Gatik AI 64、Nuro 47、Kodiak Robotics 36、Torc Robotics 32、May Mobility 22、Waabi Logistics 13、Bot Auto TX 13。合计 <b>4,025辆</b>，对比9月3日基线（2,111辆）净增 <b>1,914辆</b>；Tesla 较基线（420辆）净增 1,421辆，Waymo 较基线（988辆）净增 449辆，Tesla 登记数领先 Waymo <b>404辆</b>。这是12家已追踪玩家的合计，不是全州企业普查；<b>登记车辆不等于实际运营车队</b>，快照晚于09:00新闻截止，不能推定登记变更的发生时刻；官方接口不返回车型字段。</p>",
+        "source_name": "Automated Motor Vehicles：Waymo登记接口",
+        "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies/07ebbc43-ae5b-42ca-a712-d9d5ce5b3516/automated-motor-vehicles?limit=100&offset=0",
+        "published_at": "2026-12-01",
+        "rating": 2,
+        "lang": "en"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "items": [
       {
