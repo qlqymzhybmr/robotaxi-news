@@ -248,6 +248,33 @@
 - X/@FredaDuan | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/FredaDuan
 - Robonomics | overseas | ⭐ | https://robonomics.substack.com/feed
 
+### 公司官方 X（内容混杂，需关键词过滤）
+
+> **为什么过滤**（2026-12-01 实测近 60 天帖子，括号内为能通过 `MEDIA_TOPIC_KEYWORDS` 的比例）：
+> 这些公司的官方账号以车型、财报、营销、非自动驾驶业务为主——Tesla 45%、Uber 23%、Lyft 20%、Lucid 27%、Rivian 0%、NVIDIA 5%、
+> Aptiv 15%、蔚来 0%、小鹏 5%、Avride 20%、元戎启行 28%、Tensor 22%、inDrive 13%、Bolt 5%。放在不过滤区会每天灌入大量无关内容。
+> 代价：不含关键词的自动驾驶帖（如只写城市名的开城预告）可能被滤掉，这类消息通常也会被 Google News / Track B 召回。
+> 新增账号（用户 2026-12-01 要求补充 X 渠道）：@LucidMotors、@AvrideAI、@DeepRoute_ai、@TensorAuto、@inDrive（小马智行哈萨克斯坦合作方）、
+> @boltapp（Bolt 自动驾驶进展，Phase 4b 也会单独查）、@Baidu_Inc（替代失效的 @BaiduApollo）。
+> 未加入：@KodiakRobotics（货运卡车）、@Hyundai_Global / @Stellantis（近 60 天自动驾驶相关 0 条）、Momenta（@momenta_ai 2022 年后停更）、
+> 地平线 / Woven by Toyota / 42dot / Tesla_AI（RSSHub 无法访问或账号不存在）、@MOIA（该 handle 不是 MOIA 官方）。
+
+- Tesla | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/Tesla
+- Uber | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/uber
+- Lyft | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/lyft
+- Lucid | overseas | | http://127.0.0.1:1200/twitter/user/LucidMotors
+- Rivian | overseas | | http://127.0.0.1:1200/twitter/user/Rivian
+- NVIDIA | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/nvidia
+- Aptiv | overseas | | http://127.0.0.1:1200/twitter/user/Aptiv
+- Avride | overseas | | http://127.0.0.1:1200/twitter/user/AvrideAI
+- Tensor | overseas | | http://127.0.0.1:1200/twitter/user/TensorAuto
+- inDrive | overseas | | http://127.0.0.1:1200/twitter/user/inDrive
+- Bolt | overseas | | http://127.0.0.1:1200/twitter/user/boltapp
+- 萝卜快跑 (Apollo Go / 百度) | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/Baidu_Inc
+- 蔚来 (NIO) | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/NIOGlobal
+- 小鹏 (XPeng) | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/XPENG_Global
+- 元戎启行 (DeepRoute) | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/DeepRoute_ai
+
 ### 国内（via 自部署 RSSHub）
 
 - 36氪 快讯 | china | ⭐ | http://127.0.0.1:1200/36kr/newsflashes
@@ -269,29 +296,23 @@
 > Cookie 约每 1-2 个月失效，失效后在本机终端运行 `scripts/set_twitter_token.sh` 粘贴新值即可（会重建容器并验证）。
 > ⚠️ token 缺失或失效时本地 RSSHub **仍返回 200**：约一半账号给出一年前的旧推文，另一些返回 503。健康检查用「最新推文是否超过 30 天」识别（`TWITTER_STALE`）。
 > 格式：`公司名 | 地区 | 是否重点 | RSS URL`
+>
+> **本区只放纯自动驾驶公司的账号，不过滤**（2026-12-01 调整）。车企、出行平台、芯片厂等内容混杂的公司账号已移到
+> 「行业媒体 RSS → 公司官方 X（内容混杂，需关键词过滤）」。Tesla Robotaxi 由已停更的 @teslarobotaxi（最后一条 2025-07）换为官方 @robotaxi；
+> 删除 @grabsg（最后一条 2025-08，Grab 无活跃替代账号）与 @BaiduApollo（RSSHub 路由持续 503，误报 `TWITTER_AUTH_EXPIRED`，改用 @Baidu_Inc 进过滤区）。
 
 - Waymo | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/waymo
-- Tesla | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/Tesla
-- Tesla Robotaxi | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/teslarobotaxi
+- Tesla Robotaxi | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/robotaxi
 - Zoox | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/zoox
 - Wayve | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/wayve_ai
-- Uber | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/uber
-- Lyft | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/lyft
-- Grab | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/grabsg
 - Aurora Innovation | overseas | | http://127.0.0.1:1200/twitter/user/aurora_inno
 - Nuro | overseas | | http://127.0.0.1:1200/twitter/user/nuro
 - Mobileye | overseas | | http://127.0.0.1:1200/twitter/user/Mobileye
-- NVIDIA | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/nvidia
-- Rivian | overseas | | http://127.0.0.1:1200/twitter/user/Rivian
 - Motional | overseas | | http://127.0.0.1:1200/twitter/user/MotionalDrive
 - May Mobility | overseas | | http://127.0.0.1:1200/twitter/user/May_Mobility
 - Waabi | overseas | | http://127.0.0.1:1200/twitter/user/waabi_ai
-- Aptiv | overseas | | http://127.0.0.1:1200/twitter/user/Aptiv
 - 小马智行 (Pony.ai) | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/ponyai_tech
 - 文远知行 (WeRide) | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/WeRide_ai
-- 萝卜快跑 (Apollo Go / 百度) | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/BaiduApollo
-- 蔚来 (NIO) | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/NIOGlobal
-- 小鹏 (XPeng) | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/XPENG_Global
 
 ---
 
