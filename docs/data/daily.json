@@ -1,5 +1,115 @@
 [
   {
+    "date": "2026-12-02",
+    "items": [
+      {
+        "id": "2026-12-02-001",
+        "date": "2026-12-02",
+        "company": "Waymo",
+        "company_slug": "waymo",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Waymo：12月1日，与AMD达成多年期战略合作，选用AMD嵌入式x86处理器支撑自动驾驶计算平台",
+        "summary_html": "<p><b>Waymo</b> 于 <b>12月1日</b>（北京时间 12月2日 00:35）发布博客《Waymo Selects AMD to Help Power Autonomous Driving Compute at Scale》，宣布与 <b>AMD</b> 达成 <b>多年期战略合作（multiyear strategic partnership）</b>，选用 <b>AMD 嵌入式处理器（含 x86 处理器）</b>，用于支撑 Waymo 自研软件栈上的 <b>感知、规划与实时车辆控制（perception, planning and real-time vehicle control）</b> 负载。媒体报道 <b>AMD</b> 股价当日上涨 <b>~8%</b>。</p><p>双方未披露合同金额、期限、具体芯片型号及首批搭载车型。<b>此前 26年8月20日</b>，Waymo 披露自研 <b>5nm</b> 前端传感器处理芯片（ML 算力 <b>1,000+ TOPS</b>），并列出 <b>AMD、Micron、NVIDIA、Samsung、SanDisk、Socionext、TSMC</b> 为计算系统合作方。</p>",
+        "source_name": "Waymo 2026-12-01",
+        "source_url": "https://waymo.com/blog/2026/12/waymoxamd/",
+        "published_at": "2026-12-01",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-02-002",
+        "date": "2026-12-02",
+        "company": "Zoox",
+        "company_slug": "zoox",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Zoox：12月1日，旧金山服务区扩大至覆盖几乎全城，投入新一批Robotaxi车队并延长运营时间",
+        "summary_html": "<p><b>Zoox</b> 于北京时间 <b>12月1日 23:58</b> 在 X 宣布，旧金山服务区扩大后 <b>\"cover nearly the entire city\"</b>，此次扩张同时为旧金山带来 <b>新的 Robotaxi 车队（new robotaxi fleet）</b> 与 <b>延长的运营时间（expanded operating hours）</b>，详情见官网 Journal 文章《Zoox is expanding its service in San Francisco》。</p><p>官网文章正文未能抓取，新增街区、面积、车辆数、具体运营时段以及是否开放给全部 <b>Zoox Explorers</b> 候补用户、是否收费均未核实。<b>此前 26年3月</b>，Zoox 宣布旧金山服务区扩大至 ~4倍、覆盖城市东半部（Marina、North Beach、Chinatown、Pacific Heights、Embarcadero），先向员工开放、再开放给 Zoox Explorers；<b>25年11月</b> 起在旧金山部分区域向早期用户提供免费乘坐。</p>",
+        "source_name": "X @Zoox 2026-12-01",
+        "source_url": "https://x.com/zoox/status/2127794480455827842",
+        "published_at": "2026-12-01",
+        "rating": 3,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-02-003",
+        "date": "2026-12-02",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月1日，迈阿密地区多家消防部门与Tesla Robotaxi开展应急处置培训",
+        "summary_html": "<p><b>Sawyer Merritt</b> 于北京时间 <b>12月2日 08:53</b> 在 X 发帖称，<b>12月1日</b>，<b>迈阿密市（City of Miami）、科勒尔盖布尔斯（Coral Gables）、迈阿密-戴德县（Miami-Dade）、迈阿密海滩（Miami Beach）</b> 消防部门与 <b>布劳沃德县警长办公室消防救援（Broward Sheriff's Office Fire Rescue）</b> 共同参加 Tesla Robotaxi 专项培训；帖文引用的声明称 <b>\"we are preparing our personnel to safely respond to emergencies involving autonomous vehicles\"</b>。Sawyer 称此类培训通常先于公众载客上线，并认为 <b>Cybercab</b> 在佛州的首批公众载客 <b>\"appear to be imminent\"</b>。</p><p>该声明的原始发布方未能打开核实（X 页面无法访问），Tesla 未公布佛州 Cybercab 载客时间表。此前 <b>11月30日</b>，网友在佛州收费公路 SR 60 出口目击拖车运输 Cybercab（12/01 已报）。</p>",
+        "source_name": "X @SawyerMerritt 2026-12-01",
+        "source_url": "https://x.com/SawyerMerritt/status/2127929140896825639",
+        "published_at": "2026-12-01",
+        "rating": 1,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-02-004",
+        "date": "2026-12-02",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月1日，媒体报道Tesla在坦帕国际机场附近申请建设可容纳48辆车的Robotaxi专用充电站",
+        "summary_html": "<p><b>Tampa Bay Business &amp; Wealth（TBBW）</b> <b>12月1日</b> 报道，Tesla 正在申请在 <b>坦帕国际机场（Tampa International Airport）</b> 附近建设一座 <b>私有充电站（private charging station）</b>，供其 Robotaxi 使用，场地 <b>\"room for 48 cars\"</b>；作为对比，Tesla 在 <b>North Dale Mabry Highway</b> 的公共超充站为 <b>8个</b> 充电桩。</p><p>报道未说明具体地址与申请文件来源，Tesla 未公布启用时间。Tesla 于 <b>26年7月</b> 在坦帕开始提供 Robotaxi 载客，Waymo 于 <b>9月1日</b> 在坦帕上线。</p>",
+        "source_name": "TBBW 2026-12-01",
+        "source_url": "https://tbbwmag.com/2026/12/01/tesla-robotaxi-tampa-2/",
+        "published_at": "2026-12-01",
+        "rating": 1,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-02-005",
+        "date": "2026-12-02",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月1日，FSD工程师称下一版FSD v15将继续改进泊车，Reality View将加入「point and go」功能",
+        "summary_html": "<p>据 <b>Not a Tesla App</b>（北京时间 <b>12月2日 04:54</b>），Tesla FSD 工程师 <b>Phil Duan</b> 确认下一版 <b>FSD v15</b> 将带来更多 <b>泊车改进</b>；<b>Teslarati</b> 同日报道 FSD 的 <b>Reality View</b> 界面将加入 <b>\"point and go\"</b> 功能（在可视化界面上点选目的地后由 FSD 前往）。</p><p>两项均为私家车 FSD 功能预告，未给出推送时间。FSD v15 自 <b>11月下旬</b> 起向私家车推送（11/22 起已报）。</p>",
+        "source_name": "Not a Tesla App 2026-12-01",
+        "source_url": "https://www.notateslaapp.com/news/5115/more-fsd-v15-parking-improvements-coming-in-next-release",
+        "published_at": "2026-12-01",
+        "rating": 1,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-02-006",
+        "date": "2026-12-02",
+        "company": "小鹏",
+        "company_slug": "xpeng",
+        "group": "国内",
+        "sub_group": "国内新势力 / 传统 OEM",
+        "title": "小鹏：12月1日，小鹏汽车总裁接受华尔街日报专访，称计划向网约车平台销售Robotaxi车辆及自动驾驶软件",
+        "summary_html": "<p><b>华尔街日报（WSJ）</b> 于北京时间 <b>12月1日 17:15</b> 发布专访《XPeng Seeks to Monetize Self-Driving Technology With Robotaxi Partnerships》，中文版标题为「小鹏汽车寻求通过无人驾驶出租车合作将自动驾驶技术变现」；新浪同日（17:06）转述称，<b>小鹏汽车总裁</b> 表示公司计划 <b>向网约车平台销售自动驾驶出租车及自动驾驶软件</b>。</p><p>WSJ 正文为付费内容，未能打开核实具体合作方、数量与时间表。该定位与 <b>11月25日</b> 小鹏科技日所述一致：小鹏 Robotaxi「只是技术服务提供方」、不自营车队，首款定制车型 <b>YOYO-01</b> 计划 <b>2027年</b> 推出，正与多家海外出行平台洽谈（11/26 已报）；国内首个生态合作方为 <b>高德地图</b>（25年11月公布）。</p>",
+        "source_name": "WSJ 2026-12-01",
+        "source_url": "https://www.google.com/search?q=%22XPeng%20Seeks%20to%20Monetize%20Self-Driving%20Technology%20With%20Robotaxi%20Partnerships%22%20site%3Awsj.com&hl=en",
+        "published_at": "2026-12-01",
+        "rating": 1,
+        "lang": "zh"
+      },
+      {
+        "id": "2026-12-02-007",
+        "date": "2026-12-02",
+        "company": "行业",
+        "company_slug": "industry",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "德州 DMV：12家共登记4,046辆，Waymo新增21辆（I-PACE +11 / RT +10，1,437→1,458），其余11家数量与VIN集合均无变化",
+        "summary_html": "<p><b>12月2日09:30前后北京时间</b>，逐家抓取德州 TxMCCS 官方登记快照，<b>12家请求全部成功</b>，快照日期均为当日。对比 <b>12月1日</b> 快照，<b>Waymo 新增21个VIN、移除0个</b>：其中 <b>11个</b> 前缀为 <b>SADHW2S1</b>（与既有 <b>Jaguar I-PACE</b> 一致）、<b>10个</b> 前缀为 <b>L6TZB1G1</b>（与既有 <b>RT</b>（Zeekr/Ojai）一致，均按 VIN 前缀推断），<b>Waymo 1,458辆</b>（I-PACE 892 / RT 566）；其余 11 家新增、移除 VIN 均为 <b>0</b>，<b>Tesla Robotaxi 1,841辆</b>（Cybercab 1,107 / Model Y 734，按 VIN 前缀推断）。</p><p><b>Tesla Robotaxi 1,841辆</b>、<b>Waymo 1,458辆</b>、Avride 344、Aurora 91、Zoox 85、Gatik AI 64、Nuro 47、Kodiak Robotics 36、Torc Robotics 32、May Mobility 22、Waabi Logistics 13、Bot Auto TX 13。合计 <b>4,046辆</b>，对比9月3日基线（2,111辆）净增 <b>1,935辆</b>；Tesla 较基线（420辆）净增 1,421辆，Waymo 较基线（988辆）净增 470辆，Tesla 登记数领先 Waymo <b>383辆</b>。这是12家已追踪玩家的合计，不是全州企业普查；<b>登记车辆不等于实际运营车队</b>，快照晚于09:00新闻截止，不能推定登记变更的发生时刻；官方接口不返回车型字段。</p>",
+        "source_name": "Automated Motor Vehicles：Waymo登记接口",
+        "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies/07ebbc43-ae5b-42ca-a712-d9d5ce5b3516/automated-motor-vehicles?limit=100&offset=0",
+        "published_at": "2026-12-02",
+        "rating": 2,
+        "lang": "en"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "items": [
       {

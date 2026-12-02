@@ -1012,6 +1012,26 @@
       "city": "Detroit MI",
       "site": "fox2detroit.com",
       "name": "FOX 2 Detroit"
+    },
+    {
+      "city": "Tampa FL",
+      "site": "tampabay.com",
+      "name": "Tampa Bay Times"
+    },
+    {
+      "city": "Tampa FL",
+      "site": "wfla.com",
+      "name": "WFLA NBC8 Tampa"
+    },
+    {
+      "city": "Tampa FL",
+      "site": "fox13news.com",
+      "name": "Fox13 WTVT Tampa"
+    },
+    {
+      "city": "Tampa FL",
+      "site": "abcactionnews.com",
+      "name": "WFTS ABC Action Tampa"
     }
   ],
   "Aurora Innovation": [
