@@ -3,10 +3,10 @@
   "companies": {
     "Waymo": {
       "latest": {
-        "date": "2026-12-03",
-        "total": 1466,
+        "date": "2026-12-04",
+        "total": 1475,
         "by_model": {
-          "?": 1466
+          "?": 1475
         },
         "vins": [
           "L6TZB1G10SU006531",
@@ -74,6 +74,7 @@
           "L6TZB1G10TU047274",
           "L6TZB1G10TU047680",
           "L6TZB1G10TU048327",
+          "L6TZB1G10TU048330",
           "L6TZB1G10TU048960",
           "L6TZB1G10TU049106",
           "L6TZB1G10TU049414",
@@ -127,7 +128,10 @@
           "L6TZB1G11TU047090",
           "L6TZB1G11TU047381",
           "L6TZB1G11TU047963",
+          "L6TZB1G11TU048871",
+          "L6TZB1G11TU049065",
           "L6TZB1G11TU049602",
+          "L6TZB1G11TU051429",
           "L6TZB1G12SU026893",
           "L6TZB1G12TU005253",
           "L6TZB1G12TU005298",
@@ -223,6 +227,7 @@
           "L6TZB1G13TU041436",
           "L6TZB1G13TU043767",
           "L6TZB1G13TU044434",
+          "L6TZB1G13TU044756",
           "L6TZB1G13TU047561",
           "L6TZB1G13TU048192",
           "L6TZB1G13TU048242",
@@ -276,6 +281,7 @@
           "L6TZB1G14TU047407",
           "L6TZB1G14TU047634",
           "L6TZB1G14TU048038",
+          "L6TZB1G14TU050078",
           "L6TZB1G15SU026578",
           "L6TZB1G15SU028279",
           "L6TZB1G15SU029819",
@@ -377,6 +383,8 @@
           "L6TZB1G16TU050003",
           "L6TZB1G16TU050115",
           "L6TZB1G16TU050874",
+          "L6TZB1G16TU051524",
+          "L6TZB1G16TU051569",
           "L6TZB1G17SU025979",
           "L6TZB1G17SU025982",
           "L6TZB1G17SU026582",
@@ -417,6 +425,7 @@
           "L6TZB1G17TU040533",
           "L6TZB1G17TU041438",
           "L6TZB1G17TU043397",
+          "L6TZB1G17TU044307",
           "L6TZB1G17TU047059",
           "L6TZB1G17TU047563",
           "L6TZB1G17TU047806",
@@ -3078,15 +3087,40 @@
             },
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-04",
+          "total": 1475,
+          "by_model": {
+            "?": 1475
+          },
+          "added_vins": [
+            "L6TZB1G10TU048330",
+            "L6TZB1G11TU048871",
+            "L6TZB1G11TU049065",
+            "L6TZB1G11TU051429",
+            "L6TZB1G13TU044756",
+            "L6TZB1G14TU050078",
+            "L6TZB1G16TU051524",
+            "L6TZB1G16TU051569",
+            "L6TZB1G17TU044307"
+          ],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {
+              "?": 9
+            },
+            "removed_count": 0
+          }
         }
       ]
     },
     "Tesla Robotaxi": {
       "latest": {
-        "date": "2026-12-03",
-        "total": 1841,
+        "date": "2026-12-04",
+        "total": 1958,
         "by_model": {
-          "?": 1841
+          "?": 1958
         },
         "vins": [
           "5YJAJEEU0TA001291",
@@ -3184,7 +3218,10 @@
           "5YJAJEEU0VA005103",
           "5YJAJEEU0VA005120",
           "5YJAJEEU0VA005151",
+          "5YJAJEEU0VA005165",
+          "5YJAJEEU0VA005229",
           "5YJAJEEU0VA005294",
+          "5YJAJEEU0VA005344",
           "5YJAJEEU1TA001610",
           "5YJAJEEU1TA001753",
           "5YJAJEEU1TA002384",
@@ -3276,10 +3313,15 @@
           "5YJAJEEU1VA005031",
           "5YJAJEEU1VA005045",
           "5YJAJEEU1VA005059",
+          "5YJAJEEU1VA005062",
+          "5YJAJEEU1VA005076",
+          "5YJAJEEU1VA005174",
+          "5YJAJEEU1VA005188",
           "5YJAJEEU1VA005224",
           "5YJAJEEU1VA005269",
           "5YJAJEEU1VA005272",
           "5YJAJEEU1VA005336",
+          "5YJAJEEU1VA005367",
           "5YJAJEEU2TA001468",
           "5YJAJEEU2TA001762",
           "5YJAJEEU2TA002331",
@@ -3373,17 +3415,23 @@
           "5YJAJEEU2VA005071",
           "5YJAJEEU2VA005085",
           "5YJAJEEU2VA005099",
+          "5YJAJEEU2VA005104",
           "5YJAJEEU2VA005118",
+          "5YJAJEEU2VA005121",
           "5YJAJEEU2VA005135",
           "5YJAJEEU2VA005149",
+          "5YJAJEEU2VA005152",
           "5YJAJEEU2VA005166",
+          "5YJAJEEU2VA005183",
           "5YJAJEEU2VA005197",
           "5YJAJEEU2VA005202",
           "5YJAJEEU2VA005216",
           "5YJAJEEU2VA005247",
+          "5YJAJEEU2VA005250",
           "5YJAJEEU2VA005264",
           "5YJAJEEU2VA005295",
           "5YJAJEEU2VA005314",
+          "5YJAJEEU2VA005345",
           "5YJAJEEU2VA005359",
           "5YJAJEEU2VA005362",
           "5YJAJEEU3TA002449",
@@ -3480,11 +3528,22 @@
           "5YJAJEEU3VA005046",
           "5YJAJEEU3VA005077",
           "5YJAJEEU3VA005080",
+          "5YJAJEEU3VA005130",
           "5YJAJEEU3VA005144",
+          "5YJAJEEU3VA005161",
+          "5YJAJEEU3VA005189",
+          "5YJAJEEU3VA005208",
           "5YJAJEEU3VA005225",
           "5YJAJEEU3VA005239",
+          "5YJAJEEU3VA005242",
+          "5YJAJEEU3VA005256",
+          "5YJAJEEU3VA005273",
+          "5YJAJEEU3VA005287",
+          "5YJAJEEU3VA005323",
           "5YJAJEEU3VA005337",
           "5YJAJEEU3VA005340",
+          "5YJAJEEU3VA005354",
+          "5YJAJEEU3VA005368",
           "5YJAJEEU4TA001682",
           "5YJAJEEU4TA001813",
           "5YJAJEEU4TA001844",
@@ -3573,17 +3632,28 @@
           "5YJAJEEU4VA005069",
           "5YJAJEEU4VA005072",
           "5YJAJEEU4VA005086",
+          "5YJAJEEU4VA005105",
           "5YJAJEEU4VA005119",
+          "5YJAJEEU4VA005122",
           "5YJAJEEU4VA005136",
+          "5YJAJEEU4VA005153",
           "5YJAJEEU4VA005167",
           "5YJAJEEU4VA005170",
           "5YJAJEEU4VA005184",
+          "5YJAJEEU4VA005198",
           "5YJAJEEU4VA005203",
+          "5YJAJEEU4VA005217",
           "5YJAJEEU4VA005220",
           "5YJAJEEU4VA005248",
+          "5YJAJEEU4VA005251",
           "5YJAJEEU4VA005265",
+          "5YJAJEEU4VA005279",
+          "5YJAJEEU4VA005282",
+          "5YJAJEEU4VA005296",
+          "5YJAJEEU4VA005301",
           "5YJAJEEU4VA005315",
           "5YJAJEEU4VA005332",
+          "5YJAJEEU4VA005346",
           "5YJAJEEU4VA005363",
           "5YJAJEEU5TA002405",
           "5YJAJEEU5TA002470",
@@ -3682,14 +3752,22 @@
           "5YJAJEEU5VA005078",
           "5YJAJEEU5VA005081",
           "5YJAJEEU5VA005100",
+          "5YJAJEEU5VA005114",
           "5YJAJEEU5VA005131",
           "5YJAJEEU5VA005145",
           "5YJAJEEU5VA005226",
           "5YJAJEEU5VA005243",
+          "5YJAJEEU5VA005257",
+          "5YJAJEEU5VA005260",
+          "5YJAJEEU5VA005274",
+          "5YJAJEEU5VA005288",
           "5YJAJEEU5VA005291",
+          "5YJAJEEU5VA005307",
+          "5YJAJEEU5VA005310",
           "5YJAJEEU5VA005338",
           "5YJAJEEU5VA005341",
           "5YJAJEEU5VA005355",
+          "5YJAJEEU5VA005369",
           "5YJAJEEU6TA001442",
           "5YJAJEEU6TA001635",
           "5YJAJEEU6TA002218",
@@ -3783,14 +3861,26 @@
           "5YJAJEEU6VA005056",
           "5YJAJEEU6VA005073",
           "5YJAJEEU6VA005087",
+          "5YJAJEEU6VA005106",
+          "5YJAJEEU6VA005123",
           "5YJAJEEU6VA005137",
+          "5YJAJEEU6VA005140",
+          "5YJAJEEU6VA005154",
           "5YJAJEEU6VA005168",
           "5YJAJEEU6VA005171",
           "5YJAJEEU6VA005185",
           "5YJAJEEU6VA005199",
+          "5YJAJEEU6VA005204",
           "5YJAJEEU6VA005218",
+          "5YJAJEEU6VA005221",
           "5YJAJEEU6VA005249",
+          "5YJAJEEU6VA005252",
+          "5YJAJEEU6VA005266",
+          "5YJAJEEU6VA005297",
+          "5YJAJEEU6VA005316",
           "5YJAJEEU6VA005333",
+          "5YJAJEEU6VA005350",
+          "5YJAJEEU6VA005364",
           "5YJAJEEU7TA002406",
           "5YJAJEEU7TA002423",
           "5YJAJEEU7TA002471",
@@ -3880,16 +3970,30 @@
           "5YJAJEEU7VA005065",
           "5YJAJEEU7VA005079",
           "5YJAJEEU7VA005082",
+          "5YJAJEEU7VA005096",
           "5YJAJEEU7VA005101",
           "5YJAJEEU7VA005115",
+          "5YJAJEEU7VA005129",
           "5YJAJEEU7VA005132",
           "5YJAJEEU7VA005146",
           "5YJAJEEU7VA005163",
+          "5YJAJEEU7VA005177",
           "5YJAJEEU7VA005180",
+          "5YJAJEEU7VA005194",
+          "5YJAJEEU7VA005213",
           "5YJAJEEU7VA005227",
+          "5YJAJEEU7VA005230",
           "5YJAJEEU7VA005244",
+          "5YJAJEEU7VA005258",
+          "5YJAJEEU7VA005261",
+          "5YJAJEEU7VA005275",
+          "5YJAJEEU7VA005289",
           "5YJAJEEU7VA005292",
+          "5YJAJEEU7VA005308",
+          "5YJAJEEU7VA005325",
           "5YJAJEEU7VA005339",
+          "5YJAJEEU7VA005342",
+          "5YJAJEEU7VA005356",
           "5YJAJEEU8TA001670",
           "5YJAJEEU8TA001734",
           "5YJAJEEU8TA001863",
@@ -3988,12 +4092,29 @@
           "5YJAJEEU8VA005060",
           "5YJAJEEU8VA005074",
           "5YJAJEEU8VA005088",
+          "5YJAJEEU8VA005091",
+          "5YJAJEEU8VA005107",
+          "5YJAJEEU8VA005124",
+          "5YJAJEEU8VA005138",
+          "5YJAJEEU8VA005141",
+          "5YJAJEEU8VA005155",
           "5YJAJEEU8VA005169",
+          "5YJAJEEU8VA005172",
           "5YJAJEEU8VA005186",
+          "5YJAJEEU8VA005205",
+          "5YJAJEEU8VA005219",
           "5YJAJEEU8VA005222",
+          "5YJAJEEU8VA005236",
+          "5YJAJEEU8VA005253",
           "5YJAJEEU8VA005267",
           "5YJAJEEU8VA005270",
+          "5YJAJEEU8VA005298",
+          "5YJAJEEU8VA005303",
+          "5YJAJEEU8VA005317",
+          "5YJAJEEU8VA005320",
           "5YJAJEEU8VA005334",
+          "5YJAJEEU8VA005348",
+          "5YJAJEEU8VA005365",
           "5YJAJEEU9TA001385",
           "5YJAJEEU9TA001466",
           "5YJAJEEU9TA002357",
@@ -4087,12 +4208,25 @@
           "5YJAJEEU9VA005097",
           "5YJAJEEU9VA005102",
           "5YJAJEEU9VA005116",
+          "5YJAJEEU9VA005147",
           "5YJAJEEU9VA005150",
+          "5YJAJEEU9VA005164",
+          "5YJAJEEU9VA005178",
+          "5YJAJEEU9VA005181",
           "5YJAJEEU9VA005195",
           "5YJAJEEU9VA005200",
+          "5YJAJEEU9VA005214",
+          "5YJAJEEU9VA005228",
+          "5YJAJEEU9VA005231",
           "5YJAJEEU9VA005245",
+          "5YJAJEEU9VA005259",
+          "5YJAJEEU9VA005262",
+          "5YJAJEEU9VA005276",
           "5YJAJEEU9VA005293",
+          "5YJAJEEU9VA005309",
           "5YJAJEEU9VA005312",
+          "5YJAJEEU9VA005326",
+          "5YJAJEEU9VA005343",
           "5YJAJEEU9VA005357",
           "5YJAJEEU9VA005360",
           "5YJAJEEUXTA001878",
@@ -4191,11 +4325,28 @@
           "5YJAJEEUXVA005058",
           "5YJAJEEUXVA005061",
           "5YJAJEEUXVA005075",
+          "5YJAJEEUXVA005092",
+          "5YJAJEEUXVA005125",
+          "5YJAJEEUXVA005139",
+          "5YJAJEEUXVA005142",
+          "5YJAJEEUXVA005156",
+          "5YJAJEEUXVA005173",
           "5YJAJEEUXVA005187",
+          "5YJAJEEUXVA005190",
+          "5YJAJEEUXVA005206",
           "5YJAJEEUXVA005223",
           "5YJAJEEUXVA005240",
+          "5YJAJEEUXVA005254",
           "5YJAJEEUXVA005268",
           "5YJAJEEUXVA005271",
+          "5YJAJEEUXVA005285",
+          "5YJAJEEUXVA005299",
+          "5YJAJEEUXVA005304",
+          "5YJAJEEUXVA005318",
+          "5YJAJEEUXVA005321",
+          "5YJAJEEUXVA005335",
+          "5YJAJEEUXVA005352",
+          "5YJAJEEUXVA005366",
           "7SAYGDEE0TF541293",
           "7SAYGDEE0TF541312",
           "7SAYGDEE0TF541343",
@@ -7401,12 +7552,145 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-04",
+          "total": 1958,
+          "by_model": {
+            "?": 1958
+          },
+          "added_vins": [
+            "5YJAJEEU0VA005165",
+            "5YJAJEEU0VA005229",
+            "5YJAJEEU0VA005344",
+            "5YJAJEEU1VA005062",
+            "5YJAJEEU1VA005076",
+            "5YJAJEEU1VA005174",
+            "5YJAJEEU1VA005188",
+            "5YJAJEEU1VA005367",
+            "5YJAJEEU2VA005104",
+            "5YJAJEEU2VA005121",
+            "5YJAJEEU2VA005152",
+            "5YJAJEEU2VA005183",
+            "5YJAJEEU2VA005250",
+            "5YJAJEEU2VA005345",
+            "5YJAJEEU3VA005130",
+            "5YJAJEEU3VA005161",
+            "5YJAJEEU3VA005189",
+            "5YJAJEEU3VA005208",
+            "5YJAJEEU3VA005242",
+            "5YJAJEEU3VA005256",
+            "5YJAJEEU3VA005273",
+            "5YJAJEEU3VA005287",
+            "5YJAJEEU3VA005323",
+            "5YJAJEEU3VA005354",
+            "5YJAJEEU3VA005368",
+            "5YJAJEEU4VA005105",
+            "5YJAJEEU4VA005122",
+            "5YJAJEEU4VA005153",
+            "5YJAJEEU4VA005198",
+            "5YJAJEEU4VA005217",
+            "5YJAJEEU4VA005251",
+            "5YJAJEEU4VA005279",
+            "5YJAJEEU4VA005282",
+            "5YJAJEEU4VA005296",
+            "5YJAJEEU4VA005301",
+            "5YJAJEEU4VA005346",
+            "5YJAJEEU5VA005114",
+            "5YJAJEEU5VA005257",
+            "5YJAJEEU5VA005260",
+            "5YJAJEEU5VA005274",
+            "5YJAJEEU5VA005288",
+            "5YJAJEEU5VA005307",
+            "5YJAJEEU5VA005310",
+            "5YJAJEEU5VA005369",
+            "5YJAJEEU6VA005106",
+            "5YJAJEEU6VA005123",
+            "5YJAJEEU6VA005140",
+            "5YJAJEEU6VA005154",
+            "5YJAJEEU6VA005204",
+            "5YJAJEEU6VA005221",
+            "5YJAJEEU6VA005252",
+            "5YJAJEEU6VA005266",
+            "5YJAJEEU6VA005297",
+            "5YJAJEEU6VA005316",
+            "5YJAJEEU6VA005350",
+            "5YJAJEEU6VA005364",
+            "5YJAJEEU7VA005096",
+            "5YJAJEEU7VA005129",
+            "5YJAJEEU7VA005177",
+            "5YJAJEEU7VA005194",
+            "5YJAJEEU7VA005213",
+            "5YJAJEEU7VA005230",
+            "5YJAJEEU7VA005258",
+            "5YJAJEEU7VA005261",
+            "5YJAJEEU7VA005275",
+            "5YJAJEEU7VA005289",
+            "5YJAJEEU7VA005308",
+            "5YJAJEEU7VA005325",
+            "5YJAJEEU7VA005342",
+            "5YJAJEEU7VA005356",
+            "5YJAJEEU8VA005091",
+            "5YJAJEEU8VA005107",
+            "5YJAJEEU8VA005124",
+            "5YJAJEEU8VA005138",
+            "5YJAJEEU8VA005141",
+            "5YJAJEEU8VA005155",
+            "5YJAJEEU8VA005172",
+            "5YJAJEEU8VA005205",
+            "5YJAJEEU8VA005219",
+            "5YJAJEEU8VA005236",
+            "5YJAJEEU8VA005253",
+            "5YJAJEEU8VA005298",
+            "5YJAJEEU8VA005303",
+            "5YJAJEEU8VA005317",
+            "5YJAJEEU8VA005320",
+            "5YJAJEEU8VA005348",
+            "5YJAJEEU8VA005365",
+            "5YJAJEEU9VA005147",
+            "5YJAJEEU9VA005164",
+            "5YJAJEEU9VA005178",
+            "5YJAJEEU9VA005181",
+            "5YJAJEEU9VA005214",
+            "5YJAJEEU9VA005228",
+            "5YJAJEEU9VA005231",
+            "5YJAJEEU9VA005259",
+            "5YJAJEEU9VA005262",
+            "5YJAJEEU9VA005276",
+            "5YJAJEEU9VA005309",
+            "5YJAJEEU9VA005326",
+            "5YJAJEEU9VA005343",
+            "5YJAJEEUXVA005092",
+            "5YJAJEEUXVA005125",
+            "5YJAJEEUXVA005139",
+            "5YJAJEEUXVA005142",
+            "5YJAJEEUXVA005156",
+            "5YJAJEEUXVA005173",
+            "5YJAJEEUXVA005190",
+            "5YJAJEEUXVA005206",
+            "5YJAJEEUXVA005254",
+            "5YJAJEEUXVA005285",
+            "5YJAJEEUXVA005299",
+            "5YJAJEEUXVA005304",
+            "5YJAJEEUXVA005318",
+            "5YJAJEEUXVA005321",
+            "5YJAJEEUXVA005335",
+            "5YJAJEEUXVA005352",
+            "5YJAJEEUXVA005366"
+          ],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {
+              "?": 117
+            },
+            "removed_count": 0
+          }
         }
       ]
     },
     "Avride": {
       "latest": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "total": 344,
         "by_model": {
           "?": 344
@@ -8760,12 +9044,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-04",
+          "total": 344,
+          "by_model": {
+            "?": 344
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Aurora": {
       "latest": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "total": 91,
         "by_model": {
           "?": 91
@@ -9964,12 +10261,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-04",
+          "total": 91,
+          "by_model": {
+            "?": 91
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Gatik AI": {
       "latest": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "total": 64,
         "by_model": {
           "?": 64
@@ -11092,12 +11402,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-04",
+          "total": 64,
+          "by_model": {
+            "?": 64
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Nuro": {
       "latest": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "total": 47,
         "by_model": {
           "?": 47
@@ -12203,12 +12526,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-04",
+          "total": 47,
+          "by_model": {
+            "?": 47
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Zoox": {
       "latest": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "total": 85,
         "by_model": {
           "?": 85
@@ -13411,12 +13747,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-04",
+          "total": 85,
+          "by_model": {
+            "?": 85
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Kodiak Robotics": {
       "latest": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "total": 36,
         "by_model": {
           "?": 36
@@ -14537,12 +14886,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-04",
+          "total": 36,
+          "by_model": {
+            "?": 36
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Torc Robotics": {
       "latest": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "total": 32,
         "by_model": {
           "?": 32
@@ -15633,12 +15995,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-04",
+          "total": 32,
+          "by_model": {
+            "?": 32
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "May Mobility": {
       "latest": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "total": 22,
         "by_model": {
           "?": 22
@@ -16670,12 +17045,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-04",
+          "total": 22,
+          "by_model": {
+            "?": 22
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Waabi Logistics": {
       "latest": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "total": 13,
         "by_model": {
           "?": 13
@@ -17796,12 +18184,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-04",
+          "total": 13,
+          "by_model": {
+            "?": 13
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Bot Auto TX": {
       "latest": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "total": 13,
         "by_model": {
           "?": 13
@@ -18814,6 +19215,19 @@
         },
         {
           "date": "2026-12-03",
+          "total": 13,
+          "by_model": {
+            "?": 13
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
+        },
+        {
+          "date": "2026-12-04",
           "total": 13,
           "by_model": {
             "?": 13

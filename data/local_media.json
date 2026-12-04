@@ -1915,6 +1915,31 @@
       "city": "Astana KZ",
       "site": "tengrinews.kz",
       "name": "Tengrinews"
+    },
+    {
+      "city": "Malaga ES",
+      "site": "diariosur.es",
+      "name": "Diario SUR"
+    },
+    {
+      "city": "Malaga ES",
+      "site": "malagahoy.es",
+      "name": "Málaga Hoy"
+    },
+    {
+      "city": "Malaga ES",
+      "site": "laopiniondemalaga.es",
+      "name": "La Opinión de Málaga"
+    },
+    {
+      "city": "Malaga ES",
+      "site": "surinenglish.com",
+      "name": "Sur in English"
+    },
+    {
+      "city": "Malaga ES",
+      "site": "thelocal.es",
+      "name": "The Local Spain"
     }
   ],
   "Nuro": [

@@ -184,6 +184,28 @@
         "https://zagdaily.com/connected/bolt-plans-driverless-vehicle-pilot-in-helsinki-region-for-2027/",
         "https://dealroom.co/news/174915-bolt-targets-2027-driverless-pilot-across-helsinki-region/"
       ]
+    },
+    {
+      "id": "pony-malaga-2026-12",
+      "announced": "2026-12-03",
+      "partners": [
+        "小马智行 (Pony.ai)",
+        "Málaga 市政府"
+      ],
+      "vehicle_provider": "小马智行第七代（Gen-7）Robotaxi（整车型号未披露）",
+      "l4_tech_provider": "小马智行",
+      "l4_provider_type": "l4_player",
+      "l4_basis": "2026-12-03 CnEVPost / 中文报道：Bolt 提供本地出行平台与运营资源，小马智行提供自动驾驶技术与车辆部署，马拉加市政府支持本地落地；motor.es 写明使用 Pony.ai Gen-7 系统",
+      "bolt_role": "本地出行平台与运营（验证、维护、车队监控、远程协助）",
+      "scale": "未披露车队规模；首批车辆 2027 年 Q1 抵达马拉加",
+      "cities": [
+        "Málaga (ES)"
+      ],
+      "status": "已宣布；先做基础设施、测绘与运营区域验证，再在 DGT ES-AV 框架下带安全员测试，收费载客待审批",
+      "sources": [
+        "https://cnevpost.com/2026/12/03/pony-ai-partners-bolt-robotaxis-spain/",
+        "https://www.motor.es/noticias/bolt-coches-autonomos-malaga-2027-2026118048.html"
+      ]
     }
   ],
   "seen": [
@@ -308,6 +330,14 @@
       "first_seen": "2026-11-28",
       "title": "Bolt Begins Self-Driving Operations in Luxembourg",
       "note": "Bolt 宣布在卢森堡 Bissen、Niederanven 两个市镇的公共道路开始 L4 自动驾驶运行：5 辆车、搭载小马智行第七代自动驾驶系统、每车配受训安全员，依据卢森堡交通与公共工程部国家科学测试许可（11 月 1 日生效）；暂不载客，公众乘车待与当局商定的后续阶段。Smart Cities World、Zag Daily、Shattered 同为 2026-11-26（无具体时刻）；Luxembourg Times 北京时间 11-27 17:15 跟进。首发早于 11-28 日报窗口（11-27 09:00 北京＝11-27 02:00 CET），未收录进 daily；11-27 期把 RTL Today 同题稿误判为 6 月旧项目"
+    },
+    {
+      "url": "https://cnevpost.com/2026/12/03/pony-ai-partners-bolt-robotaxis-spain/",
+      "date": "2026-12-03",
+      "published_at": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "title": "Pony AI partners with Bolt to bring robotaxis to Spain",
+      "note": "CnEVPost 北京时间 12-03 13:05，称 announced on Thursday；motor.es 12-03 09:00（CET）；智通/部分中文稿称 12月2日宣布，但未找到早于 12-03 09:00 北京的原始稿。已收录进 12-04 daily（国内 L4 小马智行条目）"
     }
   ]
 }
