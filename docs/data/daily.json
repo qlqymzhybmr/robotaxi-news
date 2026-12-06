@@ -1,5 +1,55 @@
 [
   {
+    "date": "2026-12-06",
+    "items": [
+      {
+        "id": "2026-12-06-001",
+        "date": "2026-12-06",
+        "company": "Waymo",
+        "company_slug": "waymo",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Waymo：12月5日，因降雪天气暂停丹佛全部载客服务，恢复时间未定",
+        "summary_html": "<p><b>12月5日（周六，当地时间）</b>，Waymo 通过 App 推送通知 <b>丹佛</b> 用户，因天气原因 <b>暂停</b> 当地自动驾驶载客服务，称 <b>路况改善后恢复</b>，未给出具体恢复时间。当地气象预报 <b>5日夜间至6日</b> 将有新一轮降雪。</p><p>Waymo 此前几天曾向媒体介绍丹佛 <b>首个冬季</b> 的准备工作，并表示在恶劣冬季天气下可能 <b>减少或临时暂停</b> 服务。除 App 通知外，未见 Waymo 进一步声明，暂停期间的车队安排未披露。<b>此前11月18日</b>，Waymo 曾因湾区暴雨暂停当地服务，11月19日恢复。</p>",
+        "source_name": "KDVR 2026-12-05",
+        "source_url": "https://kdvr.com/news/local/waymo-temporarily-pauses-services-in-denver-due-to-weather/",
+        "published_at": "2026-12-05",
+        "rating": 3,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-06-002",
+        "date": "2026-12-06",
+        "company": "小鹏",
+        "company_slug": "xpeng",
+        "group": "国内",
+        "sub_group": "国内新势力 / 传统 OEM",
+        "title": "小鹏：12月5日，何小鹏在12周年司庆上称Robotaxi「小鹏悠游」本月面向公众开放",
+        "summary_html": "<p><b>12月5日</b>，小鹏举办 <b>12周年司庆</b>，何小鹏在下午的 <b>HOME 12周年家庭故事会</b> 上称，Robotaxi <b>\"悠游\"（XPENG YOYO）本月面向公众开放</b>，团队 <b>\"8个月跑出行业11年的进度\"</b>。开放城市、具体日期、是否取消邀请码及安全员配置均未说明。</p><p><b>此前10月8日</b>，小鹏 Robotaxi 定名「小鹏悠游」，上线微信打车小程序，以 <b>邀请码</b> 方式向非员工公众开放体验；<b>10月26日</b> 获广州 <b>L4 级示范运营资质</b>；<b>11月25日</b> 开启 <b>主驾无安全员载客体验</b>。同场披露前11个月 <b>海外交付超8.6万台</b>（同比 <b>2.2倍</b>）。</p>",
+        "source_name": "新浪 2026-12-05",
+        "source_url": "https://www.sina.cn/weibo/detail/5372830352935589.html",
+        "published_at": "2026-12-05",
+        "rating": 2,
+        "lang": "zh"
+      },
+      {
+        "id": "2026-12-06-003",
+        "date": "2026-12-06",
+        "company": "行业",
+        "company_slug": "industry",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "德州 DMV：12家共登记4,235辆，12家数量与VIN集合均无变化",
+        "summary_html": "<p><b>12月6日09:47（北京时间）</b>，逐家抓取德州 TxMCCS 官方登记快照，<b>12家请求全部成功</b>，快照日期均为当日。对比 <b>12月5日</b> 快照，12家新增、移除 VIN 均为 <b>0</b>，数量与 VIN 集合均无变化。<b>Tesla Robotaxi 1,958辆</b>（Cybercab 1,224 / Model Y 734，沿用此前按 VIN 前缀推断的分布）、<b>Waymo 1,530辆</b>（I-PACE 892 / RT 638）。</p><p><b>Tesla Robotaxi 1,958辆</b>、<b>Waymo 1,530辆</b>、Avride 344、Aurora 91、Zoox 85、Gatik AI 64、Nuro 47、Kodiak Robotics 36、Torc Robotics 32、May Mobility 22、Waabi Logistics 13、Bot Auto TX 13。合计 <b>4,235辆</b>，对比9月3日基线（2,111辆）净增 <b>2,124辆</b>；Tesla 较基线（420辆）净增 1,538辆，Waymo 较基线（988辆）净增 542辆。这是12家已追踪玩家的合计，不是全州企业普查；<b>登记车辆不等于实际运营车队</b>，快照晚于09:00新闻截止；官方接口不返回车型字段。</p>",
+        "source_name": "Automated Motor Vehicles：Waymo 登记接口",
+        "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies/07ebbc43-ae5b-42ca-a712-d9d5ce5b3516/automated-motor-vehicles?limit=100&offset=0",
+        "published_at": "2026-12-06",
+        "rating": 1,
+        "lang": "en"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "items": [
       {
