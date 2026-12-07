@@ -24,7 +24,7 @@
               },
               {
                 "label": "b",
-                "content_html": "<b>12月3日</b>，Tesla年度股东大会称<b>德州已有1,000+辆Cybercab</b>，全车队累计自动驾驶里程1,000万英里，Robotaxi目前在奥斯汀、达拉斯、休斯顿、圣安东尼奥、沃斯堡、迈阿密、坦帕、奥兰多8城提供服务，<b>下一批开放城市为拉斯维加斯、杰克逊维尔、凤凰城。</b>",
+                "content_html": "<b>12月3日</b>，Tesla年度股东大会<b>称德州已有1,000+辆Cybercab</b>，<b>下一批开放城市为拉斯维加斯、杰克逊维尔、凤凰城。</b>Tesla&nbsp;Robotaxi目前在奥斯汀、达拉斯、休斯顿、圣安东尼奥、沃斯堡、迈阿密、坦帕、奥兰多8城提供服务。",
                 "daily_ids": [
                   "2026-12-04-001"
                 ]
@@ -41,7 +41,7 @@
           {
             "company": "Waymo",
             "company_slug": "waymo",
-            "headline_html": "<b>Waymo：因降雪暂停丹佛载客服务；青少年账户新增覆盖6城</b>",
+            "headline_html": "<b>Waymo：因降雪暂停丹佛载客服务；青少年账户新增6城覆盖</b>",
             "sub_items": [
               {
                 "label": "a",
@@ -62,11 +62,11 @@
           {
             "company": "Motional/Uber",
             "company_slug": "motional",
-            "headline_html": "<b>Motional/Uber：拉斯维加斯Robotaxi转为全无人商业载客运营</b>",
+            "headline_html": "<b>Motional/Uber：拉斯维加斯Robotaxi转为全无人商业运营</b>",
             "sub_items": [
               {
                 "label": "a",
-                "content_html": "<div><b style=\"font-size: 0.875rem;\">12月2日，Motional与Uber在美国拉斯维加斯上线全无人 Robotaxi 商业服务</b><span style=\"font-size: 0.875rem;\">，</span><span style=\"font-size: 0.875rem;\">&nbsp;</span><span style=\"font-size: 0.875rem;\">服务区内下单 UberX、Uber Electric、Uber Comfort 或 Uber Comfort Electric 的乘客，有机会匹配到车内无安全员的现代 IONIQ 5 Robotaxi。车费不加价，按原订单档位计算。此前2026年3月，Motional在拉斯维加斯Uber平台上线有安全员商业运营。</span></div>",
+                "content_html": "<div><b style=\"font-size: 0.875rem;\">12月2日，Motional与Uber在美国拉斯维加斯上线全无人 Robotaxi 商业运营服务</b><span style=\"font-size: 0.875rem;\">，</span><span style=\"font-size: 0.875rem;\">&nbsp;</span><span style=\"font-size: 0.875rem;\">服务区内下单 UberX/ Electric/ Comfort/ Comfort Electric 的乘客，有机会匹配到车内无安全员的现代 IONIQ 5 Robotaxi，车费不加价，按原订单档位计算。此前2026年3月，Motional在拉斯维加斯Uber平台上线有安全员商业运营服务。</span></div>",
                 "daily_ids": [
                   "2026-12-03-004"
                 ]
@@ -76,11 +76,11 @@
           {
             "company": "Zoox",
             "company_slug": "zoox",
-            "headline_html": "<b>Zoox：旧金山服务区扩大至覆盖几乎全城</b>",
+            "headline_html": "<b>Zoox：宣称旧金山服务区扩大至覆盖几乎全城</b>",
             "sub_items": [
               {
                 "label": "a",
-                "content_html": "<b>12月1日</b>，Zoox宣布<b>旧金山服务区扩大至覆盖几乎全城（nearly the entire city）</b>，同时扩充Robotaxi车队并延长运营时间（每日7:00至次日2:00）。此前2026年3月，Zoox旧金山服务区扩大至原来的约4倍。",
+                "content_html": "<b>12月1日</b>，Zoox宣称<b>旧金山服务区扩大至覆盖几乎全城（nearly the entire city）</b>，但实测用户仍需要通过waitlist轮候。<br>",
                 "daily_ids": [
                   "2026-12-02-002"
                 ]
@@ -140,25 +140,11 @@
                 ]
               }
             ]
-          },
-          {
-            "company": "曹操出行",
-            "company_slug": "caocao",
-            "headline_html": "<b>曹操出行：将在杭州、苏州推进第二代Robotaxi无人化验证</b>",
-            "sub_items": [
-              {
-                "label": "a",
-                "content_html": "<b>12月4日</b>，曹操出行称将在<b>杭州、苏州加速推进第二代Robotaxi无人化能力验证</b>，主要拓展场站接驳、主城出行和旅游专线三类场景，目前第二代Robotaxi已在7个城市及地区布局，车队超250辆。",
-                "daily_ids": [
-                  "2026-12-05-008"
-                ]
-              }
-            ]
           }
         ]
       }
     ],
-    "edited_at": "2026-12-07T06:21:58.790Z"
+    "edited_at": "2026-12-07T07:04:40.374Z"
   },
   {
     "week_id": "2026-W48",
