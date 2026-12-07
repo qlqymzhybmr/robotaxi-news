@@ -1,5 +1,55 @@
 [
   {
+    "date": "2026-12-07",
+    "items": [
+      {
+        "id": "2026-12-07-001",
+        "date": "2026-12-07",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月6日，网友发布Cybercab在迈阿密附近高速公路行驶、车内无人的画面",
+        "summary_html": "<p><b>Sawyer Merritt</b> 于北京时间 <b>12月7日 05:08</b>（美国东部时间 12月6日 16:08）在 X 发帖称，<b>Cybercab</b> 在 <b>迈阿密</b> 附近的 <b>高速公路（highway）</b> 上行驶，<b>车内无人</b>，原文用语为 <b>\"Fully Unsupervised Tesla Cybercab\"</b>。画面拍摄者、拍摄时间、具体路段及是否为载客行程均未说明，Tesla 官方未就此发声。</p><p><b>此前12月1日</b>，Tesla 宣布 <b>12月10日</b> 在迈阿密开放 <b>Cybercab 公众载客</b>，迈阿密将是德州以外首个 Cybercab 运营城市（12/02 已报）；Cybercab 公众服务是否包含高速路段尚未公布。</p>",
+        "source_name": "X @SawyerMerritt 2026-12-06",
+        "source_url": "https://x.com/SawyerMerritt/status/2129684490310070560",
+        "published_at": "2026-12-06",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-07-002",
+        "date": "2026-12-07",
+        "company": "Motional",
+        "company_slug": "motional",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Motional：12月6日，CEO Laura Major谈拉斯维加斯无人化背后的AI改造与现代汽车下一代平台",
+        "summary_html": "<p><b>12月6日（太平洋时间 09:05）</b>，TechCrunch Mobility 刊发对 <b>Motional 总裁兼 CEO Laura Major</b> 的访谈。Major 称深度学习 <b>\"changed everything\"</b>，Motional 车端系统由 <b>CNN 转向 Transformer</b> 后预测能力 <b>\"dramatically improved\"</b>；下一代平台将与 <b>现代汽车（Hyundai）</b> 合作，以 <b>\"scale in an affordable way\"</b>。</p><p>她表示拉斯维加斯服务 <b>\"no curated pickup points, at all\"</b>，上下车点即 Uber 上车点，公司 <b>\"not car limited\"</b>。访谈未披露车队规模、新城市或时间表。Motional 与 Zoox 为同一城市 Uber App 上的首批两家 Robotaxi 公司。<b>此前12月2日</b>，Motional 经 Uber 在 <b>拉斯维加斯</b> 上线全无人 Robotaxi 服务（12/03 已报）。</p>",
+        "source_name": "TechCrunch 2026-12-06",
+        "source_url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+        "published_at": "2026-12-06",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-07-003",
+        "date": "2026-12-07",
+        "company": "行业",
+        "company_slug": "industry",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "德州 DMV：12家共登记4,235辆，12家数量与VIN集合均无变化",
+        "summary_html": "<p><b>12月7日09:31（北京时间）</b>，逐家抓取德州 TxMCCS 官方登记快照，<b>12家请求全部成功</b>，快照日期均为当日。对比 <b>12月6日</b> 快照，12家新增、移除 VIN 均为 <b>0</b>，数量与 VIN 集合均无变化（连续第 2 天零变化）。<b>Tesla Robotaxi 1,958辆</b>（Cybercab 1,224 / Model Y 734，沿用此前按 VIN 前缀推断的分布）、<b>Waymo 1,530辆</b>（I-PACE 892 / RT 638）。</p><p><b>Tesla Robotaxi 1,958辆</b>、<b>Waymo 1,530辆</b>、Avride 344、Aurora 91、Zoox 85、Gatik AI 64、Nuro 47、Kodiak Robotics 36、Torc Robotics 32、May Mobility 22、Waabi Logistics 13、Bot Auto TX 13。合计 <b>4,235辆</b>，对比9月3日基线（2,111辆）净增 <b>2,124辆</b>；Tesla 较基线（420辆）净增 1,538辆，Waymo 较基线（988辆）净增 542辆。这是12家已追踪玩家的合计，不是全州企业普查；<b>登记车辆不等于实际运营车队</b>，快照晚于09:00新闻截止；官方接口不返回车型字段。</p>",
+        "source_name": "Automated Motor Vehicles：Waymo 登记接口",
+        "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies/07ebbc43-ae5b-42ca-a712-d9d5ce5b3516/automated-motor-vehicles?limit=100&offset=0",
+        "published_at": "2026-12-07",
+        "rating": 1,
+        "lang": "en"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "items": [
       {
