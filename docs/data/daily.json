@@ -1,5 +1,115 @@
 [
   {
+    "date": "2026-12-09",
+    "items": [
+      {
+        "id": "2026-12-09-001",
+        "date": "2026-12-09",
+        "company": "Waymo",
+        "company_slug": "waymo",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Waymo：12月8日，在得州和佛州五个都会区扩大服务范围，合计新增超过230平方英里",
+        "summary_html": "<p><b>12月8日</b>，Waymo 官方博客与 X 账号称，在 <b>得州和佛州的五个都会区</b> 新增 <b>\"more than 230 square miles\"</b> 服务范围。据当地媒体，<b>佛州坦帕</b> 新增 <b>45 平方英里</b>，南起 <b>Ballast Point</b>、北至 <b>Uptown</b>，总面积超过 <b>90 平方英里</b>，周二（12月8日）起生效；<b>佛州奥兰多</b> 新增 <b>61 平方英里</b>，向 Williamsburg 以南、<b>I-4 以西</b> 延伸，总面积超过 <b>180 平方英里</b>。</p><p>Waymo 博客称 <b>达拉斯</b> 向北扩展，<b>休斯敦</b> 新增市中心以东社区与 <b>The Heights</b> 更多区域，<b>迈阿密</b> 向西扩展并覆盖更多 <b>Doral</b> 区域，三城未披露各自面积。服务为全无人网约车，通过 <b>Waymo App</b> 叫车，原文未提及 Waitlist、机场或高速公路。<b>此前9月</b>，Waymo 坦帕上线时服务范围为 <b>~50 平方英里</b>。</p>",
+        "source_name": "Waymo Blog 2026-12-08",
+        "source_url": "https://waymo.com/blog/shorts/holidays-expansion-26/",
+        "published_at": "2026-12-08",
+        "rating": 3,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-09-002",
+        "date": "2026-12-09",
+        "company": "Waymo",
+        "company_slug": "waymo",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Waymo：12月8日，丹佛因降雪暂停服务4天后于周二早间恢复",
+        "summary_html": "<p>据 Denver Gazette <b>12月8日</b> 报道，该报从 <b>周五（12月4日）至周一（12月7日）</b> 多次查看 Waymo App，<b>丹佛</b> 服务均显示因天气暂停，<b>周二（12月8日）早间</b> 恢复。美国国家气象局（NWS）称此次降雪丹佛市区 <b>2.5 英寸</b>、丹佛国际机场 <b>3 英寸</b>，Waymo 目前不在机场运营。</p><p>Waymo 官网称，在开发冬季路况自动驾驶能力期间，有时需要 <b>减速、限制服务或完全暂停载客</b>；Waymo 未回应该报置评请求。此前 KDVR 报道，Waymo 曾表示在严重冬季天气下可能减少或临时暂停丹佛服务。</p>",
+        "source_name": "Denver Gazette 2026-12-08",
+        "source_url": "https://www.denvergazette.com/2026/12/08/waymo-service-paused-denver-snow/",
+        "published_at": "2026-12-08",
+        "rating": 3,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-09-003",
+        "date": "2026-12-09",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月8日，发布2026年假日更新，FSD v15列为首项，Tesla称\"rolling out shortly\"",
+        "summary_html": "<p><b>12月8日</b>，Tesla 公布 <b>2026 Holiday Update</b>，<b>FSD v15</b> 列在首位。Tesla 称该版本对安全关键场景的处理提升 <b>\"25x\"</b>（未给出对比基线），新增 <b>Tesla Reality View</b>（实时显示 FSD 规划路径，驾驶员可修改）、按车队偏好学习行程起止路线选择、识别标志 / 动物 / 杂物 / 坑洼 / 积水、在测速摄像头前减速等功能，宣传图写有 <b>\"Neural Network unified with Robotaxi\"</b>。</p><p>Tesla 称假日更新 <b>\"rolling out shortly\"</b>，未说明 FSD v15 适用硬件；<b>HW3</b> 车辆仍运行单独的 v14 \"Lite\" 分支。<b>此前11月21日</b>，FSD v15 开始向首批车主推送，<b>12月7日</b> 北美开始推送 v15.0.3。其余更新包括 Intel 芯片 Model 3/Y 支持 Grok 等。以上为私家车 L2 场景。</p>",
+        "source_name": "Electrek 2026-12-08",
+        "source_url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
+        "published_at": "2026-12-08",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-09-004",
+        "date": "2026-12-09",
+        "company": "Lyft",
+        "company_slug": "lyft",
+        "group": "国外",
+        "sub_group": "国外出行平台",
+        "title": "Lyft：12月8日，更新用户协议，12月15日起要求美国乘客共享手机实时运动数据，称用于监控自动驾驶行程",
+        "summary_html": "<p>据 WKRN <b>12月8日</b> 报道，Lyft 更新后的用户协议 <b>12月15日</b> 生效，要求 <b>美国乘客</b> 共享手机 <b>实时运动数据</b>（加速度、海拔等），Lyft 称这些数据用于 <b>监控自动驾驶行程</b> 并响应安全事件。此前运动数据追踪仅适用于司机及电单车 / 滑板车用户；新协议同时删去了不向第三方出售用户信息换取金钱的承诺。</p><p><b>此前9月9日</b>，Lyft 在 <b>纳什维尔</b> 开始向乘客派 <b>Waymo</b> 全无人车辆，乘客可拒绝或关闭自动驾驶匹配，行程须起止于 Waymo 纳什维尔服务区内。</p>",
+        "source_name": "WKRN 2026-12-08",
+        "source_url": "https://www.wkrn.com/news/local-news/nashville/lyft-expanding-phone-tracking-to-support-driverless-rides-in-nashville/",
+        "published_at": "2026-12-08",
+        "rating": 1,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-09-005",
+        "date": "2026-12-09",
+        "company": "萝卜快跑",
+        "company_slug": "apollo",
+        "group": "国内",
+        "sub_group": "国内 L4",
+        "title": "萝卜快跑：12月8日，迪拜全无人服务扩展至JLT、Dubai Hills和Al Barsha，运营时间延长至7am-11pm",
+        "summary_html": "<p>据 Khaleej Times <b>12月8日</b> 报道，萝卜快跑（Apollo Go）迪拜 <b>全无人</b> 网约车服务于 <b>12月4日（周五）</b> 新增 <b>朱美拉湖塔（Jumeirah Lakes Towers，JLT）</b>、<b>Dubai Hills</b> 与 <b>Al Barsha</b> 三个区域，运营时间延长至 <b>7am-11pm</b>；乘客通过 <b>Apollo Go App</b> 选择服务区内上下车点叫车。百度 X 账号称此次扩区是继 <b>11月</b> 新增 <b>Al Quoz</b> 之后的又一扩展。</p><p>公司称迪拜车队规模自 <b>26年3月</b> 启动全无人商业运营以来 <b>已翻倍</b>，未披露具体车辆数和票价。<b>此前3月30日</b>，迪拜在 <b>Umm Suqeim</b> 与 <b>Jumeirah</b> 启动全无人商业运营（萝卜快跑首批 <b>50 辆</b>）；<b>8月20日</b> 起 Uber 乘客也可匹配到萝卜快跑车辆。</p>",
+        "source_name": "Khaleej Times 2026-12-08",
+        "source_url": "https://www.khaleejtimes.com/uae/transport/driverless-taxis-available-jlt-dubai-hills-al-barsha",
+        "published_at": "2026-12-08",
+        "rating": 3,
+        "lang": "zh"
+      },
+      {
+        "id": "2026-12-09-006",
+        "date": "2026-12-09",
+        "company": "行业",
+        "company_slug": "industry",
+        "group": "国内",
+        "sub_group": "国内 L4",
+        "title": "行业：12月8日，北京智驾专属车险公布首批适用范围，L2覆盖8家车企372款车型，并纳入北汽L3车辆和卓越远方L4车辆",
+        "summary_html": "<p>据快科技 <b>12月8日</b> 援引《财经》杂志报道，北京 <b>智能网联新能源汽车商业保险（智驾险）</b> 已在北京试点上线，首批 L2 家用车适用 <b>北汽、理想、小米、赛力斯、蔚来、吉利、一汽和小鹏 8 家车企</b> 的 <b>372 款</b> 车型，同时将 <b>北汽 L3 级车辆</b> 及 <b>卓越远方在北京高级别自动驾驶示范区运营的 L4 级车辆</b> 纳入保障范围；在京合法测试或取得道路使用资格的 L3/L4 车辆也可适用相应专属产品。</p><p>适用车型以 <b>北京保险行业协会</b> 公布的名录为准，仅限新能源车，具备辅助驾驶功能的燃油车不适用。<b>此前3月29日</b>，北京金融监管局在中关村论坛宣布启动 L2 至 L4 全级别适配的智驾险开发应用。承保公司、保费和保障细节原文未说明。</p>",
+        "source_name": "快科技 2026-12-08",
+        "source_url": "https://news.mydrivers.com/1/1171/1171814.htm",
+        "published_at": "2026-12-08",
+        "rating": 2,
+        "lang": "zh"
+      },
+      {
+        "id": "2026-12-09-007",
+        "date": "2026-12-09",
+        "company": "行业",
+        "company_slug": "industry",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "德州 DMV：12家共登记4,236辆，全部数量与VIN集合均无变化",
+        "summary_html": "<p><b>12月9日09:31（北京时间）</b>，逐家抓取德州 TxMCCS 官方登记快照，<b>12家请求全部成功</b>，快照日期均为当日。对比 <b>12月8日</b> 快照，12 家新增、移除 VIN 均为 <b>0</b>，数量与 VIN 集合均无变化。</p><p><b>Tesla Robotaxi 1,958辆</b>（Cybercab 1,224 / Model Y 734，沿用此前按 VIN 前缀推断的分布）、<b>Waymo 1,531辆</b>（I-PACE 892 / RT 639，按 VIN 前缀推断）、Avride 344、Aurora 91、Zoox 85、Gatik AI 64、Nuro 47、Kodiak Robotics 36、Torc Robotics 32、May Mobility 22、Waabi Logistics 13、Bot Auto TX 13。合计 <b>4,236辆</b>，对比9月3日基线（2,111辆）净增 <b>2,125辆</b>；Tesla 较基线（420辆）净增 1,538辆，Waymo 较基线（988辆）净增 543辆。这是12家已追踪玩家的合计，不是全州企业普查；<b>登记车辆不等于实际运营车队</b>，快照晚于09:00新闻截止，不能推定登记变更发生时刻；官方接口不返回车型字段。</p>",
+        "source_name": "Automated Motor Vehicles：Waymo 登记接口",
+        "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies/07ebbc43-ae5b-42ca-a712-d9d5ce5b3516/automated-motor-vehicles?limit=100&offset=0",
+        "published_at": "2026-12-09",
+        "rating": 1,
+        "lang": "en"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "items": [
       {
