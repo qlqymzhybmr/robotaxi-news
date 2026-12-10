@@ -1,0 +1,49 @@
+"""把 data/topics/*.json 专题台账汇总成网页用的 docs/data/topics.json。
+
+台账是工作底稿（含召回配置、去重记录），网页只需要「核心问题 + 当前判断 + 状态表 + 时间线 +
+最近收录的报道」。每次 Phase 4c 更新台账后运行一次；台账没变化时输出不变，git 不会产生 diff。
+
+    python scripts/build_topics_data.py
+"""
+import json
+from pathlib import Path
+
+TOPICS_DIR = Path("data/topics")
+OUT = Path("docs/data/topics.json")
+RECENT_SEEN = 30
+
+
+def _date_key(s: str) -> str:
+    # 时间线里有「2026 年初」「2026-12 初」这类模糊日期，只取数字部分排序
+    digits = "".join(ch if ch.isdigit() else "-" for ch in s).strip("-")
+    parts = [p for p in digits.split("-") if p][:3]
+    while len(parts) < 3:
+        parts.append("00")
+    return "-".join(p.zfill(2) for p in parts)
+
+
+def main() -> None:
+    topics = []
+    for p in sorted(TOPICS_DIR.glob("*.json")):
+        t = json.loads(p.read_text(encoding="utf-8"))
+        seen = sorted(t.get("seen", []), key=lambda s: s.get("published_at", ""), reverse=True)
+        topics.append({
+            "id": t["id"],
+            "title": t["title"],
+            "active": t.get("active", False),
+            "created": t.get("created"),
+            "core_question": t.get("core_question"),
+            "answer_options": t.get("answer_options", []),
+            "signals": t.get("signals", {}),
+            "assessment": t.get("assessment", {}),
+            "watchlist": t.get("watchlist", []),
+            "timeline": sorted(t.get("timeline", []), key=lambda e: _date_key(e.get("date", "")), reverse=True),
+            "recent": seen[:RECENT_SEEN],
+        })
+    topics.sort(key=lambda t: (not t["active"], t["id"]))
+    OUT.write_text(json.dumps({"topics": topics}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"wrote {OUT} topics={len(topics)}")
+
+
+if __name__ == "__main__":
+    main()

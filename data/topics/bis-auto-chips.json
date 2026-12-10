@@ -1,0 +1,298 @@
+{
+  "_comment": "专题追踪台账（一个专题一个文件）。daily-fetch 的 Phase 4c 每天读：recall 给 scripts/fetch_topics.py 召回用；Claude 核实候选后更新 seen / timeline / watchlist / assessment；scripts/build_topics_data.py 把全部台账汇总到 docs/data/topics.json 供网页「专题追踪」tab 展示。写入一律用 Python json.load/json.dump。",
+  "_schema": {
+    "signals": "每条进展归入一类信号，用于判断核心问题的走向",
+    "timeline[]": "{date: 事件发生日 YYYY-MM-DD, event: 一句话事实, signal: signals 的 key, source: 来源名, url, verified: official（官方原文）/ media（媒体报道，未见官方）/ secondhand（转述的转述）}",
+    "watchlist[]": "重点芯片/公司状态表：{company, chip, node, foundry, status, as_of, basis, url}；status 只写原文说法",
+    "assessment": "对 core_question 的当前判断：{as_of, lean: answer_options 的 id, confidence: 低/中/高, summary, reasons[], watch_for[]}；只有出现新信号才改，改的时候把旧判断追加进 history",
+    "seen[]": "{url, title, published_at, first_seen, signal, in_daily: 是否同时写进了日报}；按 url 去重"
+  },
+  "id": "bis-auto-chips",
+  "title": "BIS 芯片管制 × 智驾芯片供给",
+  "active": true,
+  "created": "2026-12-10",
+  "origin": "2026-12-10 用户要求单独关注：晚点 Auto《芯片管制收紧，汽车智驾可能成为第一批受害者》（2026-12-08）",
+  "core_question": "国内车企/智驾芯片公司在台积电、三星代工的先进制程（7nm、5nm 及更先进）智驾芯片，今后是「正常申报就能拿到，只是时间问题」，还是「很难拿到」？",
+  "answer_options": [
+    {
+      "id": "time_issue",
+      "label": "正常申报能拿到，主要是排队时间问题"
+    },
+    {
+      "id": "split",
+      "label": "分化：中低算力量产芯片能批，高算力新品/3nm 难批"
+    },
+    {
+      "id": "hard",
+      "label": "很难拿到：普遍拒批或长期冻结"
+    }
+  ],
+  "signals": {
+    "approve": "放行：拿到 CCATS 分类裁定/出口许可、代工厂恢复交付、公开的获批名单",
+    "tighten": "收紧：新规则或条文修订、拒批案例、实体清单新增智驾/车规芯片公司、代工厂暂停扩大",
+    "queue": "排队：审批周期、排队规模、BIS 人手、库存可撑时长等时间维度数据",
+    "substitute": "替代：换高通/英伟达/国产芯片、转国产晶圆厂、IP 授权等备份方案",
+    "context": "背景：政策解读、行业影响评估、不直接改变判断的信息"
+  },
+  "recall": {
+    "google_news": {
+      "zh": [
+        "BIS 芯片 管制 汽车",
+        "出口管制 智驾芯片",
+        "台积电 车规芯片 暂停",
+        "芯片 出口管制 地平线 OR 黑芝麻 OR 蔚来 OR 理想 OR 小鹏",
+        "CCATS 芯片",
+        "美国商务部 芯片 审批 车企",
+        "先进制程 车规芯片 许可"
+      ],
+      "en": [
+        "BIS export controls automotive chips China",
+        "TSMC China automotive chip export license",
+        "foundry due diligence rule China chip designers",
+        "\"Bureau of Industry and Security\" semiconductor rule",
+        "Horizon Robotics export control chip",
+        "China autonomous driving chip export controls"
+      ]
+    },
+    "feeds": [
+      {
+        "name": "Federal Register · BIS",
+        "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau",
+        "match_groups": [
+          [
+            "semiconductor",
+            "integrated circuit",
+            "advanced computing",
+            "foundr",
+            "entity list",
+            "3a090",
+            "export administration regulations"
+          ]
+        ]
+      }
+    ],
+    "scan_media_feeds": true,
+    "match_groups": [
+      [
+        "bis",
+        "出口管制",
+        "管制",
+        "实体清单",
+        "entity list",
+        "export control",
+        "工业与安全局",
+        "industry and security",
+        "ccats",
+        "出口许可",
+        "export license",
+        "断供",
+        "禁令",
+        "审批",
+        "许可证",
+        "暂停",
+        "停止供货",
+        "halt",
+        "suspend",
+        "pause",
+        "restrict",
+        "限制"
+      ],
+      [
+        "芯片",
+        "chip",
+        "semiconductor",
+        "半导体",
+        "台积电",
+        "tsmc",
+        "三星",
+        "samsung",
+        "晶圆",
+        "代工",
+        "foundr",
+        "制程",
+        "纳米",
+        " nm",
+        "3a090",
+        "soc"
+      ]
+    ],
+    "max_per_query": 15
+  },
+  "watchlist": [
+    {
+      "company": "蔚来",
+      "chip": "神玑 NX9031",
+      "node": "5nm",
+      "foundry": "未披露",
+      "status": "已取得美国商务部商品分类裁定（CCATS），可正常投产",
+      "as_of": "2026-12",
+      "basis": "李斌在三季度财报电话会上表示（晚点转述）",
+      "url": "https://tech.ifeng.com/c/8ygngBLtIe2"
+    },
+    {
+      "company": "理想",
+      "chip": "自研智驾芯片",
+      "node": "5nm",
+      "foundry": "未披露",
+      "status": "未披露",
+      "as_of": "2026-12-08",
+      "basis": "晚点：蔚来、理想量产的自研智驾芯片用 5nm",
+      "url": "https://tech.ifeng.com/c/8ygngBLtIe2"
+    },
+    {
+      "company": "地平线",
+      "chip": "主力高阶智驾芯片（征程系列）",
+      "node": "7nm",
+      "foundry": "未披露",
+      "status": "部分芯片审批近收尾，部分仍在申报；库存可撑 4–6 个月，有的仍在出货",
+      "as_of": "2026-12-01",
+      "basis": "余凯微博；摩根士丹利称占出货约 90% 的旗舰芯片已通过实质性分类审查、正式裁定待签发（经阿思达克转述）",
+      "url": "https://tech.ifeng.com/c/8ygngBLtIe2"
+    },
+    {
+      "company": "黑芝麻智能",
+      "chip": "华山 A2000",
+      "node": "7nm",
+      "foundry": "未披露",
+      "status": "已完成美国商务部和国防部审查",
+      "as_of": "2026 年初",
+      "basis": "黑芝麻披露（晚点转述）",
+      "url": "https://tech.ifeng.com/c/8ygngBLtIe2"
+    },
+    {
+      "company": "新芯航途",
+      "chip": "主力高阶智驾芯片",
+      "node": "7nm",
+      "foundry": "未披露",
+      "status": "未披露",
+      "as_of": "2026-12-08",
+      "basis": "晚点",
+      "url": "https://tech.ifeng.com/c/8ygngBLtIe2"
+    },
+    {
+      "company": "小米",
+      "chip": "3nm 芯片",
+      "node": "3nm",
+      "foundry": "未披露",
+      "status": "业内在等审查结果",
+      "as_of": "2026-12-08",
+      "basis": "晚点：业内正等着看小米的 3nm 芯片能否通过审查",
+      "url": "https://tech.ifeng.com/c/8ygngBLtIe2"
+    }
+  ],
+  "assessment": {
+    "as_of": "2026-12-10",
+    "lean": "split",
+    "confidence": "中低",
+    "summary": "按条文看，算力在管制线以下的智驾芯片走正常申报能拿到，难点是时间。排队规模大、库存只够 4–6 个月，时间本身可能造成断供。高算力新品和 3nm 芯片能否获批还看不清。",
+    "reasons": [
+      "条文：11月19日 BIS 新规（FR 2026-23529）后，总部在中国的设计公司做 16/14nm 及更先进制程逻辑芯片，代工厂不能再自行核验「晶体管少于 300 亿颗」来解除「推定受管制」，必须先取得 BIS 的认定。改变的是谁来确认，没有把车规芯片列为禁运品",
+      "条文：性能低于 3A090 门槛（TPP 4800，约合单颗 INT8 600 TOPS）的芯片本身不属于管制品，可以通过分类裁定（CCATS）确认；即使要申请许可，对华出口 TPP<21,000 且带宽<6,500 GB/s 的申请按「个案审查」处理，不是「推定拒绝」",
+      "放行案例：蔚来神玑（5nm）已拿到 CCATS；黑芝麻 A2000 完成审查；地平线占出货约 90% 的旗舰芯片据称已通过实质性审查",
+      "时间：排队超过 100 家企业、300 多款芯片，往年走完流程要 8–12 个月，BIS 处理人手只有个位数，业内担心要等 2 年；车企库存通常 4–6 个月，换芯片平台要 7–8 个月",
+      "不确定：批文针对具体型号，下一代芯片要重新申请；超过管制线的高算力新品会被当作管制品处理；小米 3nm 的审查结果被视为风向标"
+    ],
+    "watch_for": [
+      "台积电、三星恢复或扩大暂停中国车规芯片项目",
+      "首个公开的拒批案例，或 BIS 对车规芯片的政策指引",
+      "新的 CCATS/许可获批披露（尤其高算力新品、3nm）",
+      "审批周期、排队规模的新数据",
+      "车企换平台（高通、英伟达、国产芯片）或转国产晶圆厂的公开动作",
+      "11月19日新规评论期 2027-01-19 截止后的修订"
+    ],
+    "history": []
+  },
+  "timeline": [
+    {
+      "date": "2022-10-07",
+      "event": "美国开始管制高性能芯片对华出口；智驾芯片算力和带宽低于门槛，中国公司仍可在台积电、三星生产",
+      "signal": "context",
+      "source": "晚点 Auto",
+      "url": "https://tech.ifeng.com/c/8ygngBLtIe2",
+      "verified": "media"
+    },
+    {
+      "date": "2025-01-15",
+      "event": "BIS 代工厂尽职调查规则：16/14nm 及更先进制程逻辑芯片默认推定受管制；不带 HBM、晶体管少于 300 亿颗的芯片，代工厂或封测厂核验后可解除推定",
+      "signal": "tighten",
+      "source": "BIS 新闻稿 / Federal Register 2025-00711",
+      "url": "https://media.bis.gov/sites/default/files/documents/FDD%20press%20release.pdf",
+      "verified": "official"
+    },
+    {
+      "date": "2026-01",
+      "event": "BIS 调整对华先进芯片许可审查政策：TPP<21,000 且 DRAM 带宽<6,500 GB/s 的对华申请改为个案审查，其余推定拒绝",
+      "signal": "context",
+      "source": "Morgan Lewis；条文见 FR 2026-23529",
+      "url": "https://www.morganlewis.com/pubs/2026/01/bis-revises-export-review-policy-for-advanced-ai-chips-destined-for-china-and-macau",
+      "verified": "official"
+    },
+    {
+      "date": "2026 年初",
+      "event": "黑芝麻智能披露华山 A2000 芯片已完成美国商务部和国防部审查",
+      "signal": "approve",
+      "source": "晚点 Auto（转述）",
+      "url": "https://tech.ifeng.com/c/8ygngBLtIe2",
+      "verified": "media"
+    },
+    {
+      "date": "2026-11-19",
+      "event": "BIS 发布并实施临时最终规则（FR 2026-23529）：总部在 D:1/D:4/D:5 国家（含中国）的 IC 设计公司，除非是 Authorized/Approved IC designer，不能再由代工厂/封测厂核验晶体管数量解除「推定受管制」；评论期至 2027-01-19",
+      "signal": "tighten",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "verified": "official"
+    },
+    {
+      "date": "2026-12-01",
+      "event": "地平线余凯微博称部分芯片审批已近收尾、部分仍在申报，库存可撑 4–6 个月，部分芯片仍在出货",
+      "signal": "approve",
+      "source": "余凯微博（晚点转述）",
+      "url": "https://tech.ifeng.com/c/8ygngBLtIe2",
+      "verified": "media"
+    },
+    {
+      "date": "2026-12 初",
+      "event": "蔚来李斌在三季度财报电话会上称，神玑芯片已取得美国商务部商品分类裁定（CCATS），可正常投产",
+      "signal": "approve",
+      "source": "晚点 Auto（转述）",
+      "url": "https://tech.ifeng.com/c/8ygngBLtIe2",
+      "verified": "media"
+    },
+    {
+      "date": "2026-12-08",
+      "event": "晚点：台积电、三星近期暂停部分中国客户先进制程车规芯片项目，涉及在研和已流片/封测产品；排队企业超过 100 家、300 多款芯片，往年流程 8–12 个月",
+      "signal": "queue",
+      "source": "晚点 Auto",
+      "url": "https://tech.ifeng.com/c/8ygngBLtIe2",
+      "verified": "media"
+    }
+  ],
+  "seen": [
+    {
+      "url": "https://tech.ifeng.com/c/8ygngBLtIe2",
+      "title": "芯片管制收紧，汽车智驾可能成为第一批受害者",
+      "published_at": "2026-12-08",
+      "first_seen": "2026-12-10",
+      "signal": "queue",
+      "in_daily": false
+    },
+    {
+      "url": "https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcmuzk2735386.shtml",
+      "title": "BIS收紧芯片管制！博主：已发布芯片影响不大",
+      "published_at": "2026-12-08",
+      "first_seen": "2026-12-10",
+      "signal": "context",
+      "in_daily": false
+    },
+    {
+      "url": "https://cnevpost.com/2026/12/08/tsmc-samsung-halt-some-chinese-automotive-chip-projects-report/",
+      "title": "TSMC, Samsung reportedly halt some Chinese automotive chip projects as US tightens export controls",
+      "published_at": "2026-12-08",
+      "first_seen": "2026-12-10",
+      "signal": "queue",
+      "in_daily": false,
+      "note": "CnEVPost 英文转述晚点 12-08 报道，同一事件"
+    }
+  ]
+}

@@ -26,6 +26,7 @@
         <button id="tab-daily" class="px-4 py-1.5 rounded-full text-sm font-medium transition-colors" onclick="switchTab('daily')">每日精选</button>
         <button id="tab-selections" class="px-4 py-1.5 rounded-full text-sm font-medium transition-colors" onclick="switchTab('selections')">周报选稿</button>
         <button id="tab-weekly" class="px-4 py-1.5 rounded-full text-sm font-medium transition-colors" onclick="switchTab('weekly')">周报</button>
+        <button id="tab-topics" class="px-4 py-1.5 rounded-full text-sm font-medium transition-colors" onclick="switchTab('topics')">专题追踪</button>
       </nav>
     </div>
 
@@ -137,6 +138,7 @@
     </aside>
   </div>
   <div id="selections-content" class="hidden"></div>
+  <div id="topics-content" class="hidden"></div>
 </main>
 
 <script>
@@ -147,6 +149,7 @@ let pendingSelections = {};
 let selectedCompanies = new Set();
 let currentTab = 'daily';
 let weeklyView = 'classic';
+let topicsData = [];
 
 const GH_OWNER = 'qlqymzhybmr';
 const GH_REPO = 'robotaxi-news';
@@ -168,7 +171,9 @@ let selectedEditImg = null;
 async function init() {
   if (location.hash.startsWith('#weekly')) currentTab = 'weekly';
   else if (location.hash.startsWith('#selections')) currentTab = 'selections';
-  const [d, w, s, wo, aliases] = await Promise.all([fetchJSON('data/daily.json'), fetchJSON('data/weekly.json'), fetchJSON('data/selections.json'), fetchJSON('data/weekly_overrides.json'), fetchJSON('data/company_aliases.json')]);
+  else if (location.hash.startsWith('#topics')) currentTab = 'topics';
+  const [d, w, s, wo, aliases, tp] = await Promise.all([fetchJSON('data/daily.json'), fetchJSON('data/weekly.json'), fetchJSON('data/selections.json'), fetchJSON('data/weekly_overrides.json'), fetchJSON('data/company_aliases.json'), fetchJSON('data/topics.json')]);
+  topicsData = (tp && Array.isArray(tp.topics)) ? tp.topics : [];
   companyAliases = (aliases && aliases.alias && typeof aliases.alias === 'object') ? aliases.alias : {};
   dailyData = Array.isArray(d) ? d : [];
   weeklyData = Array.isArray(w) ? w : [];
@@ -183,6 +188,7 @@ async function init() {
   applyTabUI();
   if (currentTab === 'daily') restoreDailyHash();
   else if (currentTab === 'weekly') restoreWeeklyHash();
+  else if (currentTab === 'topics') renderTopics();
   else renderSelections();
 
   // 首屏已经渲染完毕，再去后台补历史归档（不 await，不阻塞首屏）
@@ -247,6 +253,7 @@ function switchTab(tab) {
   applyTabUI();
   if (tab === 'daily') applyFilters();
   else if (tab === 'weekly') renderWeekly();
+  else if (tab === 'topics') renderTopics();
   else renderSelections();
 }
 
@@ -254,6 +261,10 @@ function applyTabUI() {
   const isDaily = currentTab === 'daily';
   const isWeekly = currentTab === 'weekly';
   const isSelections = currentTab === 'selections';
+  const isTopics = currentTab === 'topics';
+  document.getElementById('topics-content').classList.toggle('hidden', !isTopics);
+  document.getElementById('tab-topics').className = 'px-4 py-1.5 rounded-full text-sm font-medium transition-colors ' + (isTopics ? 'bg-blue-500 text-white' : 'text-gray-600 hover:bg-gray-100');
+  if (isTopics && location.hash !== '#topics') history.replaceState(null, '', '#topics');
   document.getElementById('daily-filters').classList.toggle('hidden', !isDaily);
   document.getElementById('daily-content').classList.toggle('hidden', !isDaily);
   document.getElementById('daily-active-filters').classList.toggle('hidden', !isDaily || document.getElementById('daily-active-filters').childElementCount === 0);
@@ -1443,6 +1454,76 @@ async function copyToOneNote() {
   } catch (e) {
     alert('复制失败，请检查浏览器剪贴板权限：' + e.message);
   }
+}
+
+// ─── Topics tab（专题追踪，数据来自 data/topics/*.json 台账，由 build_topics_data.py 汇总）──
+const TOPIC_SIGNAL_STYLE = {
+  approve:    { label: '放行', cls: 'bg-green-100 text-green-700' },
+  tighten:    { label: '收紧', cls: 'bg-red-100 text-red-700' },
+  queue:      { label: '排队', cls: 'bg-amber-100 text-amber-700' },
+  substitute: { label: '替代', cls: 'bg-purple-100 text-purple-700' },
+  context:    { label: '背景', cls: 'bg-gray-100 text-gray-600' },
+};
+const TOPIC_VERIFIED = { official: '官方原文', media: '媒体报道', secondhand: '转述' };
+
+function topicSignalBadge(sig) {
+  const s = TOPIC_SIGNAL_STYLE[sig] || { label: sig || '—', cls: 'bg-gray-100 text-gray-600' };
+  return `<span class="inline-block shrink-0 px-1.5 py-0.5 rounded text-xs font-medium ${s.cls}">${escHtml(s.label)}</span>`;
+}
+
+function topicLink(text, url) {
+  return url ? `<a href="${escAttr(url)}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">${escHtml(text)}</a>` : escHtml(text);
+}
+
+function renderTopics() {
+  const el = document.getElementById('topics-content');
+  if (!topicsData.length) {
+    el.innerHTML = '<p class="text-sm text-gray-500">暂无专题。</p>';
+    return;
+  }
+  el.innerHTML = topicsData.map((t) => {
+    const a = t.assessment || {};
+    const options = (t.answer_options || []).map((o) => {
+      const on = o.id === a.lean;
+      return `<div class="flex items-start gap-2 px-3 py-2 rounded-lg border ${on ? 'border-blue-400 bg-blue-50 text-blue-900 font-medium' : 'border-gray-200 text-gray-500'}">
+        <span class="shrink-0">${on ? '●' : '○'}</span><span>${escHtml(o.label)}</span></div>`;
+    }).join('');
+    const reasons = (a.reasons || []).map((r) => `<li>${escHtml(r)}</li>`).join('');
+    const watch = (a.watch_for || []).map((r) => `<li>${escHtml(r)}</li>`).join('');
+    const rows = (t.watchlist || []).map((w) => `<tr class="border-t border-gray-100 align-top">
+        <td class="py-2 pr-3 whitespace-nowrap font-medium">${escHtml(w.company)}</td>
+        <td class="py-2 pr-3">${escHtml(w.chip)}</td>
+        <td class="py-2 pr-3 whitespace-nowrap">${escHtml(w.node)}</td>
+        <td class="py-2 pr-3">${topicLink(w.status, w.url)}<div class="text-xs text-gray-400 mt-0.5">${escHtml(w.as_of || '')}${w.basis ? ' · ' + escHtml(w.basis) : ''}</div></td>
+      </tr>`).join('');
+    const timeline = (t.timeline || []).map((e) => `<li class="flex gap-3 py-2 border-t border-gray-100">
+        <span class="shrink-0 w-24 text-xs text-gray-400 pt-0.5">${escHtml(e.date)}</span>
+        <div class="min-w-0 flex-1">
+          <div class="flex items-start gap-2">${topicSignalBadge(e.signal)}<span class="text-sm">${escHtml(e.event)}</span></div>
+          <div class="text-xs text-gray-400 mt-1">${topicLink(e.source || '来源', e.url)} · ${escHtml(TOPIC_VERIFIED[e.verified] || e.verified || '')}</div>
+        </div></li>`).join('');
+    const recent = (t.recent || []).map((s) => `<li class="flex items-start gap-2 py-1.5 border-t border-gray-100 text-sm">
+        <span class="shrink-0 w-24 text-xs text-gray-400 pt-0.5">${escHtml((s.published_at || '').slice(0, 10))}</span>
+        ${topicSignalBadge(s.signal)}<span class="min-w-0">${topicLink(s.title, s.url)}${s.in_daily ? ' <span class="text-xs text-gray-400">（已收进日报）</span>' : ''}</span></li>`).join('');
+    return `<section class="bg-white border border-gray-200 rounded-xl p-4 sm:p-5 mb-6">
+      <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+        <h2 class="text-lg font-bold text-gray-900">${escHtml(t.title)}</h2>
+        <span class="text-xs ${t.active ? 'text-green-600' : 'text-gray-400'}">${t.active ? '追踪中' : '已暂停'} · 判断更新于 ${escHtml(a.as_of || '—')}</span>
+      </div>
+      <p class="text-sm text-gray-600 mb-4"><b>核心问题：</b>${escHtml(t.core_question || '')}</p>
+      <h3 class="text-sm font-semibold text-gray-700 mb-2">当前判断 <span class="font-normal text-gray-400">（置信度：${escHtml(a.confidence || '—')}）</span></h3>
+      <div class="grid gap-2 sm:grid-cols-3 text-sm mb-3">${options}</div>
+      <p class="text-sm text-gray-800 mb-2">${escHtml(a.summary || '')}</p>
+      ${reasons ? `<details class="mb-3" open><summary class="text-sm text-gray-600 cursor-pointer">依据</summary><ul class="list-disc pl-5 mt-1 text-sm text-gray-700 space-y-1">${reasons}</ul></details>` : ''}
+      ${watch ? `<details class="mb-4"><summary class="text-sm text-gray-600 cursor-pointer">接下来盯什么</summary><ul class="list-disc pl-5 mt-1 text-sm text-gray-700 space-y-1">${watch}</ul></details>` : ''}
+      ${rows ? `<h3 class="text-sm font-semibold text-gray-700 mb-1">重点芯片状态</h3>
+        <div class="overflow-x-auto mb-4"><table class="w-full text-sm text-left">
+          <thead><tr class="text-xs text-gray-400"><th class="py-1 pr-3 font-normal">公司</th><th class="py-1 pr-3 font-normal">芯片</th><th class="py-1 pr-3 font-normal">制程</th><th class="py-1 pr-3 font-normal">状态</th></tr></thead>
+          <tbody>${rows}</tbody></table></div>` : ''}
+      ${timeline ? `<h3 class="text-sm font-semibold text-gray-700 mb-1">时间线</h3><ul class="mb-4">${timeline}</ul>` : ''}
+      ${recent ? `<details><summary class="text-sm font-semibold text-gray-700 cursor-pointer">最近收录的报道（${(t.recent || []).length}）</summary><ul class="mt-1">${recent}</ul></details>` : ''}
+    </section>`;
+  }).join('');
 }
 
 // ─── Selections tab ──────────────────────────────────────────────────────────

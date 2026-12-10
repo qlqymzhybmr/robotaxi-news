@@ -59,18 +59,20 @@ build_prompt() {
 - 日报开头的「运行模式」写明补跑及原因；Reddit 与官方新闻室 RSS 只保留最近若干条，补跑召回偏少，在运行统计里注明
 - 德州 DMV 不可回溯：不要运行 track_tx_av_registrations.py，DMV 一节写明本期不可回溯
 - 若 data/daily/ 里已有晚于 ${d} 的日报，先读它的「首发早于窗口」和「核查后暂缓」，避免与之重复或遗漏
-- Uber CEO 访谈 / Bolt 进展：若更晚日期的日报已覆盖回看窗口则不再单独查，在统计里注明"
+- Uber CEO 访谈 / Bolt 进展：若更晚日期的日报已覆盖回看窗口则不再单独查，在统计里注明
+- 专题追踪：照常跑 fetch_topics.py --date ${d}，台账 seen 会去重"
   fi
   cat <<EOF
 跑 robotaxi 新闻（定时任务，无人值守，日报日期 ${d}）。
 
-严格按 SKILL.md 和 workflows/daily-fetch.md 执行完整默认流程 Phase 1–6（含 4b）：
+严格按 SKILL.md 和 workflows/daily-fetch.md 执行完整默认流程 Phase 1–6（含 4b、4c）：
 - 开工前 git pull --ff-only origin main
 - 覆盖窗口：北京时间 ${d} 前一日 09:00 ~ ${d} 09:00，抓取命令用 --date ${d}
 - 写入 data/daily/${d}.md，Phase 3 用 scripts/publish_daily.py ${d} 发布到 docs/data/daily.json
 - 写作风格遵守 style-guide.md，评级参考 important-examples.md
 - 全程自动，不要等待或询问用户；无法核实的条目按规则暂缓并写进运行统计
 - 结束前确认 JSON 校验通过、git diff 只是新增当日数据，然后 git add -A && git commit -m "daily ${d}" && git push（push 冲突先 pull 再推，禁止 force push）
+- Phase 4c 更新了专题台账就运行 scripts/build_topics_data.py，docs/data/topics.json 随当日提交
 - 德州 DMV 汇总在日报文件和汇报里都放在全部新闻之后，不要混在新闻中间
 - 最后按「结束动作」模板输出汇报（critical 告警放最顶部）${extra}
 EOF
