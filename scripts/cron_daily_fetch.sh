@@ -56,7 +56,7 @@ build_prompt() {
   if [ "$backfill" = yes ]; then
     extra="
 这是补跑（原定时任务因 Claude 用量上限失败，补跑时间 $(TZ=Asia/Shanghai date '+%F %H:%M') 北京时间）：
-- 日报开头的「运行模式」写明补跑及原因；Reddit 与官方新闻室 RSS 只保留最近若干条，补跑召回偏少，在运行统计里注明
+- 日报开头的「运行模式」写明补跑及原因；官方新闻室与 X 的 RSS 只保留最近若干条，补跑召回偏少，在运行统计里注明
 - 德州 DMV 不可回溯：不要运行 track_tx_av_registrations.py，DMV 一节写明本期不可回溯
 - 若 data/daily/ 里已有晚于 ${d} 的日报，先读它的「首发早于窗口」和「核查后暂缓」，避免与之重复或遗漏
 - 专题追踪：照常跑 fetch_topics.py --date ${d}，台账 seen 会去重；若更晚日期的日报已跑过专题追踪，WebSearch 补搜可省略，在统计里注明"

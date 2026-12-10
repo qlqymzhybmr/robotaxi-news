@@ -33,7 +33,7 @@
 | Track B：本地媒体 site: 查询 | 对每家公司在其运营城市的指定本地媒体发起 `site:xxx.com` 专项查询，绕过 Google 权重，补漏地方 TV 台 / 地方报 | ⚠️ 搜索链接 | `data/local_media.json` |
 | Track C：行业媒体 RSS | 综合财经/科技/汽车媒体大盘源（Electrek、CnEVPost、36氪、财新、华尔街见闻…），**必过主题关键词** | ✅ 发布方真实永久链接 | `competitors.md` → `## 行业媒体 RSS` |
 | 直接订阅 RSS | 公司官方博客/新闻室 + X(Twitter) via RSSHub | ✅ 发布方真实永久链接 | `competitors.md` → `## 直接订阅 RSS` / `## X（Twitter）RSS 订阅` |
-| Reddit 社区热帖 | r/SelfDrivingCars、r/Waymo、r/teslamotors；免认证，按 AV 关键词过滤 | ✅ Reddit 帖真实链接 | `competitors.md` → `## 社区 / 媒体 RSS（Reddit 热帖）` |
+| ~~Reddit 社区热帖~~ | **2026-12-10 停用**：Reddit 已关闭 RSS | — | — |
 
 **Track C 工作原理（2026-09-01 新增）**:
 - 与「直接订阅 RSS」的关键差别：公司新闻室条条相关，**不过滤**；Track C 是综合大盘源，绝大多数内容与自动驾驶无关，**每条必须命中 `MEDIA_TOPIC_KEYWORDS`**（定义在 `scripts/python_rss_fetch.py`）才进入管线。约 350 条原始条目 → 过滤后约 15 条。
@@ -49,7 +49,7 @@
 
 写 daily 和 daily.json 时，`url` 字段有两种形态，**要能分辨**：
 
-**① 真实永久链接**（Track C / 直接订阅 / Reddit）
+**① 真实永久链接**（Track C / 直接订阅）
 形如 `https://electrek.co/2026/08/31/tesla-driver-assist-stopped-freeway-mesa/`。直接用，最优。
 
 **② 搜索链接**（Track B / Track A）
@@ -143,9 +143,9 @@ for i in items: print(' ', i['source'][:24], i['title'][:60])
 
 **补跑某天**：`--date YYYY-MM-DD` 即对应该日窗口，可直接回溯。注意：
 
-- **Google News 部分可回溯**（日期限定后召回接近常态）；**Reddit 与官方新闻室 RSS 不可回溯**（feed 只保留最近若干条），补跑日的社区热帖会偏少，在统计里注明
+- **Google News 部分可回溯**（日期限定后召回接近常态）；**官方新闻室与 X 的 RSS 不可回溯**（feed 只保留最近若干条），补跑日的社区热帖会偏少，在统计里注明
 - **德州 DMV 不可回溯**：脚本只读当前状态，补跑期间的变化只能作为累计数写进运行当天
-- **多天并行别超过两天**：4 个进程同时跑会触发 Reddit 429；国外组单天约 30–35 分钟、国内组约 15 分钟
+- **多天并行别超过两天**：4 个进程同时跑会触发 Google News 429；国外组单天约 30–35 分钟、国内组约 15 分钟
 - 经本地代理（127.0.0.1:7890）的请求会间歇性在 TLS 握手时中断，报 `urlopen [Errno 2] No such file or directory`。2026-10-07 前它会被误判成 `TWITTER_AUTH_EXPIRED`（X 源）或「静默源」（其他源），Google News 查询则静默返回空；现在所有 feed 请求遇网络层错误都重试 3 次，仍失败的记为 warning 级 `network_error`。看到 `network_error` 不用去更新凭证，大量出现时先查本地代理
 - 旧闻重推在补跑时更多（车家号、股评站尤其常见），写入前逐条核实原始日期
 
@@ -289,29 +289,9 @@ RSS 的 `pubDate` 不可靠——Google News 会把旧文章重新推到 feed �
   - 如果**原始发布日期**不在 24 小时窗口内,这条不应该出现在 daily 文件里。这是自检规则。
 - 源链接用 markdown 链接格式
 
-### Reddit 社区热帖（步骤 1.2 补充）
+### Reddit 社区热帖（2026-12-10 停用）
 
-JSON 中 `company` 以 `Reddit/` 开头的条目属于 Reddit 来源，写入方式有所不同：
-
-- **不按公司分组**，而是统一写入国外 section 末尾的独立区块 `## 社区热帖 (Reddit)`
-- **来源格式**：`- 权威源: [r/subreddit · Reddit](Reddit帖子链接)`（Reddit 帖链接本身即可，无需找原文）
-- **质量判断**（二次过滤，脚本已过滤一次）：
-  - 保留：事故/安全事件、立法/监管动态、产品/扩张新闻、有实质内容的社区讨论
-  - 跳过：纯调侃帖、个人出行体验、无实质信息的段子
-- **摘要格式**：1-2 段，总计 3-5 句，比公司新闻条目短（Reddit 帖通常信息密度较低）
-- **原始发布日期**：取 RSS `published_at`，Reddit 帖的发布时间通常可靠
-
-```markdown
-## 社区热帖 (Reddit)
-
-- ⭐ **Reddit/Waymo：X月X日，纳什维尔警察可对 Waymo 开交通罚单——新法正式生效**
-
-  内华达州立法先例后，田纳西州**纳什维尔**通过新法，**警察可对 Waymo 无人车直接开具交通违章罚单**，无需找人类司机。
-  这是美国第二个明确赋予执法机构对 Robotaxi 独立执法权的城市级立法，对 Waymo 后续扩张城市具有参考意义。
-
-  - **原始发布日期**：2026-05-12
-  - 权威源：[r/Waymo · Reddit](https://www.reddit.com/r/waymo/comments/...)
-```
+Reddit 于 2026-11 中旬整体关闭 RSS（含登录用户的私人 RSS），`competitors.md` 已删除 3 个 Reddit 源，日报不再有 `## 社区热帖 (Reddit)` 区块。不是 IP 被封，换住宅 IP、登录读取都实测无效，不要再尝试恢复。原来靠 Reddit 拿到的乘客 / 路人一手信息，现由 X 个人博主区的 @robotaxitracker、@niccruzpatane（及原有 @SawyerMerritt）补一部分；X 上的目击、异常行驶帖按普通条目写进对应公司，来源写 X 帖链接。
 
 ---
 
@@ -368,10 +348,6 @@ JSON 中 `company` 以 `Reddit/` 开头的条目属于 Reddit 来源，写入方
 ...
 
 ## 国外 OEM / Tier1 / 自动驾驶技术公司
-...
-
-## 社区热帖 (Reddit)
-(来自 r/SelfDrivingCars、r/Waymo、r/teslamotors，过滤后仅保留有新闻价值的帖子)
 ...
 
 ---

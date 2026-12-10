@@ -60,7 +60,7 @@ description: 全球 Robotaxi、L2/L4 智能驾驶、政策法规的每日新闻�
 
 **第一层:Python 定向召回（主力）**
 
-一次运行同时跑**五类来源**,互相补漏,配置全部在 `competitors.md`:
+一次运行同时跑**四类来源**（Reddit 已停用）,互相补漏,配置全部在 `competitors.md`:
 
 | 来源 | 抓什么 | 链接质量 |
 |------|------|------|
@@ -68,7 +68,7 @@ description: 全球 Robotaxi、L2/L4 智能驾驶、政策法规的每日新闻�
 | Track B：本地媒体 site: 查询 | 各公司运营城市的地方报 / TV 台（`data/local_media.json`） | ⚠️ 搜索链接 |
 | Track C：行业媒体 RSS | 综合财经科技媒体大盘源，必过主题关键词 | ✅ 真实永久链接 |
 | 直接订阅 RSS | 公司官方新闻室 + X(Twitter) via **本机 RSSHub**（见「本地 RSSHub」） | ✅ 真实永久链接 |
-| Reddit 社区热帖 | r/SelfDrivingCars、r/Waymo、r/teslamotors | ✅ 真实链接 |
+| ~~Reddit 社区热帖~~ | **2026-12-10 停用**：Reddit 于 2026-11 中旬关闭全部 RSS（含登录私人 RSS），换 IP、登录都无效；替代为 X 个人博主 @robotaxitracker、@niccruzpatane | — |
 
 - 严格过滤到 24 小时窗口
 - 抓取配额（Track A / B）:

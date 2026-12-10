@@ -242,10 +242,18 @@
 > **2026-11-02 新增 Freda Duan（用户指定）**：投资分析师，X 账号 @FredaDuan 与其 Substack 博客 Robonomics（robonomics.substack.com，作者署名 FD，
 > 即 substack.com/@robonomics）。内容横跨 Robotaxi、AI 基础设施、AI 制药、短剧等，必须过主题关键词；Robonomics 原在「直接订阅 RSS」不过滤区，
 > 因非自动驾驶文章占多数，移到这里。价值在于 Tesla / Waymo 的运营数据测算与行业判断（如 3Q26「Fact Check on Self Driving」）。
+>
+> **2026-12-10 新增两个账号，补 Reddit 关停后的社区一手信息**（Reddit RSS 已于 2026-11 中旬整体关闭，见下方「社区 / 媒体 RSS」说明）：
+> - **@robotaxitracker**（Robotaxi Tracker，日报里多次引用其服务区面积测算）：Waymo / Tesla / Zoox 服务区扩张面积、德州 DMV 登记变化，近 30 天 95% 帖子命中主题关键词
+> - **@niccruzpatane**：Tesla / Cybercab 目击、上线与车队动态，近 30 天 79% 命中
+> - 测过但没加：@JoeTegtmeyer（21%，多为 Giga Texas 工厂航拍）、@AIDRIVR（37%，多为 FSD L2 实测）、@TeslaNewswire（75%，与 @SawyerMerritt 高度重复）、@SafeStreetRebel（近期全是自行车道与公交话题）、@teslaownersSV（14%）。
+>   Reddit 上最常被选进周报的「Waymo 乘客 / 路人拍到的异常行驶」暂时没找到对应的 X 账号，这类事件有媒体跟进时由 Track B 本地媒体补上
 
 - X/@XanderSky | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/XanderSky
 - X/@SawyerMerritt | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/SawyerMerritt
 - X/@FredaDuan | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/FredaDuan
+- X/@robotaxitracker | overseas | ⭐ | http://127.0.0.1:1200/twitter/user/robotaxitracker
+- X/@niccruzpatane | overseas | | http://127.0.0.1:1200/twitter/user/niccruzpatane
 - Robonomics | overseas | ⭐ | https://robonomics.substack.com/feed
 
 ### 公司官方 X（内容混杂，需关键词过滤）
@@ -349,15 +357,12 @@
 
 ---
 
-## 社区 / 媒体 RSS（Reddit 热帖）
+## 社区 / 媒体 RSS（Reddit 热帖）——已停用
 
-> Reddit 原生 RSS 免认证，覆盖自动驾驶社区分享的新闻、事故、政策帖。
-> 抓取时间窗口与其他来源一致（前日 09:00 ~ 当日 09:00 北京时间）。
-> 内容过滤：标题须含自动驾驶相关关键词，纯社交/调侃帖自动跳过。
-
-- Reddit/SelfDrivingCars | overseas | | https://www.reddit.com/r/SelfDrivingCars/new/.rss
-- Reddit/Waymo | overseas | | https://www.reddit.com/r/Waymo/new/.rss
-- Reddit/teslamotors | overseas | | https://www.reddit.com/r/teslamotors/new/.rss
+> **2026-12-10 停用。** Reddit 于 2026-09-30 宣布关闭 RSS，约 11 月 17 日起所有版块、用户、多版块合集的 RSS（含登录用户的私人 RSS 链接）一律返回 "Not Found"，
+> 官方明确不提供替代；公开 Data API 新申请需审批、预计 2027 年 3 月关闭。日报从 11-20 前后起连续无 Reddit 条目即此原因——**不是 IP 被封**，
+> 换住宅 IP（2026-12-10 实测 IPRoyal 静态住宅 IP）和登录读取都无效。过去被选进周报的 Reddit 内容主要是乘客 / 路人一手视频，
+> 替代见上方「个人博主」区 2026-12-10 新增账号。原订阅（勿恢复）：r/SelfDrivingCars、r/Waymo、r/teslamotors 的 `/new/.rss`。
 
 ---
 
@@ -365,5 +370,5 @@
 - 总计：约 89 家公司
 - ⭐ 重点公司：23 家（每语种最多抓取 10 条）
 - 普通公司：约 66 家（每语种最多抓取 5 条）
-- 直接订阅 feed：45 条 = 公司新闻室/X/Reddit 30 条（不过滤）+ 行业媒体 15 条（过主题关键词）
+- 直接订阅 feed：公司新闻室 + 纯自动驾驶公司 X（不过滤）+ 行业媒体 / 个人博主 / 混杂公司 X（过主题关键词）；Reddit 已于 2026-12-10 停用
 - 最后更新：2026-09-01（新增「行业媒体 RSS」大盘源，全部已验证可出条目）
