@@ -150,6 +150,7 @@ let selectedCompanies = new Set();
 let currentTab = 'daily';
 let weeklyView = 'classic';
 let topicsData = [];
+let topicUpdates = [];   // 每日精选里按日报日期显示的专题进展
 
 const GH_OWNER = 'qlqymzhybmr';
 const GH_REPO = 'robotaxi-news';
@@ -174,6 +175,7 @@ async function init() {
   else if (location.hash.startsWith('#topics')) currentTab = 'topics';
   const [d, w, s, wo, aliases, tp] = await Promise.all([fetchJSON('data/daily.json'), fetchJSON('data/weekly.json'), fetchJSON('data/selections.json'), fetchJSON('data/weekly_overrides.json'), fetchJSON('data/company_aliases.json'), fetchJSON('data/topics.json')]);
   topicsData = (tp && Array.isArray(tp.topics)) ? tp.topics : [];
+  topicUpdates = (tp && Array.isArray(tp.updates)) ? tp.updates : [];
   companyAliases = (aliases && aliases.alias && typeof aliases.alias === 'object') ? aliases.alias : {};
   dailyData = Array.isArray(d) ? d : [];
   weeklyData = Array.isArray(w) ? w : [];
@@ -421,7 +423,7 @@ function renderDaily(dateFilter, groupFilter) {
     let items = [...(day.items || [])];
     if (groupFilter) items = items.filter((i) => i.group === groupFilter);
     if (selectedCompanies.size > 0) items = items.filter((i) => selectedCompanies.has(normalizeCompanyName(i.company)));
-    if (items.length === 0) return '';
+    if (items.length === 0 && !topicBox(day.date)) return '';
     items.sort((a, b) => {
       // 德州 DMV 每日汇总固定排在当天最后，不按星级混进新闻中间
       if (isDmvItem(a) !== isDmvItem(b)) return isDmvItem(a) ? 1 : -1;
@@ -431,13 +433,36 @@ function renderDaily(dateFilter, groupFilter) {
       return ga - gb;
     });
     totalShown += items.length;
-    return `<section class="mb-8"><h2 class="text-base font-semibold text-gray-700 mb-3 flex items-center gap-2"><span>${formatDate(day.date)}</span><span class="text-xs font-normal text-gray-400">${items.length} items</span></h2><div class="space-y-3">${items.map((item) => renderCard(item)).join('')}</div></section>`;
+    // 专题追踪提示只在没按公司 / 地区筛选时显示，免得和筛选结果混在一起
+    const tbox = (!groupFilter && selectedCompanies.size === 0) ? topicBox(day.date) : '';
+    return `<section class="mb-8"><h2 class="text-base font-semibold text-gray-700 mb-3 flex items-center gap-2"><span>${formatDate(day.date)}</span><span class="text-xs font-normal text-gray-400">${items.length} items</span></h2>${tbox}<div class="space-y-3">${items.map((item) => renderCard(item)).join('')}</div></section>`;
   }).join('');
   if (totalShown === 0) {
     container.innerHTML = emptyState('No results');
     return;
   }
   container.innerHTML = `<section class="mb-6 bg-white border border-gray-100 rounded-xl p-4"><div class="flex items-center justify-between gap-3"><div class="text-sm text-gray-500">Results</div><div class="text-sm text-gray-700">Total <span class="font-semibold text-gray-900">${totalShown}</span></div></div></section>${sectionsHtml}`;
+}
+
+// 当天有进展的专题，在当天日报顶部列一块「专题追踪」；没有进展的日子不出现
+function topicBox(date) {
+  const ups = topicUpdates.filter((u) => u.date === date);
+  if (!ups.length) return '';
+  const lines = ups.map((u) => `<li class="flex flex-wrap items-baseline gap-x-2 gap-y-1 py-1">
+      <button onclick="goToTopic('${escAttr(u.topic_id)}')" class="text-sm font-medium text-indigo-700 hover:underline">${escHtml(u.topic_title)}</button>
+      <span class="text-xs px-1.5 py-0.5 rounded bg-indigo-100 text-indigo-700">${escHtml(u.signal_label || '')}</span>
+      ${u.judgment_changed ? '<span class="text-xs px-1.5 py-0.5 rounded bg-red-100 text-red-700">判断变化</span>' : ''}
+      <span class="text-sm text-gray-700 w-full sm:w-auto sm:flex-1">${escHtml(u.summary || '')}${u.url ? ` <a href="${escAttr(u.url)}" target="_blank" rel="noopener" class="text-blue-600 hover:underline text-xs">原文</a>` : ''}</span>
+    </li>`).join('');
+  return `<div class="mb-3 rounded-xl border border-indigo-200 bg-indigo-50/60 p-3">
+    <div class="text-sm font-semibold text-indigo-900 mb-1">🔎 专题追踪 · ${ups.length} 个专题有新进展</div>
+    <ul>${lines}</ul></div>`;
+}
+
+function goToTopic(id) {
+  switchTab('topics');
+  const el = document.getElementById('topic-' + id);
+  if (el) el.scrollIntoView({ behavior: 'smooth' });
 }
 
 // 德州 DMV 车队登记汇总（publish_daily.py 写成 company=行业、标题以「德州 DMV」开头）

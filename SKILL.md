@@ -111,6 +111,8 @@ description: 全球 Robotaxi、L2/L4 智能驾驶、政策法规的每日新闻�
   - `uber-ceo-interviews`：Dara Khosrowshahi 的访谈（YouTube、播客、专访、现场活动），只报 ≤14 天、核实过发布日期的
   - `bolt-av`：Bolt AD Solutions 的合作，**每条回答 L4 技术由谁提供**（只按原文判，NVIDIA Hyperion 参考架构不等于提供驾驶软件）；只报 ≤7 天的
   - `bis-auto-chips`：BIS 芯片管制 × 智驾芯片供给（先进制程智驾芯片是正常申报能拿到，还是很难拿到）
+  - `cybercab-nhtsa`：Cybercab 合规与 NHTSA 审查（无方向盘车能否不走豁免就规模化）
+- **用户怎么看**：某个专题当天有新进展，网页「每日精选」当天顶部会出现「🔎 专题追踪」提示（台账 `updates`），点进去到「专题追踪」tab；没有进展的日子不显示。2026-12-10 用户要求：有进展才说，没进展不说
 - 新增 / 暂停专题、各专题细则见 `workflows/daily-fetch.md` Phase 4
 
 **Phase 6:抓取源健康告警**（流程最后一步）

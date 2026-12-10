@@ -75,5 +75,14 @@
       "in_daily": false,
       "note": "已核实：页面标注 Wed, Dec 9 2026 3:28 PM EST；讨论与 Rivian 独家开发的 Robotaxi（D2），无文字稿"
     }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-10",
+      "summary": "12月9日 CNBC 视频采访（4分27秒），谈与 Rivian 独家开发的 Robotaxi",
+      "signal": "interview",
+      "url": "https://www.cnbc.com/video/2026/12/09/uber-ceo-dara-khosrowshahi-details-new-robotaxi-in-partnership-with-rivian.html",
+      "judgment_changed": false
+    }
   ]
 }

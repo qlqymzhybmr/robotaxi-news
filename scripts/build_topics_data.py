@@ -43,7 +43,16 @@ def main() -> None:
             "recent": seen[:RECENT_SEEN],
         })
     topics.sort(key=lambda t: (not t["active"], t["id"]))
-    OUT.write_text(json.dumps({"topics": topics}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # 每日精选按日报日期显示「专题追踪」提示：只收有进展的那天，没有进展不出现
+    updates = []
+    for p in sorted(TOPICS_DIR.glob("*.json")):
+        t = json.loads(p.read_text(encoding="utf-8"))
+        for u in t.get("updates", []):
+            desc = t.get("signals", {}).get(u.get("signal"), "")
+            updates.append({**u, "topic_id": t["id"], "topic_title": t["title"],
+                            "signal_label": desc.split("：")[0] if desc else u.get("signal", "")})
+    updates.sort(key=lambda u: (u["date"], u["topic_id"]), reverse=True)
+    OUT.write_text(json.dumps({"topics": topics, "updates": updates}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"wrote {OUT} topics={len(topics)}")
 
 

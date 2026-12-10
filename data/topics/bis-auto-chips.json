@@ -405,5 +405,14 @@
       "in_daily": false,
       "note": "自媒体评论，标题与正文矛盾（正文称神玑、A2000 已获批），不作依据"
     }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-10",
+      "summary": "小鹏称图灵 T100 和下一代 T200、理想称马赫 M100 和下一代 M200 均已拿到 CCATS（12月9日高管发文）；判断由「分化」改为「正常申报能拿到，主要是时间问题」",
+      "signal": "approve",
+      "url": "https://www.ithome.com/1/039/502.htm",
+      "judgment_changed": true
+    }
   ]
 }

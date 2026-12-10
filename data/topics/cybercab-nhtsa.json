@@ -1,0 +1,330 @@
+{
+  "_comment": "Cybercab 合规与 NHTSA 审查。通用字段说明见 workflows/daily-fetch.md Phase 4「专题追踪」；本专题的细则见同一节下的「专题细则」。写入一律用 Python json.load/json.dump。",
+  "_schema": {
+    "watchlist[]": "每行一个监管程序或规则：{item, ref（编号）, opened, status, as_of, basis, url}；status 只写原文说法",
+    "updates[]": "每日精选里显示的当天进展：{date（日报日期）, summary（一句话）, signal, url, judgment_changed}"
+  },
+  "id": "cybercab-nhtsa",
+  "title": "Cybercab 合规与 NHTSA 审查",
+  "active": true,
+  "created": "2026-12-10",
+  "kind": "question",
+  "origin": "2026-12-10 用户确认新建。Cybercab 无方向盘、无踏板、无后视镜，Tesla 走 FMVSS 自我认证而不是 Part 555 豁免（每年 2,500 辆上限）；NHTSA 9 月起审计问询、特别命令、缺陷申请三线并行",
+  "core_question": "没有方向盘和踏板的 Cybercab，能否不走 Part 555 豁免（每年 2,500 辆上限）就合规规模化？NHTSA 的审查会怎么收场？",
+  "freshness_days": 3,
+  "answer_options": [
+    {
+      "id": "self_cert_ok",
+      "label": "自我认证站得住：NHTSA 不认定违规，随 FMVSS 修订放开规模化"
+    },
+    {
+      "id": "pending",
+      "label": "悬而未决：审查拖着，Cybercab 边审边扩"
+    },
+    {
+      "id": "forced_change",
+      "label": "被要求整改：召回 / 改装，或转走豁免路径（受 2,500 辆上限）"
+    }
+  ],
+  "signals": {
+    "probe": "调查：NHTSA 审计问询、特别命令、缺陷申请、正式调查",
+    "rule": "规则：FMVSS 修订提案 / 最终规则、豁免政策、国会立法",
+    "deploy": "部署：Cybercab 新城市、无人运营、个人销售、上高速",
+    "incident": "事故：碰撞、SGO 报告、召回",
+    "context": "背景：评论、解读"
+  },
+  "recall": {
+    "google_news": {
+      "en": [
+        "Cybercab NHTSA",
+        "Tesla Cybercab FMVSS",
+        "Cybercab special order Tesla",
+        "Cybercab recall OR investigation",
+        "NHTSA rule vehicles without manual controls"
+      ],
+      "zh": [
+        "Cybercab NHTSA",
+        "Cybercab 调查",
+        "特斯拉 Cybercab 监管"
+      ]
+    },
+    "feeds": [
+      {
+        "name": "Federal Register · NHTSA",
+        "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=national-highway-traffic-safety-administration",
+        "match_groups": [
+          [
+            "automated driving",
+            "ads-equipped",
+            "manual control",
+            "without manual",
+            "driverless",
+            "cybercab"
+          ]
+        ]
+      }
+    ],
+    "scan_media_feeds": true,
+    "match_groups": [
+      [
+        "cybercab",
+        "robotaxi",
+        "无方向盘",
+        "without manual",
+        "ads-equipped",
+        "manual control",
+        "driverless"
+      ],
+      [
+        "nhtsa",
+        "fmvss",
+        "recall",
+        "召回",
+        "investigation",
+        "调查",
+        "special order",
+        "特别命令",
+        "exemption",
+        "豁免",
+        "part 555",
+        "sgo",
+        "audit query",
+        "defect petition",
+        "监管"
+      ]
+    ],
+    "max_per_query": 15
+  },
+  "watchlist_columns": [
+    {
+      "key": "item",
+      "label": "监管程序 / 规则"
+    },
+    {
+      "key": "ref",
+      "label": "编号"
+    },
+    {
+      "key": "opened",
+      "label": "开启"
+    },
+    {
+      "key": "status",
+      "label": "状态"
+    }
+  ],
+  "watchlist": [
+    {
+      "item": "Cybercab 自我认证审计问询",
+      "ref": "AQ26002",
+      "opened": "2026-09-03",
+      "status": "进行中；公开档案只有 Tesla 首批响应人员交互计划 v1.2，按章节的答复为空白占位",
+      "as_of": "2026-11-05",
+      "basis": "Electrek",
+      "url": "https://electrek.co/2026/11/05/tesla-cybercab-nhtsa-sworn-answers-confidential/"
+    },
+    {
+      "item": "特别命令（Special Order，21 项宣誓质询，不实答复最高罚 1.39 亿美元）",
+      "ref": "—",
+      "opened": "2026-09-10",
+      "status": "Tesla 10月30日按期答复，但申请整份按商业机密处理；NHTSA 首席法律顾问按 Part 512 裁定，无期限；尚未认定不合规",
+      "as_of": "2026-11-05",
+      "basis": "Electrek",
+      "url": "https://electrek.co/2026/11/05/tesla-cybercab-nhtsa-sworn-answers-confidential/"
+    },
+    {
+      "item": "学区超速缺陷申请（约 1,000 辆 Model Y 与 Cybercab）",
+      "ref": "DP26010",
+      "opened": "2026-10-09",
+      "status": "NHTSA 须在 120 天内（约 2027-01-21）批准或驳回，批准则进入正式调查",
+      "as_of": "2026-10-12",
+      "basis": "Electrek",
+      "url": "https://electrek.co/2026/10/12/nhtsa-tesla-robotaxi-school-zone-speeding-petition/"
+    },
+    {
+      "item": "FMVSS 135（制动）修订：允许无人驾驶车取消手脚制动控制",
+      "ref": "NPRM",
+      "opened": "2026-06",
+      "status": "提案阶段；最终规则生效前脚控制动要求仍然有效——这是特别命令第 19 项的焦点",
+      "as_of": "2026-09-15",
+      "basis": "NHTSA 新闻稿 / Electrek",
+      "url": "https://www.nhtsa.gov/press-releases/fmvss-updates-brake-pedal-requirements"
+    },
+    {
+      "item": "FMVSS 108（车灯）修订：无手动控制车免转向灯手动取消，可选装青色 ADS 标识灯",
+      "ref": "NPRM",
+      "opened": "2026-10-23",
+      "status": "提案，30 天征求意见",
+      "as_of": "2026-10-23",
+      "basis": "The Verge",
+      "url": "https://www.theverge.com/transportation/1017435/nhtsa-autonomous-vehicle-cyan-lighting-fmvss"
+    },
+    {
+      "item": "Part 555 豁免（每家每年 2,500 辆、两年）",
+      "ref": "Part 555",
+      "opened": "—",
+      "status": "Tesla 未申请，走 FMVSS 自我认证（Zoox 走豁免路径）",
+      "as_of": "2026-09",
+      "basis": "Electrek / 行业分析",
+      "url": "https://electrek.co/2026/04/23/tesla-cybercab-production-starts-no-nhtsa-2500-vehicle-cap/"
+    }
+  ],
+  "assessment": {
+    "as_of": "2026-12-10",
+    "lean": "pending",
+    "confidence": "中",
+    "summary": "悬而未决、边审边扩。NHTSA 三条线（审计问询、特别命令、学区超速缺陷申请）都还没有结论，也没有叫停；Tesla 继续扩城：奥斯汀 9月、达拉斯 11月19日、迈阿密 12月10日，并称本月开始向个人卖少量 Cybercab。关键看两件事谁先落地：FMVSS 135 修订定稿（脚控制动要求取消），还是 NHTSA 对特别命令答复的结论。",
+    "reasons": [
+      "FMVSS 135 仍要求「脚控」行车制动，Cybercab 没有脚控装置；修订还在提案阶段（特别命令第 19 项）",
+      "Tesla 走自我认证、不受 2,500 辆豁免上限约束，德州已登记约 2,000 辆 Cybercab（DMV，12月初），已明显超过豁免路径的年上限",
+      "Tesla 要求把宣誓答复全部按商业机密处理，NHTSA 是否同意、何时公开都没有期限",
+      "NHTSA 至今没有认定不合规，也没有要求停运；部署持续扩大",
+      "向个人销售（12月起少量）会把问题从 Robotaxi 运营扩到消费者车辆合规"
+    ],
+    "watch_for": [
+      "NHTSA 对特别命令答复的结论，或 Part 512 保密裁定",
+      "DP26010 在约 2027-01-21 前批准或驳回",
+      "FMVSS 135 / 108 等修订的最终规则",
+      "Cybercab 召回、正式调查（PE/EA）或叫停",
+      "个人销售交付、上高速运营等扩大动作",
+      "国会关于 AV 豁免上限的立法"
+    ],
+    "history": []
+  },
+  "timeline": [
+    {
+      "date": "2026-04-23",
+      "event": "Tesla 确认 Cybercab 开始生产，走 FMVSS 自我认证、不受 NHTSA 2,500 辆豁免上限约束",
+      "signal": "context",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/04/23/tesla-cybercab-production-starts-no-nhtsa-2500-vehicle-cap/",
+      "verified": "media"
+    },
+    {
+      "date": "2026-06",
+      "event": "NHTSA 提议修订 FMVSS 135，允许无人驾驶车取消手脚制动控制、保留制动距离要求；定稿前原要求有效",
+      "signal": "rule",
+      "source": "NHTSA",
+      "url": "https://www.nhtsa.gov/press-releases/fmvss-updates-brake-pedal-requirements",
+      "verified": "official"
+    },
+    {
+      "date": "2026-09-03",
+      "event": "Cybercab 在奥斯汀开始收费载客；NHTSA 开启审计问询 AQ26002",
+      "signal": "probe",
+      "source": "NHTSA / Electrek",
+      "url": "https://www.nhtsa.gov/press-releases/investigation-tesla-cybercab-self-certification",
+      "verified": "official"
+    },
+    {
+      "date": "2026-09-10",
+      "event": "NHTSA 向 Tesla 发出特别命令：21 项宣誓质询，证明无方向盘、无踏板、无后视镜的 Cybercab 符合 FMVSS，不实答复最高罚 1.39 亿美元（9月15日披露）",
+      "signal": "probe",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/09/15/nhtsa-tesla-cybercab-special-order-fmvss-certification/",
+      "verified": "media"
+    },
+    {
+      "date": "2026-10-09",
+      "event": "NHTSA 就 Tesla Robotaxi 学区超速开档缺陷申请 DP26010，约 1,000 辆 Model Y 与 Cybercab",
+      "signal": "probe",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/10/12/nhtsa-tesla-robotaxi-school-zone-speeding-petition/",
+      "verified": "media"
+    },
+    {
+      "date": "2026-10-23",
+      "event": "NHTSA 提议修订 FMVSS 108：无手动控制车免转向灯手动取消要求，可选装青色 ADS 标识灯",
+      "signal": "rule",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/transportation/1017435/nhtsa-autonomous-vehicle-cyan-lighting-fmvss",
+      "verified": "media"
+    },
+    {
+      "date": "2026-10-30",
+      "event": "Tesla 按期答复特别命令，申请整份按商业机密处理（11月5日 Electrek 披露）",
+      "signal": "probe",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/11/05/tesla-cybercab-nhtsa-sworn-answers-confidential/",
+      "verified": "media"
+    },
+    {
+      "date": "2026-11-16",
+      "event": "NHTSA SGO 数据显示 Cybercab 已上报 8 起碰撞，4 起为无人 Robotaxi 运营、均 ≤5 mph",
+      "signal": "incident",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/11/16/tesla-cybercab-crashes-speed-problem/",
+      "verified": "media"
+    },
+    {
+      "date": "2026-11-19",
+      "event": "Cybercab 在达拉斯向公众开放载客，第二座 Cybercab 城市",
+      "signal": "deploy",
+      "source": "日报 2026-11-20",
+      "url": "",
+      "verified": "media"
+    },
+    {
+      "date": "2026-12-03",
+      "event": "股东大会：德州已有 1,000+ 辆 Cybercab；Musk 称本月开始向个人少量出售",
+      "signal": "deploy",
+      "source": "日报 2026-12-04",
+      "url": "",
+      "verified": "media"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Cybercab 在迈阿密开放公众载客，德州以外首个 Cybercab 城市（官方 12月1日宣布）",
+      "signal": "deploy",
+      "source": "日报 2026-12-03",
+      "url": "",
+      "verified": "media"
+    },
+    {
+      "date": "2026-12-01",
+      "event": "NHTSA 署长 Jonathan Morrison 在 ADS 研讨会上称已对六项 FMVSS 提出修订、还有更多，最终规则 \"in the near future—hopefully very near\"；未给具体日期（Drive Tesla 12月3日报道，称发言在周二）",
+      "signal": "rule",
+      "source": "Drive Tesla Canada",
+      "url": "https://driveteslacanada.ca/news/nhtsa-driverless-vehicle-safety-rules-coming-soon/",
+      "verified": "media"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-10",
+      "summary": "新建专题。补录：NHTSA 署长称无人车 FMVSS 修订的最终规则「很快」出台（已提六项修订，含取消脚控制动），未给日期；今天迈阿密 Cybercab 开放公众载客",
+      "signal": "rule",
+      "url": "https://driveteslacanada.ca/news/nhtsa-driverless-vehicle-safety-rules-coming-soon/",
+      "judgment_changed": false
+    }
+  ],
+  "seen": [
+    {
+      "url": "https://electrek.co/2026/11/05/tesla-cybercab-nhtsa-sworn-answers-confidential/",
+      "title": "Tesla wants its sworn Cybercab answers to NHTSA kept entirely secret",
+      "published_at": "2026-11-05",
+      "first_seen": "2026-12-10",
+      "signal": "probe",
+      "in_daily": true,
+      "note": "建档时已知，11/06 日报已收"
+    },
+    {
+      "url": "https://electrek.co/2026/11/16/tesla-cybercab-crashes-speed-problem/",
+      "title": "Tesla Cybercab has crashed 8 times, and the data shows a speed problem",
+      "published_at": "2026-11-16",
+      "first_seen": "2026-12-10",
+      "signal": "incident",
+      "in_daily": true,
+      "note": "建档时已知，11/17 日报已收"
+    },
+    {
+      "url": "https://driveteslacanada.ca/news/nhtsa-driverless-vehicle-safety-rules-coming-soon/",
+      "title": "NHTSA Says New Safety Rules for Driverless Vehicles Are Coming Soon",
+      "published_at": "2026-12-03",
+      "first_seen": "2026-12-10",
+      "signal": "rule",
+      "in_daily": false,
+      "note": "12/04 日报未收；未提特别命令"
+    }
+  ]
+}

@@ -467,6 +467,7 @@ Phase 3 完成后**立即执行**，无需用户手动触发。用于用户指�
 | `timeline` | 已核实的关键节点 | **每天追加** |
 | `assessment` | 对核心问题的当前判断（倾向、置信度、依据、接下来盯什么） | **出现新信号才改**，改前把旧判断追加进 `assessment.history` |
 | `seen` | 去重台账，按 url | **每天追加** |
+| `updates` | **网页「每日精选」当天顶部的「🔎 专题追踪」提示**：`{date（日报日期）, summary, signal, url, judgment_changed}` | **只在当天有新进展时追加一条**，没有进展不写（网页就不显示） |
 | `kind` / `freshness_days` | `question`（有核心问题和判断）或 `monitor`（只收录，如访谈）；只提醒距今多少天内发布的 | 建专题时写好 |
 
 当前专题（新增专题照这个表登记）：
@@ -475,6 +476,7 @@ Phase 3 完成后**立即执行**，无需用户手动触发。用于用户指�
 |---|---|---|---|
 | `uber-ceo-interviews` | Uber CEO 访谈（monitor） | Dara Khosrowshahi 最近的访谈里对自动驾驶 / Robotaxi 说了什么 | 2026-08（原 Phase 4，12-10 迁入） |
 | `bolt-av` | Bolt 自动驾驶：L4 技术由谁提供 | Bolt 欧洲合作的 L4 技术由谁提供，小马智行与 NVIDIA 路线哪条占上风 | 2026-09（原 Phase 4b，12-10 迁入） |
+| `cybercab-nhtsa` | Cybercab 合规与 NHTSA 审查 | 无方向盘、无踏板的 Cybercab 能否不走 Part 555 豁免就合规规模化，NHTSA 审查怎么收场 | 2026-12-10 |
 | `bis-auto-chips` | BIS 芯片管制 × 智驾芯片供给 | 台积电/三星代工的先进制程智驾芯片，是正常申报就能拿到（时间问题），还是很难拿到 | 2026-12-10 |
 
 每个专题有自己的检索、核实和判定细则，写在本节末尾的「专题细则」里；通用步骤对所有专题都适用。
@@ -496,6 +498,7 @@ python scripts/fetch_topics.py --date YYYY-MM-DD
 **4. 更新台账**（一律用 Python `json.load` / `json.dump`）：
 - 新进展追加进 `seen`、关键节点追加进 `timeline`
 - 涉及 `watchlist` 里的对象（某款芯片拿到 CCATS、某家公司称库存还够几个月）→ 更新对应行的 `status`、`as_of`、`basis`、`url`；出现新对象就新增一行
+- **当天有新进展 → 在 `updates` 追加一条**，`date` 写日报日期（不是事件日期），`summary` 一句话写清发生了什么、谁说的、几月几日；判断变了就 `judgment_changed: true` 并在 summary 里写明「判断由 x 改为 y」。每个专题每天最多一条（多条进展合并成一句）。用户每天看每日精选顶部的这块提示，有提示才会点进专题页
 - **只有出现会改变判断的新信号**（如首个公开拒批、代工厂恢复交付、新规则）才改 `assessment`：先把旧的 `{as_of, lean, confidence, summary}` 追加进 `assessment.history`，再写新判断。普通的重复报道、评论稿不改判断
 
 **5. 发布到网页**：
@@ -708,6 +711,13 @@ Bolt 不在 `competitors.md` 的公司清单里，Phase 1 抓不到它（X 账�
 #### 无新进展时
 
 不提示，不改台账。结束动作里用一行带过。
+
+### 专题细则：`cybercab-nhtsa`（Cybercab 合规与 NHTSA 审查）
+
+- **状态表每行一个监管程序或规则**：审计问询 AQ26002、特别命令（Part 512 保密裁定）、缺陷申请 DP26010（约 2027-01-21 前须决定）、FMVSS 135 / 108 等修订、Part 555 豁免。程序有新动作就更新对应行；出现新程序（正式调查 PE/EA、召回）新增一行
+- **官方原文优先**：NHTSA 新闻稿、Federal Register（NHTSA 文件 RSS 已在召回里）、NHTSA 调查档案（nhtsa.gov 档案页常 403，打不开就用 Electrek 等转述并标 `media`）
+- **部署类信号**（新城市、个人销售交付、上高速）只在改变规模或性质时记 `timeline`，普通扩区留在日报
+- **补搜**：`Cybercab NHTSA`、`Cybercab FMVSS`、`NHTSA automated vehicles final rule`、`Cybercab recall`；Electrek、The Verge、Reuters 是这条线最快的英文源
 
 ### 专题细则：`bis-auto-chips`（BIS 芯片管制 × 智驾芯片供给）
 
