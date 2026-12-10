@@ -456,10 +456,12 @@ def _parse(url: str, attempts: int = 3, **kwargs):
 # GOOGLE_BACKOFF 退避重试；③ 连续 GOOGLE_BREAKER_AFTER 次仍被限流就熔断，本次运行
 # 不再请求 Google（继续请求只会延长封禁）；④ Track A / 专题检索在 Google 失败或熔断
 # 时改走 Bing News RSS（Track B 的 site: 查询 Bing 不支持，只能缺项）。
-GOOGLE_MIN_INTERVAL = 1.0
+GOOGLE_MIN_INTERVAL = 1.5
+# 503 拦截页第一次出现时冷却一段时间再试一次（12-10 实测：间隔 1s 跑到第 ~370 个请求时出现 503）
+GOOGLE_COOLDOWN_503 = 300
 GOOGLE_BACKOFF = (20, 60)
 GOOGLE_BREAKER_AFTER = 5
-GOOGLE_STATE = {"requests": 0, "throttled": 0, "consecutive": 0, "blocked": False,
+GOOGLE_STATE = {"requests": 0, "throttled": 0, "consecutive": 0, "blocked": False, "cooldowns": 0,
                 "bing_fallback": 0, "bing_failed": 0, "_last": 0.0}
 _BING_CACHE: Dict[str, object] = {}
 
@@ -484,8 +486,13 @@ def google_parse(url: str):
             GOOGLE_STATE["consecutive"] = 0
             return parsed
         GOOGLE_STATE["throttled"] += 1
-        # 503 是「automated queries」拦截页，整个 IP 已被封，退避重试只会拖时间、延长封禁
+        # 503 是「automated queries」拦截页：第一次冷却 GOOGLE_COOLDOWN_503 秒再试；
+        # 冷却后仍是 503 说明封禁没解除，直接熔断（继续请求只会延长封禁）
         if getattr(parsed, "status", None) == 503:
+            if GOOGLE_STATE["cooldowns"] == 0:
+                GOOGLE_STATE["cooldowns"] += 1
+                time.sleep(GOOGLE_COOLDOWN_503)
+                continue
             GOOGLE_STATE["consecutive"] = GOOGLE_BREAKER_AFTER - 1
             break
         if attempt < len(GOOGLE_BACKOFF):
@@ -917,6 +924,10 @@ def fetch_local_media_news(
     seen_titles = set()
 
     for site_info in sites:
+        if GOOGLE_STATE["blocked"]:
+            # 熔断后逐站报错只会刷屏（几百条），汇总成一条
+            errors.append(f"{company_name} [local] google_blocked: 跳过剩余站点")
+            break
         site = site_info["site"]
         site_name = site_info.get("name", site)
         city = site_info.get("city", "")

@@ -80,7 +80,7 @@ description: 全球 Robotaxi、L2/L4 智能驾驶、政策法规的每日新闻�
 **关于链接（重要,别再重复踩坑）**:Google News RSS 给的是几天后就失效的包装 URL,**还原成真实链接的路子已全部实测排除**——base64 解码、Google `batchexecute` 私有接口、302 跳转、Bing News RSS、DuckDuckGo 全部不可行(细节见 `workflows/daily-fetch.md` 的「链接策略」)。因此 Track A/B 的条目存的是**精心构造的搜索链接**(去发布方后缀 + 精确短语引号 + `site:` 限定 + 走网页索引而非新闻索引),目标是"每次点开都能稳定找到同一篇"。**同一事件若 Track C 也抓到,优先用 Track C 的真实链接。**
 
 **Google News 限流（2026-12-10 治理）**：这台机器是数据中心 IP，Google 对它很敏感。11 月中起每天十几到二十几个 429，12-10 整个 IP 被打成 503「automated queries」拦截页。现在 `python_rss_fetch.py` 的做法：
-- 所有 Google 请求至少间隔 1 秒（`GOOGLE_MIN_INTERVAL`）；429 按 20s / 60s 退避重试；503（拦截页）或连续 5 次限流即**熔断**，本次运行不再请求 Google
+- 所有 Google 请求至少间隔 1.5 秒（`GOOGLE_MIN_INTERVAL`）；429 按 20s / 60s 退避重试；第一次遇到 503 拦截页冷却 5 分钟再试，仍是 503 或连续 5 次限流即**熔断**，本次运行不再请求 Google
 - Track A 与专题检索在 Google 失败或熔断时**自动改走 Bing News RSS**（返回媒体原文真实链接）；Track B 的 `site:` 查询 Bing 不支持，被限流的站点当天缺项
 - 请求量减半：普通公司不再跑不限日期的变体，Track B 只跑带日期的变体（原来 391 个站点 × 2）
 - `health` 里合成 `GOOGLE_RATE_LIMITED` 告警（warning），命令行打印 `google requests=… throttled=… bing_fallback=… blocked=…`
