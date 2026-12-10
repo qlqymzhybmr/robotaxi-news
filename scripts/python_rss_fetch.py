@@ -449,6 +449,94 @@ def _parse(url: str, attempts: int = 3, **kwargs):
     return parsed
 
 
+# ── Google News 限流防护（2026-12-10）──────────────────────────────────────
+# 一次 daily 两组共向 Google News 发 ~1,000 个请求、间隔仅 0.05s，11 月中起每天
+# 十几到二十几个 429，2026-12-10 整个 IP 被打成 503「automated queries」拦截页。
+# 现在：① 所有 Google 请求之间至少间隔 GOOGLE_MIN_INTERVAL；② 429/503 按
+# GOOGLE_BACKOFF 退避重试；③ 连续 GOOGLE_BREAKER_AFTER 次仍被限流就熔断，本次运行
+# 不再请求 Google（继续请求只会延长封禁）；④ Track A / 专题检索在 Google 失败或熔断
+# 时改走 Bing News RSS（Track B 的 site: 查询 Bing 不支持，只能缺项）。
+GOOGLE_MIN_INTERVAL = 1.0
+GOOGLE_BACKOFF = (20, 60)
+GOOGLE_BREAKER_AFTER = 5
+GOOGLE_STATE = {"requests": 0, "throttled": 0, "consecutive": 0, "blocked": False,
+                "bing_fallback": 0, "bing_failed": 0, "_last": 0.0}
+_BING_CACHE: Dict[str, object] = {}
+
+
+def _google_throttled(parsed) -> bool:
+    return getattr(parsed, "status", None) in (429, 503)
+
+
+def google_parse(url: str):
+    """Google News RSS 请求：限速 + 退避 + 熔断。熔断后直接返回 status=503 的空结果。"""
+    if GOOGLE_STATE["blocked"]:
+        return feedparser.FeedParserDict(status=503, entries=[], google_blocked=True)
+    parsed = None
+    for attempt in range(len(GOOGLE_BACKOFF) + 1):
+        wait = GOOGLE_MIN_INTERVAL - (time.time() - GOOGLE_STATE["_last"])
+        if wait > 0:
+            time.sleep(wait)
+        GOOGLE_STATE["_last"] = time.time()
+        GOOGLE_STATE["requests"] += 1
+        parsed = _parse(url)
+        if not _google_throttled(parsed):
+            GOOGLE_STATE["consecutive"] = 0
+            return parsed
+        GOOGLE_STATE["throttled"] += 1
+        # 503 是「automated queries」拦截页，整个 IP 已被封，退避重试只会拖时间、延长封禁
+        if getattr(parsed, "status", None) == 503:
+            GOOGLE_STATE["consecutive"] = GOOGLE_BREAKER_AFTER - 1
+            break
+        if attempt < len(GOOGLE_BACKOFF):
+            time.sleep(GOOGLE_BACKOFF[attempt])
+    GOOGLE_STATE["consecutive"] += 1
+    if GOOGLE_STATE["consecutive"] >= GOOGLE_BREAKER_AFTER:
+        GOOGLE_STATE["blocked"] = True
+    return parsed
+
+
+_SCOPE_RE = re.compile(r"\s*after:\S+|\s*before:\S+")
+
+
+def bing_rss_url(query: str, lang: str) -> str:
+    # 去掉 Google 专用的 after:/before:；Bing 按时间倒序（qft=sortbydate）。
+    # zh 不加 mkt/setlang：带 zh-CN 参数会被 302 到首页（2026-12-10 实测）
+    q = urllib.parse.quote(_SCOPE_RE.sub("", query).strip())
+    extra = "&mkt=en-US&setlang=en" if lang == "en" else ""
+    return f"https://www.bing.com/news/search?q={q}&format=rss&qft=sortbydate%3d%221%22{extra}"
+
+
+def bing_parse(query: str, lang: str):
+    url = bing_rss_url(query, lang)
+    if url not in _BING_CACHE:  # scoped / unscoped 两个变体在 Bing 是同一个查询
+        _BING_CACHE[url] = _parse(url, agent=BROWSER_UA)
+        time.sleep(0.5)
+    return _BING_CACHE[url]
+
+
+def bing_real_link(link: str) -> str:
+    """Bing RSS 的链接是 apiclick 跳转，url 参数里是媒体原文的真实永久链接。"""
+    if "bing.com/news/apiclick" in link:
+        q = urllib.parse.parse_qs(urllib.parse.urlparse(link).query)
+        if q.get("url"):
+            return q["url"][0]
+    return link
+
+
+def news_search(query: str, lang: str, allow_bing: bool = True):
+    """先 Google News，被限流/熔断且 allow_bing 时改走 Bing。返回 (parsed, engine)。"""
+    parsed = google_parse(rss_url(query, lang))
+    if not _google_throttled(parsed) or not allow_bing:
+        return parsed, "google"
+    b = bing_parse(query, lang)
+    if _http_failed(b) or _network_failed(b) or not getattr(b, "entries", None):
+        GOOGLE_STATE["bing_failed"] += 1
+        return parsed, "google"
+    GOOGLE_STATE["bing_fallback"] += 1
+    return b, "bing"
+
+
 def _http_failed(feed) -> bool:
     """feedparser swallows HTTP errors: a 429/503 from Google comes back as an
     empty feed, indistinguishable from "no news". Surface it as an error so the
@@ -639,7 +727,11 @@ def fetch_company_news(
         ]
         # Date-scoped variants first so the per-language cap fills with
         # in-window hits; unscoped ones only top up what they missed.
-        query_candidates = [q + scope for q in base_queries] + base_queries
+        query_candidates = [q + scope for q in base_queries]
+        # 不带日期的变体只给重点公司补漏：普通公司的不限时变体基本只返回窗口外旧闻，
+        # 却占了 Track A 近一半的 Google 请求（2026-12-10 限流治理）
+        if company.is_focus:
+            query_candidates += base_queries
 
         collected_this_lang = 0
         seen_local = set()
@@ -648,9 +740,8 @@ def fetch_company_news(
             if collected_this_lang >= max_per_lang:
                 break
 
-            url = rss_url(query, lang)
             try:
-                feed = _parse(url)
+                feed, engine = news_search(query, lang)
             except Exception as e:
                 errors.append(f"{company.name} [{lang}] parse_error: {e}")
                 continue
@@ -685,6 +776,9 @@ def fetch_company_news(
                     source_href = entry.source.get("href", "")
 
                 raw_link = normalize_url(getattr(entry, "link", ""), source_href=source_href)
+                if engine == "bing":
+                    raw_link = bing_real_link(getattr(entry, "link", ""))
+                    source = source or _domain_of(raw_link)
                 # Google News RSS article URLs (CBMi…) expire within days.
                 # Replace with a permanent, publisher-scoped search URL.
                 if "news.google.com" in raw_link:
@@ -719,7 +813,7 @@ def fetch_company_news(
                         "source_home": source_href,
                         "url": link,
                         "summary": getattr(entry, "summary", ""),
-                        "query": query,
+                        "query": query if engine == "google" else f"bing:{query}",
                     }
                 )
                 collected_this_lang += 1
@@ -829,9 +923,11 @@ def fetch_local_media_news(
 
         query = f'"{query_name}" site:{site}'
         entries = []
-        for q in (query + scope, query):
+        # 只跑带日期的变体：不限时变体每站都要多一个请求，命中的几乎都是窗口外旧闻
+        # （Track B 391 个站点 × 2 曾是 Google 请求的最大头，2026-12-10 限流治理）
+        for q in (query + scope,):
             try:
-                feed = _parse(rss_url(q, "en"))
+                feed = google_parse(rss_url(q, "en"))
             except Exception as exc:
                 errors.append(f"{company_name} [local:{site}] parse_error: {exc}")
                 continue
@@ -909,6 +1005,9 @@ ALERT_RULES = [
     ("network_error", "warning",
      "网络层请求失败（如经本地代理的 TLS 握手中断），重试 3 次后仍未取到",
      "多为瞬时问题；同一天大量出现时先检查本地代理（127.0.0.1:7890），不是凭证或源本身的问题"),
+    ("GOOGLE_RATE_LIMITED", "warning",
+     "Google News 限流（429/503），部分检索已退避重试或改走 Bing News 备用源；本地媒体（Track B）被限流的站点本次缺项",
+     "通常数小时到一天内自愈，无需操作；若熔断连续多天出现，考虑进一步减少 Track B 站点或给抓取加出口代理"),
     ("REDDIT_429", "warning",
      "Reddit 限速，已按退避重试仍未取到",
      "通常次日自愈；若连续多天出现，考虑拉长重试间隔或减少订阅的 subreddit 数量"),
@@ -935,6 +1034,11 @@ def build_health_report(errors: List[str], raw_counts: Dict[str, int],
     if stale and len(stale) >= max(3, len(X_FEED_NEWEST) // 4):
         errors += [f"⚠️ [TWITTER_STALE] {label.get(u, u)}: 最新推文 {X_FEED_NEWEST[u]:%Y-%m-%d}"
                    for u in stale]
+    if GOOGLE_STATE["throttled"]:
+        errors.append(
+            f"⚠️ [GOOGLE_RATE_LIMITED] Google News: {GOOGLE_STATE['requests']} 次请求中 "
+            f"{GOOGLE_STATE['throttled']} 次被限流，改走 Bing {GOOGLE_STATE['bing_fallback']} 次"
+            + ("，已熔断（后续 Google 请求本次全部跳过）" if GOOGLE_STATE["blocked"] else ""))
     down = [e for e in errors if "network_error" in e and RSSHUB_BASE in e]
     if len(down) >= 3:
         errors.append(f"⚠️ [RSSHUB_DOWN] {RSSHUB_BASE}: {len(down)} 个源网络层失败")
@@ -1057,6 +1161,7 @@ def main() -> None:
             "raw_items_total": len(all_items),
             "deduped_items_total": len(deduped),
             "errors_total": len(all_errors),
+            "google": {k: v for k, v in GOOGLE_STATE.items() if not k.startswith("_")},
         },
         "keywords": keywords,
         "items": deduped,
@@ -1073,6 +1178,9 @@ def main() -> None:
         f"track_b_raw={local_media_items_total} "
         f"deduped={len(deduped)} errors={len(all_errors)} output={output_path}"
     )
+    g = GOOGLE_STATE
+    print(f"google requests={g['requests']} throttled={g['throttled']} "
+          f"bing_fallback={g['bing_fallback']} blocked={g['blocked']}")
 
     # 健康状况直接打在命令行，不要只埋在 JSON 里——凭证过期这类问题
     # 如果只是静默地少抓几条，可能几周都没人发现。

@@ -1,13 +1,96 @@
 {
-  "_comment": "Bolt 自动驾驶进展台账。daily-fetch 的 Phase 4b 每天查一次。两个用途：(1) seen 去重——报过的新闻不再提醒；(2) partnerships 记录每个合作里「L4 技术到底是谁提供的」，有新合作或口径变化时更新。l4_tech_provider 只按原文写明的填，原文没写就填「未披露」，不做推断。",
+  "_comment": "Bolt 自动驾驶进展追踪（2026-12-10 由 data/bolt_av_tracker.json 迁入专题机制）。watchlist = 原 partnerships，profile = 原 unit。通用字段说明见 workflows/daily-fetch.md Phase 4「专题追踪」；本专题的细则见同一节下的「专题细则」。写入一律用 Python json.load/json.dump。",
   "_schema": {
-    "partnerships[].l4_provider_type": "bolt_inhouse（Bolt 自研） / oem（整车厂提供） / l4_player（第三方 L4 技术公司，如小马智行） / unknown（未披露）",
-    "partnerships[].l4_basis": "判定依据：引用原文里说明谁提供自动驾驶技术的那句话（转述即可），没有就写「原文未说明」",
+    "watchlist[].l4_provider_type": "bolt_inhouse（Bolt 自研） / oem（整车厂提供） / l4_player（第三方 L4 技术公司，如小马智行） / unknown（未披露）",
+    "watchlist[].l4_basis": "判定依据：引用原文里说明谁提供自动驾驶技术的那句话（转述即可），没有就写「原文未说明」",
     "seen[].url": "新闻链接（唯一键，按 url 去重）",
     "seen[].published_at": "YYYY-MM-DD，必须是打开原文核实过的发布日期",
     "seen[].first_seen": "YYYY-MM-DD，第一次提醒用户的日期"
   },
-  "unit": {
+  "id": "bolt-av",
+  "title": "Bolt 自动驾驶：L4 技术由谁提供",
+  "active": true,
+  "created": "2026-09-21",
+  "kind": "question",
+  "origin": "Bolt 不在 competitors.md 公司清单里，主召回抓不到；它同时押第三方 L4 公司（小马智行）和 NVIDIA 平台两条路线，决定欧洲 Robotaxi 技术供应格局，也关系国内 L4 公司出海空间",
+  "core_question": "Bolt 在欧洲的 Robotaxi 合作里，L4 驾驶技术由谁提供？第三方 L4 公司（如小马智行）和 NVIDIA 平台路线哪条占上风？",
+  "answer_options": [
+    {
+      "id": "l4_player",
+      "label": "以第三方 L4 公司为主（小马智行等）"
+    },
+    {
+      "id": "dual",
+      "label": "两条路线并行，尚无主次"
+    },
+    {
+      "id": "nvidia_stack",
+      "label": "以 NVIDIA Alpamayo / Bolt 自建为主"
+    }
+  ],
+  "freshness_days": 7,
+  "signals": {
+    "partner": "新合作：新签合作方、新城市项目",
+    "ops": "测试与运营：路测、载客、牌照、车队规模",
+    "tech": "技术方：L4 技术归属的新披露或口径变化",
+    "people": "人事与组织：Bolt AD Solutions 负责人、团队",
+    "context": "背景：评论、旧闻重提"
+  },
+  "recall": {
+    "google_news": {
+      "en": [
+        "Bolt robotaxi",
+        "Bolt autonomous driving Europe",
+        "\"Bolt AD Solutions\" OR \"Bolt Autonomous Driving Solutions\"",
+        "\"Jevgeni Kabanov\" autonomous",
+        "Bolt Pony.ai OR Stellantis OR Lucid autonomous"
+      ],
+      "zh": [
+        "Bolt 自动驾驶",
+        "Bolt Robotaxi 小马智行"
+      ]
+    },
+    "feeds": [
+      {
+        "name": "X · @boltapp",
+        "url": "http://127.0.0.1:1200/twitter/user/boltapp",
+        "match_groups": [
+          [
+            "autonomous",
+            "robotaxi",
+            "driverless",
+            "self-driving",
+            "level 4",
+            " l4",
+            "pony"
+          ]
+        ]
+      }
+    ],
+    "scan_media_feeds": true,
+    "match_groups": [
+      [
+        "bolt"
+      ],
+      [
+        "autonomous",
+        "robotaxi",
+        "driverless",
+        "self-driving",
+        "自动驾驶",
+        "无人驾驶",
+        "robotaxi",
+        "pony",
+        "小马",
+        "stellantis",
+        "lucid",
+        "kabanov",
+        "alpamayo"
+      ]
+    ],
+    "max_per_query": 15
+  },
+  "profile": {
     "name": "Bolt Autonomous Driving Solutions（官网简称 Bolt AD Solutions）",
     "positioning": "Bolt 专门的自动驾驶部门，与整车厂、自动驾驶技术公司合作，为欧洲共同设计、集成并商业化自动驾驶出行；主张在别国道路训练的模型不能直接搬到欧洲，需在欧洲本地积累数据、基础设施与合作关系",
     "services": [
@@ -33,7 +116,25 @@
     "last_verified": "2026-09-21",
     "other_notes": "Bolt 已加入 PAVE Europe（自动驾驶公众教育组织，加入日期待核实）；2026-10-21 选定 NVIDIA Alpamayo Stack 作为欧洲 Robotaxi 项目驾驶软件（见 lucid-2026-09）"
   },
-  "partnerships": [
+  "watchlist_columns": [
+    {
+      "key": "partners",
+      "label": "合作方"
+    },
+    {
+      "key": "vehicle_provider",
+      "label": "车辆"
+    },
+    {
+      "key": "l4_tech_provider",
+      "label": "L4 技术"
+    },
+    {
+      "key": "status",
+      "label": "状态"
+    }
+  ],
+  "watchlist": [
     {
       "id": "pony-2025-11",
       "announced": "2025-11-25",
@@ -208,96 +309,206 @@
       ]
     }
   ],
+  "assessment": {
+    "as_of": "2026-12-10",
+    "lean": "dual",
+    "confidence": "中",
+    "summary": "两条路线并行。小马智行这条落地最快：卢森堡 11月26日起 5 辆车带安全员上路，马拉加 2027年Q1 来车。NVIDIA 这条（Lucid 车 + Alpamayo 驾驶软件）2027 年才在马德里开始采集数据。Stellantis 大巴黎、赫尔辛基两个项目没披露技术方。",
+    "reasons": [
+      "小马智行：2025-11 签约，卢森堡公共道路测试已开始（2026-11-26），12月3日宣布马拉加项目",
+      "NVIDIA：GTC 2026 宣布 Bolt 基于 Hyperion + Alpamayo 自建；10月21日 Lucid 项目选定 NVIDIA Alpamayo Stack，2027 年马德里数据采集，Lucid 中型车平台推迟到 2027 年",
+      "未披露：Stellantis（2025-12、大巴黎 2026-10）、赫尔辛基地区（2026-11 MOU）"
+    ],
+    "watch_for": [
+      "Stellantis 大巴黎、赫尔辛基项目披露技术方",
+      "小马智行卢森堡 / 马拉加转为载客或无安全员",
+      "Lucid × NVIDIA 车型时间表",
+      "Bolt AD Solutions 新合作方"
+    ],
+    "history": []
+  },
+  "timeline": [
+    {
+      "date": "2025-11-25",
+      "event": "小马智行 (Pony.ai)：已签约；2026 年 6 月起以卢森堡测试形式推进（见 pony-stellantis-luxembourg-2026-06）",
+      "signal": "partner",
+      "source": "台账 partnerships",
+      "url": "https://bolt.eu/en/blog/bolt-ponyai-autonomous-driving-europe/",
+      "verified": "media"
+    },
+    {
+      "date": "2025-12-09",
+      "event": "Stellantis：已签约，细节待核实",
+      "signal": "partner",
+      "source": "台账 partnerships",
+      "url": "https://www.electrive.com/2025/12/09/bolt-partners-with-stellantis-for-autonomous-driving/",
+      "verified": "media"
+    },
+    {
+      "date": "2026 年 GTC 大会（具体日期待核实）",
+      "event": "NVIDIA：已宣布，未公布时间表",
+      "signal": "partner",
+      "source": "台账 partnerships",
+      "url": "https://www.siliconrepublic.com/business/bolt-teams-up-with-nvidia-to-scale-european-robotaxis-uber-autonomous-vehicles",
+      "verified": "media"
+    },
+    {
+      "date": "2026-06-09",
+      "event": "小马智行 (Pony.ai)、Stellantis：公共道路测试：2026-11-26 宣布在 Bissen、Niederanven 开始运行，5 辆车配安全员，国家科学测试许可 11-01 生效，暂不载客",
+      "signal": "partner",
+      "source": "台账 partnerships",
+      "url": "https://www.just-auto.com/news/bolt-pony-ai-stellantis-av-pilot-luxembourg/",
+      "verified": "media"
+    },
+    {
+      "date": "2026-09-17",
+      "event": "Lucid、NVIDIA（Alpamayo Stack 驾驶软件 + Hyperion）：框架性协议（non-binding）；2026-10-21 选定 NVIDIA Alpamayo Stack；计划 2027 年在马德里开始真实路况数据采集（需监管批准、初期不载客），德国为后续优先市场（Electrek 另称德国、法国）；Lucid 中型车平台已推迟至 2027 年",
+      "signal": "partner",
+      "source": "台账 partnerships",
+      "url": "https://ir.lucidmotors.com/news-releases/news-release-details/lucid-and-bolt-partner-develop-and-deploy-autonomous-mobility/",
+      "verified": "media"
+    },
+    {
+      "date": "2026-10-23",
+      "event": "Stellantis、Métropole du Grand Paris（大巴黎都市圈）：已宣布计划（据界面/36氪，项目提交欧盟 ADACities 倡议）",
+      "signal": "partner",
+      "source": "台账 partnerships",
+      "url": "https://live.euronext.com/en/financial-news/bolt-stellantis-plan-autonomous-driving-experiment-greater-paris-2028",
+      "verified": "media"
+    },
+    {
+      "date": "2026-11-19",
+      "event": "HSL（赫尔辛基地区交通局）、Helsinki / Espoo / Vantaa 三市、Fintraffic：MOU / 意向书，计划 2027 年起试点；芬兰现行法规尚不允许全无人商业 Robotaxi，需与 Traficom 协调审批",
+      "signal": "partner",
+      "source": "台账 partnerships",
+      "url": "https://x.com/villigm/status/2123461170665259020",
+      "verified": "media"
+    },
+    {
+      "date": "2026-12-03",
+      "event": "小马智行 (Pony.ai)、Málaga 市政府：已宣布；先做基础设施、测绘与运营区域验证，再在 DGT ES-AV 框架下带安全员测试，收费载客待审批",
+      "signal": "partner",
+      "source": "台账 partnerships",
+      "url": "https://cnevpost.com/2026/12/03/pony-ai-partners-bolt-robotaxis-spain/",
+      "verified": "media"
+    }
+  ],
   "seen": [
     {
       "url": "https://ir.lucidmotors.com/news-releases/news-release-details/lucid-and-bolt-partner-develop-and-deploy-autonomous-mobility/",
       "title": "Lucid and Bolt Partner to Develop and Deploy Autonomous Mobility at Scale Across Europe",
       "published_at": "2026-09-17",
       "first_seen": "2026-09-21",
-      "note": "建档时已知，已收录于 9/18 daily"
+      "note": "建档时已知，已收录于 9/18 daily",
+      "signal": "context",
+      "in_daily": false
     },
     {
       "url": "https://www.prnewswire.com/news-releases/lucid-and-bolt-partner-to-develop-and-deploy-autonomous-mobility-at-scale-across-europe-302881323.html",
       "title": "Lucid and Bolt Partner to Develop and Deploy Autonomous Mobility at Scale Across Europe (PR Newswire)",
       "published_at": "2026-09-17",
       "first_seen": "2026-09-21",
-      "note": "建档时已知"
+      "note": "建档时已知",
+      "signal": "context",
+      "in_daily": false
     },
     {
       "url": "https://electrek.co/2026/09/17/lucid-bolt-25000-autonomous-evs-europe/",
       "title": "Lucid and Bolt to deploy 25,000 autonomous EVs across Europe",
       "published_at": "2026-09-17",
       "first_seen": "2026-09-21",
-      "note": "建档时已知"
+      "note": "建档时已知",
+      "signal": "context",
+      "in_daily": false
     },
     {
       "url": "https://www.just-auto.com/news/bolt-pony-ai-stellantis-av-pilot-luxembourg/",
       "title": "Bolt, Pony.ai and Stellantis launch AV pilot in Luxembourg",
       "published_at": "2026-06-09",
       "first_seen": "2026-09-21",
-      "note": "建档时已知"
+      "note": "建档时已知",
+      "signal": "context",
+      "in_daily": false
     },
     {
       "url": "https://www.electrive.com/2025/12/09/bolt-partners-with-stellantis-for-autonomous-driving/",
       "title": "Bolt partners with Stellantis for autonomous driving",
       "published_at": "2025-12-09",
       "first_seen": "2026-09-21",
-      "note": "建档时已知"
+      "note": "建档时已知",
+      "signal": "context",
+      "in_daily": false
     },
     {
       "url": "https://bolt.eu/en/company/autonomous-solutions/",
       "title": "Bolt Autonomous Solutions（官网部门页）",
       "published_at": "未标注",
       "first_seen": "2026-09-21",
-      "note": "部门介绍页，非新闻"
+      "note": "部门介绍页，非新闻",
+      "signal": "context",
+      "in_daily": false
     },
     {
       "url": "https://bolt.eu/en/blog/bolt-ponyai-autonomous-driving-europe/",
       "title": "Bolt and Pony.ai bring self-driving to Europe（Bolt 官方博客）",
       "published_at": "2025-11-25",
       "first_seen": "2026-09-21",
-      "note": "建档时已知"
+      "note": "建档时已知",
+      "signal": "context",
+      "in_daily": false
     },
     {
       "url": "https://www.euronews.com/next/2025/11/25/bolt-partners-with-chinas-ponyai-as-robotaxi-push-accelerates-in-europe",
       "title": "Bolt partners with China's Pony.ai as robotaxi push accelerates in Europe",
       "published_at": "2025-11-25",
       "first_seen": "2026-09-21",
-      "note": "建档时已知"
+      "note": "建档时已知",
+      "signal": "context",
+      "in_daily": false
     },
     {
       "url": "https://www.siliconrepublic.com/business/bolt-teams-up-with-nvidia-to-scale-european-robotaxis-uber-autonomous-vehicles",
       "title": "Bolt teams up with Nvidia to scale European robotaxis",
       "published_at": "GTC 2026，日期待核实",
       "first_seen": "2026-09-21",
-      "note": "建档时已知"
+      "note": "建档时已知",
+      "signal": "context",
+      "in_daily": false
     },
     {
       "url": "https://zagdaily.com/connected/bolt-and-nvidia-to-build-ai-backbone-for-european-robotaxis/",
       "title": "Bolt and Nvidia to build AI backbone for European robotaxis",
       "published_at": "GTC 2026，日期待核实",
       "first_seen": "2026-09-21",
-      "note": "建档时已知"
+      "note": "建档时已知",
+      "signal": "context",
+      "in_daily": false
     },
     {
       "url": "https://www.electrive.com/2026/09/19/lucid-and-bolt-plot-electric-robotaxi-service-for-europe/",
       "title": "Lucid and Bolt plot electric Robotaxi service for Europe",
       "published_at": "2026-09-19",
       "first_seen": "2026-09-21",
-      "note": "建档时已知"
+      "note": "建档时已知",
+      "signal": "context",
+      "in_daily": false
     },
     {
       "url": "https://zagdaily.com/connected/bolt-joins-pave-europe-in-av-push/",
       "title": "Bolt joins PAVE Europe in AV push",
       "published_at": "日期待核实",
       "first_seen": "2026-09-21",
-      "note": "建档时已知"
+      "note": "建档时已知",
+      "signal": "context",
+      "in_daily": false
     },
     {
       "url": "https://www.torquenews.com/1/lucid-tells-torque-news-bolt-s-25000-robotaxis-sit-top-midsize-retail-it-depends-nonbinding-deal",
       "date": "2026-09-23",
       "title": "Lucid Tech President Says Bolt's 25,000 Robotaxis Sit On Top of Midsize Retail, But It Depends On a Nonbinding Deal and a 2027 Plant",
-      "note": "Lucid 技术总裁 Kay Stepper 受访：协议非约束性、依赖 2027 年中型车平台；未澄清 L4 软件提供方"
+      "note": "Lucid 技术总裁 Kay Stepper 受访：协议非约束性、依赖 2027 年中型车平台；未澄清 L4 软件提供方",
+      "signal": "context",
+      "in_daily": false
     },
     {
       "url": "https://nvidianews.nvidia.com/news/european-mobility-leaders-build-safe-vehicles-and-robotaxi-fleets-on-nvidia-hyperion",
@@ -305,7 +516,9 @@
       "published_at": "2026-10-21",
       "first_seen": "2026-10-22",
       "title": "European Mobility Leaders Build Safe Vehicles and Robotaxi Fleets on NVIDIA Hyperion",
-      "note": "GTC Berlin：Bolt 为欧洲 Robotaxi 项目选定 NVIDIA Alpamayo Stack，首批为 Hyperion 平台的未来 Lucid 车型（至少 25,000 辆 L4-capable），2027 年马德里数据采集（需监管批准）。辅助源 Electrek 2026-10-21 10:00 PT（Kabanov 引语）、bolt.eu/en/blog/alpamayo/"
+      "note": "GTC Berlin：Bolt 为欧洲 Robotaxi 项目选定 NVIDIA Alpamayo Stack，首批为 Hyperion 平台的未来 Lucid 车型（至少 25,000 辆 L4-capable），2027 年马德里数据采集（需监管批准）。辅助源 Electrek 2026-10-21 10:00 PT（Kabanov 引语）、bolt.eu/en/blog/alpamayo/",
+      "signal": "context",
+      "in_daily": false
     },
     {
       "url": "https://live.euronext.com/en/financial-news/bolt-stellantis-plan-autonomous-driving-experiment-greater-paris-2028",
@@ -313,7 +526,9 @@
       "published_at": "2026-10-23",
       "first_seen": "2026-10-24",
       "title": "Bolt, Stellantis plan autonomous driving experiment in Greater Paris from 2028",
-      "note": "Reuters（Euronext 页面标注 10-23 12:31，时区未注明；无论按 UTC 或巴黎时间均在窗口内）；大巴黎都市圈（Métropole du Grand Paris）、Bolt、Stellantis 联合宣布 2028 年起试验、2030 年前覆盖约 30 个市镇（需获批），首批为西北部最多 5 个市镇；Stellantis 提供车辆，Pony.ai 仅被称为潜在技术供应方；Bolt 另计划 2027 年在马德里测试。辅助源：Stellantis Media 新闻稿（北京时间 10-23 18:31）、36氪快讯 20:28（转界面，称项目提交欧盟委员会 ADACities 倡议）、Clubic、Journal Auto。已收录进 2026-10-24 daily"
+      "note": "Reuters（Euronext 页面标注 10-23 12:31，时区未注明；无论按 UTC 或巴黎时间均在窗口内）；大巴黎都市圈（Métropole du Grand Paris）、Bolt、Stellantis 联合宣布 2028 年起试验、2030 年前覆盖约 30 个市镇（需获批），首批为西北部最多 5 个市镇；Stellantis 提供车辆，Pony.ai 仅被称为潜在技术供应方；Bolt 另计划 2027 年在马德里测试。辅助源：Stellantis Media 新闻稿（北京时间 10-23 18:31）、36氪快讯 20:28（转界面，称项目提交欧盟委员会 ADACities 倡议）、Clubic、Journal Auto。已收录进 2026-10-24 daily",
+      "signal": "context",
+      "in_daily": false
     },
     {
       "url": "https://x.com/villigm/status/2123461170665259020",
@@ -321,7 +536,9 @@
       "published_at": "2026-11-20",
       "first_seen": "2026-11-24",
       "title": "Bolt is bringing autonomous driving to Finland: MOU with HSL, Fintraffic and the cities of Helsinki, Espoo and Vantaa for AV pilots in 2027",
-      "note": "Bolt CEO Markus Villig X 帖（推文 ID 解码 2026-11-19 16:59 UTC＝北京时间 11-20 00:59），Slush 大会宣布；Zag Daily 2026-11-20 报道（Bolt 拒绝透露车辆制造商、自动驾驶技术提供方及车队规模；需与 Traficom 协调审批）；Dealroom 2026-11-23 称为 letter of intent、范围含赫尔辛基市中心、机场走廊与连接 Espoo/Vantaa 的环路；Bolt 博客 bolt.eu/en/blog/autonomous-vehicles-helsinki-pilot/ 未读取。11-23 运行因未找到原始公告暂缓，本次以 CEO 原帖核实。首发早于 11-24 日报窗口，未收录进 daily"
+      "note": "Bolt CEO Markus Villig X 帖（推文 ID 解码 2026-11-19 16:59 UTC＝北京时间 11-20 00:59），Slush 大会宣布；Zag Daily 2026-11-20 报道（Bolt 拒绝透露车辆制造商、自动驾驶技术提供方及车队规模；需与 Traficom 协调审批）；Dealroom 2026-11-23 称为 letter of intent、范围含赫尔辛基市中心、机场走廊与连接 Espoo/Vantaa 的环路；Bolt 博客 bolt.eu/en/blog/autonomous-vehicles-helsinki-pilot/ 未读取。11-23 运行因未找到原始公告暂缓，本次以 CEO 原帖核实。首发早于 11-24 日报窗口，未收录进 daily",
+      "signal": "context",
+      "in_daily": false
     },
     {
       "url": "https://futuretransport-news.com/bolt-begins-self-driving-operations-in-luxembourg/",
@@ -329,7 +546,9 @@
       "published_at": "2026-11-26",
       "first_seen": "2026-11-28",
       "title": "Bolt Begins Self-Driving Operations in Luxembourg",
-      "note": "Bolt 宣布在卢森堡 Bissen、Niederanven 两个市镇的公共道路开始 L4 自动驾驶运行：5 辆车、搭载小马智行第七代自动驾驶系统、每车配受训安全员，依据卢森堡交通与公共工程部国家科学测试许可（11 月 1 日生效）；暂不载客，公众乘车待与当局商定的后续阶段。Smart Cities World、Zag Daily、Shattered 同为 2026-11-26（无具体时刻）；Luxembourg Times 北京时间 11-27 17:15 跟进。首发早于 11-28 日报窗口（11-27 09:00 北京＝11-27 02:00 CET），未收录进 daily；11-27 期把 RTL Today 同题稿误判为 6 月旧项目"
+      "note": "Bolt 宣布在卢森堡 Bissen、Niederanven 两个市镇的公共道路开始 L4 自动驾驶运行：5 辆车、搭载小马智行第七代自动驾驶系统、每车配受训安全员，依据卢森堡交通与公共工程部国家科学测试许可（11 月 1 日生效）；暂不载客，公众乘车待与当局商定的后续阶段。Smart Cities World、Zag Daily、Shattered 同为 2026-11-26（无具体时刻）；Luxembourg Times 北京时间 11-27 17:15 跟进。首发早于 11-28 日报窗口（11-27 09:00 北京＝11-27 02:00 CET），未收录进 daily；11-27 期把 RTL Today 同题稿误判为 6 月旧项目",
+      "signal": "context",
+      "in_daily": false
     },
     {
       "url": "https://cnevpost.com/2026/12/03/pony-ai-partners-bolt-robotaxis-spain/",
@@ -337,7 +556,9 @@
       "published_at": "2026-12-03",
       "first_seen": "2026-12-04",
       "title": "Pony AI partners with Bolt to bring robotaxis to Spain",
-      "note": "CnEVPost 北京时间 12-03 13:05，称 announced on Thursday；motor.es 12-03 09:00（CET）；智通/部分中文稿称 12月2日宣布，但未找到早于 12-03 09:00 北京的原始稿。已收录进 12-04 daily（国内 L4 小马智行条目）"
+      "note": "CnEVPost 北京时间 12-03 13:05，称 announced on Thursday；motor.es 12-03 09:00（CET）；智通/部分中文稿称 12月2日宣布，但未找到早于 12-03 09:00 北京的原始稿。已收录进 12-04 daily（国内 L4 小马智行条目）",
+      "signal": "context",
+      "in_daily": false
     }
   ]
 }

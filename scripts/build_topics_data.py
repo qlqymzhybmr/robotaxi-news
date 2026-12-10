@@ -1,7 +1,7 @@
 """把 data/topics/*.json 专题台账汇总成网页用的 docs/data/topics.json。
 
 台账是工作底稿（含召回配置、去重记录），网页只需要「核心问题 + 当前判断 + 状态表 + 时间线 +
-最近收录的报道」。每次 Phase 4c 更新台账后运行一次；台账没变化时输出不变，git 不会产生 diff。
+最近收录的报道」。每次 Phase 4 专题追踪更新台账后运行一次；台账没变化时输出不变，git 不会产生 diff。
 
     python scripts/build_topics_data.py
 """
@@ -31,11 +31,13 @@ def main() -> None:
             "id": t["id"],
             "title": t["title"],
             "active": t.get("active", False),
+            "kind": t.get("kind", "question"),
             "created": t.get("created"),
             "core_question": t.get("core_question"),
             "answer_options": t.get("answer_options", []),
             "signals": t.get("signals", {}),
             "assessment": t.get("assessment", {}),
+            "watchlist_columns": t.get("watchlist_columns", []),
             "watchlist": t.get("watchlist", []),
             "timeline": sorted(t.get("timeline", []), key=lambda e: _date_key(e.get("date", "")), reverse=True),
             "recent": seen[:RECENT_SEEN],

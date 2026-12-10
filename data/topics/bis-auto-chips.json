@@ -1,5 +1,5 @@
 {
-  "_comment": "专题追踪台账（一个专题一个文件）。daily-fetch 的 Phase 4c 每天读：recall 给 scripts/fetch_topics.py 召回用；Claude 核实候选后更新 seen / timeline / watchlist / assessment；scripts/build_topics_data.py 把全部台账汇总到 docs/data/topics.json 供网页「专题追踪」tab 展示。写入一律用 Python json.load/json.dump。",
+  "_comment": "专题追踪台账（一个专题一个文件）。daily-fetch 的 Phase 4（专题追踪）每天读：recall 给 scripts/fetch_topics.py 召回用；Claude 核实候选后更新 seen / timeline / watchlist / assessment；scripts/build_topics_data.py 把全部台账汇总到 docs/data/topics.json 供网页「专题追踪」tab 展示。写入一律用 Python json.load/json.dump。",
   "_schema": {
     "signals": "每条进展归入一类信号，用于判断核心问题的走向",
     "timeline[]": "{date: 事件发生日 YYYY-MM-DD, event: 一句话事实, signal: signals 的 key, source: 来源名, url, verified: official（官方原文）/ media（媒体报道，未见官方）/ secondhand（转述的转述）}",
@@ -11,8 +11,10 @@
   "title": "BIS 芯片管制 × 智驾芯片供给",
   "active": true,
   "created": "2026-12-10",
+  "kind": "question",
   "origin": "2026-12-10 用户要求单独关注：晚点 Auto《芯片管制收紧，汽车智驾可能成为第一批受害者》（2026-12-08）",
   "core_question": "国内车企/智驾芯片公司在台积电、三星代工的先进制程（7nm、5nm 及更先进）智驾芯片，今后是「正常申报就能拿到，只是时间问题」，还是「很难拿到」？",
+  "freshness_days": 3,
   "answer_options": [
     {
       "id": "time_issue",
@@ -118,6 +120,24 @@
     ],
     "max_per_query": 15
   },
+  "watchlist_columns": [
+    {
+      "key": "company",
+      "label": "公司"
+    },
+    {
+      "key": "chip",
+      "label": "芯片"
+    },
+    {
+      "key": "node",
+      "label": "制程"
+    },
+    {
+      "key": "status",
+      "label": "状态"
+    }
+  ],
   "watchlist": [
     {
       "company": "蔚来",
@@ -131,13 +151,43 @@
     },
     {
       "company": "理想",
-      "chip": "自研智驾芯片",
+      "chip": "马赫 M100",
       "node": "5nm",
       "foundry": "未披露",
-      "status": "未披露",
-      "as_of": "2026-12-08",
-      "basis": "晚点：蔚来、理想量产的自研智驾芯片用 5nm",
-      "url": "https://tech.ifeng.com/c/8ygngBLtIe2"
+      "status": "一年前已获 CCATS 分类认证，每月正常生产出货，已上车超 25 万颗",
+      "as_of": "2026-12-09",
+      "basis": "CTO 谢炎社交媒体发文（每日经济新闻、IT之家转述）；5nm 为 IT之家此前报道",
+      "url": "https://www.ithome.com/1/039/373.htm"
+    },
+    {
+      "company": "理想",
+      "chip": "马赫 M200（下一代）",
+      "node": "未披露",
+      "foundry": "未披露",
+      "status": "已获 CCATS 认证",
+      "as_of": "2026-12-09",
+      "basis": "CTO 谢炎社交媒体发文（转述）",
+      "url": "https://www.ithome.com/1/039/373.htm"
+    },
+    {
+      "company": "小鹏",
+      "chip": "图灵 T100",
+      "node": "未披露",
+      "foundry": "未披露",
+      "status": "已获 BIS 的 CCATS 分类认证，生产与供应链正常",
+      "as_of": "2026-12-09",
+      "basis": "副总裁于涛发文（IT之家转述）：一年多前就推进了申请",
+      "url": "https://www.ithome.com/1/039/502.htm"
+    },
+    {
+      "company": "小鹏",
+      "chip": "图灵 T200（下一代）",
+      "node": "未披露",
+      "foundry": "未披露",
+      "status": "已获 BIS 的 CCATS 分类认证",
+      "as_of": "2026-12-09",
+      "basis": "副总裁于涛发文（IT之家转述）",
+      "url": "https://www.ithome.com/1/039/502.htm"
     },
     {
       "company": "地平线",
@@ -182,17 +232,19 @@
   ],
   "assessment": {
     "as_of": "2026-12-10",
-    "lean": "split",
-    "confidence": "中低",
-    "summary": "按条文看，算力在管制线以下的智驾芯片走正常申报能拿到，难点是时间。排队规模大、库存只够 4–6 个月，时间本身可能造成断供。高算力新品和 3nm 芯片能否获批还看不清。",
+    "lean": "time_issue",
+    "confidence": "中",
+    "summary": "倾向「正常申报能拿到，主要是时间问题」。提前一年左右申报的车企，主力芯片和下一代芯片都已拿到 CCATS：蔚来神玑，小鹏图灵 T100、T200，理想马赫 M100、M200。现在卡住的主要是没提前申报、新规生效后才排队的公司和项目，排队可能长达一年以上，而库存只够 4–6 个月。依据多为车企高管自述，尚无 BIS 或代工厂确认。",
     "reasons": [
       "条文：11月19日 BIS 新规（FR 2026-23529）后，总部在中国的设计公司做 16/14nm 及更先进制程逻辑芯片，代工厂不能再自行核验「晶体管少于 300 亿颗」来解除「推定受管制」，必须先取得 BIS 的认定。改变的是谁来确认，没有把车规芯片列为禁运品",
       "条文：性能低于 3A090 门槛（TPP 4800，约合单颗 INT8 600 TOPS）的芯片本身不属于管制品，可以通过分类裁定（CCATS）确认；即使要申请许可，对华出口 TPP<21,000 且带宽<6,500 GB/s 的申请按「个案审查」处理，不是「推定拒绝」",
+      "12月9日：小鹏称图灵 T100 和下一代 T200 均已获 CCATS（一年多前开始申请）；理想称马赫 M100 一年前已获 CCATS、M200 也已获得——下一代芯片同样获批，说明「批文只针对具体型号」不等于下一代拿不到，关键在于是否提前申报",
       "放行案例：蔚来神玑（5nm）已拿到 CCATS；黑芝麻 A2000 完成审查；地平线占出货约 90% 的旗舰芯片据称已通过实质性审查",
       "时间：排队超过 100 家企业、300 多款芯片，往年走完流程要 8–12 个月，BIS 处理人手只有个位数，业内担心要等 2 年；车企库存通常 4–6 个月，换芯片平台要 7–8 个月",
       "不确定：批文针对具体型号，下一代芯片要重新申请；超过管制线的高算力新品会被当作管制品处理；小米 3nm 的审查结果被视为风向标"
     ],
     "watch_for": [
+      "台积电/三星是否对已获 CCATS 的芯片恢复或维持正常交付（目前只有车企自述「供应正常」）",
       "台积电、三星恢复或扩大暂停中国车规芯片项目",
       "首个公开的拒批案例，或 BIS 对车规芯片的政策指引",
       "新的 CCATS/许可获批披露（尤其高算力新品、3nm）",
@@ -200,7 +252,14 @@
       "车企换平台（高通、英伟达、国产芯片）或转国产晶圆厂的公开动作",
       "11月19日新规评论期 2027-01-19 截止后的修订"
     ],
-    "history": []
+    "history": [
+      {
+        "as_of": "2026-12-10",
+        "lean": "split",
+        "confidence": "中低",
+        "summary": "按条文看，算力在管制线以下的智驾芯片走正常申报能拿到，难点是时间。排队规模大、库存只够 4–6 个月，时间本身可能造成断供。高算力新品和 3nm 芯片能否获批还看不清。"
+      }
+    ]
   },
   "timeline": [
     {
@@ -266,6 +325,22 @@
       "source": "晚点 Auto",
       "url": "https://tech.ifeng.com/c/8ygngBLtIe2",
       "verified": "media"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "理想 CTO 谢炎称马赫 M100 一年前已获 CCATS，每月正常生产出货；下一代 M200 也已获 CCATS",
+      "signal": "approve",
+      "source": "IT之家（转述谢炎发文）",
+      "url": "https://www.ithome.com/1/039/373.htm",
+      "verified": "media"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "小鹏副总裁于涛称图灵 T100 和下一代 T200 都已获 BIS 的 CCATS 分类认证，一年多前就开始申请，生产与供应链正常",
+      "signal": "approve",
+      "source": "IT之家（转述于涛发文）",
+      "url": "https://www.ithome.com/1/039/502.htm",
+      "verified": "media"
     }
   ],
   "seen": [
@@ -293,6 +368,42 @@
       "signal": "queue",
       "in_daily": false,
       "note": "CnEVPost 英文转述晚点 12-08 报道，同一事件"
+    },
+    {
+      "url": "https://www.ithome.com/1/039/373.htm",
+      "title": "理想汽车谢炎回应自研芯片受限传闻：马赫 M100 目前正常生产和出货，马赫 M200 也已获 CCATS 认证",
+      "published_at": "2026-12-09",
+      "first_seen": "2026-12-10",
+      "signal": "approve",
+      "in_daily": false,
+      "note": "12-10 日报将其归为 L2 芯片供应稿未收录；同事件另有 iheima、东方财富、网通社转载"
+    },
+    {
+      "url": "https://www.ithome.com/1/039/502.htm",
+      "title": "小鹏集团副总裁于涛回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常",
+      "published_at": "2026-12-09",
+      "first_seen": "2026-12-10",
+      "signal": "approve",
+      "in_daily": false,
+      "note": "同事件另有搜狐、证券之星、凤凰网、新浪等转载"
+    },
+    {
+      "url": "https://k.sina.com.cn/article_5953189932_162d6782c067055y9p.html",
+      "title": "【汽电速递】台积电三星卡住4nm车规芯片……",
+      "published_at": "2026-12-09",
+      "first_seen": "2026-12-10",
+      "signal": "queue",
+      "in_daily": false,
+      "note": "深圳市汽车电子行业协会汇编，转述晚点报道，称 4nm/5nm 智驾芯片在列，未注明出处"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20261209A0G0J000",
+      "title": "智驾芯片“全军覆没”，只剩华为乾崑这颗独苗？",
+      "published_at": "2026-12-09",
+      "first_seen": "2026-12-10",
+      "signal": "context",
+      "in_daily": false,
+      "note": "自媒体评论，标题与正文矛盾（正文称神玑、A2000 已获批），不作依据"
     }
   ]
 }

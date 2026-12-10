@@ -4,7 +4,7 @@
 专题追踪关注的是不含公司名、也不一定含「自动驾驶」的议题（如 BIS 出口管制对智驾芯片的影响），
 这类新闻在主召回里会被 MEDIA_TOPIC_KEYWORDS 过滤掉。所以这里单独跑三路：
 
-1. Google News：专题自带的中英文检索式（带窗口日期限定）
+1. Google News：专题自带的中英文检索式（带窗口日期限定；被限流时自动改走 Bing News）
 2. 专题自带的直接订阅源（如 Federal Register 的 BIS 文件 RSS）
 3. 复扫 competitors.md「## 行业媒体 RSS」里的综合媒体源（不含 X 账号），
    用专题的 match_groups 重新判定——主召回丢掉的议题新闻在这里捞回来
@@ -30,6 +30,9 @@ from typing import Dict, List, Tuple
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from python_rss_fetch import (  # noqa: E402
     BROWSER_UA,
+    GOOGLE_STATE,
+    bing_real_link,
+    news_search,
     CN_TZ,
     _http_failed,
     _make_search_url,
@@ -92,7 +95,7 @@ def recall_google_news(topic: dict, start: datetime, end: datetime) -> Tuple[Lis
     for lang, queries in cfg.get("google_news", {}).items():
         for q in queries:
             try:
-                parsed = _parse(rss_url(q + scope, lang))
+                parsed, engine = news_search(q + scope, lang)
             except Exception as e:  # noqa: BLE001
                 errors.append(f"[{lang}] {q}: parse_error {e}")
                 continue
@@ -117,11 +120,14 @@ def recall_google_news(topic: dict, start: datetime, end: datetime) -> Tuple[Lis
                     source = entry.source.get("title", "")
                     source_href = entry.source.get("href", "")
                 link = normalize_url(getattr(entry, "link", ""), source_href=source_href)
+                if engine == "bing":
+                    link = bing_real_link(getattr(entry, "link", ""))
+                    source = source or _domain_of(link)
                 if "news.google.com" in link:
                     site = _domain_of(source_href) if lang == "en" else ""
                     link = _make_search_url(title, lang=lang, site=site, source_name=source)
                 items.append({
-                    "track": "google_news", "lang": lang, "query": q,
+                    "track": "google_news" if engine == "google" else "bing_news", "lang": lang, "query": q,
                     "title": title, "source": source, "url": link,
                     "published_at": published.isoformat(), "matched": hit,
                 })
@@ -233,12 +239,16 @@ def main() -> None:
             "window_end": end.isoformat(),
             "topics": [t["id"] for t in topics],
             "media_feeds_rescanned": len(media_cache),
+            "google": {k: v for k, v in GOOGLE_STATE.items() if not k.startswith("_")},
         },
         "topics": out,
     }
     p = Path(args.output)
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+    g = GOOGLE_STATE
+    print(f"google requests={g['requests']} throttled={g['throttled']} "
+          f"bing_fallback={g['bing_fallback']} blocked={g['blocked']}")
     print(f"output={p}")
 
 

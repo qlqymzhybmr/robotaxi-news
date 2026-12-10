@@ -450,17 +450,94 @@ Phase 2 完成后,**不等用户说话**,直接按 `workflows/daily-publish.md` 
 
 ---
 
-## Phase 4：Uber CEO 访谈提醒（自动执行）
+## Phase 4：专题追踪（自动执行；2026-12-10 起原 Phase 4 / 4b 并入）
 
-Phase 3 完成后，**立即执行**以下搜索，无需用户手动触发。
+Phase 3 完成后**立即执行**，无需用户手动触发。用于用户指定要**长期盯住的一个具体问题或对象**，而不是日报的常规公司新闻：日报按公司和「自动驾驶」关键词召回，这类问题的新闻常常不含公司名，也不含自动驾驶字样，会在主召回和 Track C 的主题关键词过滤里被丢掉。实测 2026-12-08 晚点《芯片管制收紧，汽车智驾可能成为第一批受害者》、CnEVPost《TSMC, Samsung reportedly halt some Chinese automotive chip projects》都没进 12/08–12/10 的日报。
 
-### 目标
+### 机制：一个专题 = 一个台账文件
+
+`data/topics/<id>.json`，字段含义写在文件自己的 `_schema` 里：
+
+| 字段 | 作用 | 谁维护 |
+|---|---|---|
+| `core_question` / `answer_options` | 这个专题要回答的那一个问题，以及可能的几种答案 | 用户提出，建专题时写好 |
+| `signals` | 每条进展归入哪类信号（如 放行 / 收紧 / 排队 / 替代 / 背景） | 建专题时写好 |
+| `recall` | 召回配置：中英文检索式、专题自带订阅源、`match_groups`（每组至少命中一个词，组间为「且」） | 建专题时写好，漏召回时补词 |
+| `watchlist` / `watchlist_columns` | 重点对象状态表（BIS 专题是各家芯片审批状态，Bolt 专题是各个合作的技术方）；`watchlist_columns` 决定网页显示哪几列 | **每天按新进展更新** |
+| `timeline` | 已核实的关键节点 | **每天追加** |
+| `assessment` | 对核心问题的当前判断（倾向、置信度、依据、接下来盯什么） | **出现新信号才改**，改前把旧判断追加进 `assessment.history` |
+| `seen` | 去重台账，按 url | **每天追加** |
+| `kind` / `freshness_days` | `question`（有核心问题和判断）或 `monitor`（只收录，如访谈）；只提醒距今多少天内发布的 | 建专题时写好 |
+
+当前专题（新增专题照这个表登记）：
+
+| id | 专题 | 核心问题 | 建立 |
+|---|---|---|---|
+| `uber-ceo-interviews` | Uber CEO 访谈（monitor） | Dara Khosrowshahi 最近的访谈里对自动驾驶 / Robotaxi 说了什么 | 2026-08（原 Phase 4，12-10 迁入） |
+| `bolt-av` | Bolt 自动驾驶：L4 技术由谁提供 | Bolt 欧洲合作的 L4 技术由谁提供，小马智行与 NVIDIA 路线哪条占上风 | 2026-09（原 Phase 4b，12-10 迁入） |
+| `bis-auto-chips` | BIS 芯片管制 × 智驾芯片供给 | 台积电/三星代工的先进制程智驾芯片，是正常申报就能拿到（时间问题），还是很难拿到 | 2026-12-10 |
+
+每个专题有自己的检索、核实和判定细则，写在本节末尾的「专题细则」里；通用步骤对所有专题都适用。
+
+### 步骤
+
+**1. 召回**（与 Phase 1/2 的抓取分开跑，放在主召回之后，减少对 Google News 的集中请求）：
+
+```bash
+python scripts/fetch_topics.py --date YYYY-MM-DD
+```
+
+输出 `data/tmp/raw_topics.json`，每个专题一组候选，三路来源：专题自带的 Google News 检索式、专题自带订阅源（如 Federal Register 的 BIS 文件 RSS）、复扫 `## 行业媒体 RSS` 里的综合媒体源（不含 X 账号）。`already_seen=true` 的直接跳过。命令行会打印每个专题的候选数和错误；Google News 被限流（429/503）时召回会偏少，在运行统计里注明。
+
+**2. 补搜**：脚本只覆盖 RSS。每个专题再按「专题细则」里的检索词用 WebSearch 补搜（没有细则的按 `recall.google_news` 搜 2–3 组，限近 `freshness_days` 天），补晚点、36氪、财新、YouTube、播客这类没有 RSS 的源。
+
+**3. 核实与归类**：和日报同一套标准——打开原文核实发布日期，转载以最早原始发布为准；能找到官方原文（Federal Register、BIS、公司公告）的，优先用官方原文并标 `verified: official`。每条归入一类 `signals`。同一事件多家报道只记一条，其余写进 `note`。
+
+**4. 更新台账**（一律用 Python `json.load` / `json.dump`）：
+- 新进展追加进 `seen`、关键节点追加进 `timeline`
+- 涉及 `watchlist` 里的对象（某款芯片拿到 CCATS、某家公司称库存还够几个月）→ 更新对应行的 `status`、`as_of`、`basis`、`url`；出现新对象就新增一行
+- **只有出现会改变判断的新信号**（如首个公开拒批、代工厂恢复交付、新规则）才改 `assessment`：先把旧的 `{as_of, lean, confidence, summary}` 追加进 `assessment.history`，再写新判断。普通的重复报道、评论稿不改判断
+
+**5. 发布到网页**：
+
+```bash
+python scripts/build_topics_data.py
+```
+
+生成 `docs/data/topics.json`，网页「专题追踪」tab 读它（核心问题、当前判断、状态表、时间线、最近报道）。与 daily.json 一起提交。
+
+**6. 与日报的关系**：专题里**本身就是行业新闻**的事件（新规则发布、代工厂暂停或恢复、某公司芯片获批或被拒、车企换平台），同时按常规标准写进日报：公司字段写涉及的公司，没有具体公司的写「行业」；评级照常；该条在 `seen` 里标 `in_daily: true`。只是评论、解读、旧闻重提的，只进台账不进日报。
+
+### 结束动作里怎么写
+
+有新进展：每个专题单独成块，放在新闻汇总之后、DMV 之前（访谈、Bolt 的区块格式见各自细则）：
+
+```markdown
+## 🔎 专题追踪：BIS 芯片管制 × 智驾芯片供给（2 条新进展）
+
+- [放行] 12月9日，xx 称 xx 芯片已取得 CCATS（已核实：公司公告）——已收进日报
+- [排队] 12月9日，xx 报道 BIS 审批平均需 xx 个月（媒体报道）
+- **判断**：未变（分化，置信度中低）／ 由「分化」改为「时间问题」，原因：……
+```
+
+无新进展：一行带过「专题追踪：无新进展（召回 N 条，均为已收录或评论稿）」。台账和 topics.json 没变化就不改文件。
+
+### 新增 / 暂停专题
+
+- 用户说「单独关注 xx 问题」→ 和用户确认核心问题的表述，然后复制一个现有台账改：`id`、`title`、`core_question`、`answer_options`、`signals`、`recall`，`watchlist` / `timeline` / `seen` 用当下能核实的资料填初稿；在上面的专题表里登记一行
+- 建好后先回看一周试跑：`python scripts/fetch_topics.py --topic <id> --lookback-days 7`，看候选是否对题，误报多就收紧 `match_groups`，漏报就补检索式
+- 暂停：把 `active` 改成 `false`（台账保留，网页显示「已暂停」）
+
+### 专题细则：`uber-ceo-interviews`（Uber CEO 访谈，原 Phase 4）
+
+
+#### 目标
 
 搜索 Uber CEO Dara Khosrowshahi 近期的对外访谈。
 
-**⚠️ 这个提醒独立于 daily，不写进 `data/daily/YYYY-MM-DD.md`**，而是在最终回复里单独成一块告诉用户。理由：它不是当日新闻，也不进周报，混进 daily 文件只会干扰阅读。
+这个提醒不写进 `data/daily/YYYY-MM-DD.md`：它不是当日新闻，也不进周报。访谈记录在台账 `seen` 里，网页「专题追踪」tab 可见。
 
-### 平台覆盖（都要查，不只是 YouTube）
+#### 平台覆盖（都要查，不只是 YouTube）
 
 | 平台 | 查法 |
 |---|---|
@@ -470,16 +547,16 @@ Phase 3 完成后，**立即执行**以下搜索，无需用户手动触发。
 | 媒体专访 / Transcript | 关键词搜索，见下 |
 | 现场活动 / 大会 | 关键词搜索，见下 |
 
-### 搜索关键词（轮流尝试，至少用前三组）
+#### 搜索关键词（轮流尝试，至少用前三组）
 
 1. `"Dara Khosrowshahi" interview 2026`
 2. `"Uber CEO" podcast interview 2026`
 3. `"Dara Khosrowshahi" site:open.spotify.com OR site:podcasts.apple.com`
 4. `Dara Khosrowshahi podcast OR talk OR conversation`
 
-### 去重：查台账，只提醒没提醒过的
+#### 去重：查台账，只提醒没提醒过的
 
-读 `data/uber_ceo_interviews.json`：
+读 `data/topics/uber-ceo-interviews.json`：
 
 - `seen` 数组里**已有相同 `url`** 的 → **跳过，不再提醒**（否则同一期访谈会天天弹）
 - 不在里面的 → 走下面的日期核实；确认是新访谈后**提醒用户，并把它追加进 `seen`**
@@ -488,17 +565,17 @@ Phase 3 完成后，**立即执行**以下搜索，无需用户手动触发。
 
 ```python
 import json, datetime
-p = "data/uber_ceo_interviews.json"
+p = "data/topics/uber-ceo-interviews.json"
 d = json.load(open(p, encoding="utf-8"))
 d["seen"].append({
     "url": "...", "title": "...", "platform": "YouTube",
-    "published_at": "2026-08-28",
+    "published_at": "2026-08-28", "signal": "interview", "in_daily": False,
     "first_seen": datetime.date.today().isoformat(),
 })
 json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 ```
 
-### ⚠️ 强制日期核实（绝不跳过）
+#### ⚠️ 强制日期核实（绝不跳过）
 
 搜索结果只是线索，**不能依靠搜索摘要或页面框架时间来判断内容是否在 14 天内**。每条候选结果必须执行以下步骤：
 
@@ -522,7 +599,7 @@ json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 - 无法确认具体发布日期 → 不写入提醒，不提示用户
 - 可以确认日期但超过 14 天 → 不写入提醒，不提示用户
 
-### 判断是否有新内容
+#### 判断是否有新内容
 
 仅当**经过上述核实、确认发布日期距今 ≤ 14 天**后，才算有新访谈。同时满足：
 
@@ -532,11 +609,11 @@ json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
   - 文字采访（媒体记者对话形式，如 The Verge、Semafor、Bloomberg 等）
   - 音频/视频访谈配套发布的 Transcript 文本（通常在节目官网或 Substack）
 
-### 有新访谈时
+#### 有新访谈时
 
 **不写进 daily 文件**。改为两件事：
 
-1. 追加进 `data/uber_ceo_interviews.json` 的 `seen`（去重台账，见上）
+1. 追加进 `data/topics/uber-ceo-interviews.json` 的 `seen`（去重台账，见上）
 2. 在最终回复里**单独成一块**告诉用户：
 
 ```markdown
@@ -551,17 +628,14 @@ json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
 多条就每条一个区块。**日期后面要注明是怎么核实的**（"视频页显示 4 days ago"、"单集页标注 Aug 28, 2026"），便于用户判断可信度。
 
-### 无新访谈时
+#### 无新访谈时
 
-不提示，不写任何文件。结束动作里用一行带过即可（见下）。
+不提示，不改台账。结束动作里用一行带过即可。
 
----
+### 专题细则：`bolt-av`（Bolt 自动驾驶，原 Phase 4b）
 
-## Phase 4b：Bolt 自动驾驶进展（自动执行）
 
-Phase 4 完成后**立即执行**，无需用户手动触发。与 Phase 4 并列：同样查台账去重、同样**不单独写进 daily 文件**，在最终回复里单独成块。
-
-### 目标
+#### 目标
 
 每天看一次 Bolt（欧洲网约车平台）的自动驾驶进展，**重点是 Bolt Autonomous Driving Solutions（官网简称 Bolt AD Solutions）这个部门的动作**：新合作、新城市测试或运营、牌照、人事、车队规模、融资与投入。
 
@@ -576,11 +650,11 @@ Phase 4 完成后**立即执行**，无需用户手动触发。与 Phase 4 并�
 
 **判定只按原文写明的来**。原文没写清谁提供驾驶软件，就标 `unknown`，不能因为「某车企和某 L4 公司另有合作」就推断。**NVIDIA Hyperion 这类参考架构只是算力与传感器，不等于提供驾驶软件**，要分开写。
 
-### 为什么单独跟
+#### 为什么单独跟
 
-Bolt 不在 `competitors.md` 的公司清单里，Phase 1 抓不到它。而它同时在押两条路线：第三方 L4 公司（小马智行），和基于 NVIDIA 平台自建技术栈（Hyperion + Alpamayo）；Lucid 合作的驾驶软件归属尚未明确。哪条路线占上风，决定了欧洲 Robotaxi 的技术供应格局，也关系到国内 L4 公司的出海空间。
+Bolt 不在 `competitors.md` 的公司清单里，Phase 1 抓不到它（X 账号 @boltapp 在过滤区，只有含自动驾驶关键词的帖子能进主召回）。而它同时在押两条路线：第三方 L4 公司（小马智行），和基于 NVIDIA 平台自建技术栈（Hyperion + Alpamayo）；Lucid 合作的驾驶软件归属尚未明确。哪条路线占上风，决定了欧洲 Robotaxi 的技术供应格局，也关系到国内 L4 公司的出海空间。
 
-### 搜索关键词（轮流尝试，至少用前四组）
+#### 搜索关键词（轮流尝试，至少用前四组）
 
 1. `Bolt autonomous OR robotaxi OR driverless`（限近 7 天）
 2. `"Bolt AD Solutions" OR "Bolt Autonomous Driving Solutions"`
@@ -591,27 +665,28 @@ Bolt 不在 `competitors.md` 的公司清单里，Phase 1 抓不到它。而它�
 
 注意同名干扰：**Bolt 也是电动滑板车、支付公司（Bolt Financial）和雪佛兰车型（Chevy Bolt）的名字**，标题只有「Bolt」而正文与出行平台无关的要排除。
 
-### 去重：查台账，只提醒没提醒过的
+#### 去重：查台账，只提醒没提醒过的
 
-读 `data/bolt_av_tracker.json`：
+读 `data/topics/bolt-av.json`：
 
 - `seen` 里**已有相同 `url`** → 跳过
 - 不在里面 → 打开原文核实发布日期，**只报距今 ≤ 7 天**的；确认后提醒用户并追加进 `seen`
 - 同一事件多家媒体报道，只追加一条主来源，其余写进该条的 `note`
 
-**`partnerships` 也要维护**（这是这个 Phase 的核心产物）：
+**`watchlist`（即原 `partnerships`）也要维护**（这是这个专题的核心产物）：
 
 - 出现**新合作** → 新增一条，填 `vehicle_provider`、`l4_tech_provider`、`l4_provider_type`、`l4_basis`、`bolt_role`、`scale`、`cities`、`status`、`sources`
 - 已有合作**口径变化**（例如 Lucid 合作后来披露引入了第三方 L4 软件公司、某合作从测试进入收费运营、新增城市）→ 更新对应字段，并在 `l4_basis` 里写清是哪天、哪篇原文披露的
-- `unit` 里的负责人、服务、城市有变化 → 更新并改 `last_verified`
+- `profile`（原 `unit`）里的负责人、服务、城市有变化 → 更新并改 `last_verified`
+- 新合作或口径变化同时追加一条 `timeline`；技术路线格局变了（如某个未披露项目确认用小马或 NVIDIA）才改 `assessment`
 
 写入一律用 Python `json.load` / `json.dump`（同 daily.json 的理由，避免手拼 JSON 出转义错）。
 
-### ⚠️ 强制日期核实
+#### ⚠️ 强制日期核实
 
-同 Phase 4：搜索摘要里出现「2026」不算数，必须打开原文确认发布日期；确认不了就不报。转载稿以最早原始发布日期为准。
+同 Uber 细则：搜索摘要里出现「2026」不算数，必须打开原文确认发布日期；确认不了就不报。转载稿以最早原始发布日期为准。
 
-### 有新进展时
+#### 有新进展时
 
 在最终回复里**单独成一块**：
 
@@ -626,96 +701,27 @@ Bolt 不在 `competitors.md` 的公司清单里，Phase 1 抓不到它。而它�
 - **链接**：[标题](url)
 ```
 
-**当 `partnerships` 有新增或变化时**，在区块末尾附一张当前合作格局表（合作方 / 车辆 / L4 技术 / 类型 / 状态），让用户一眼看到技术供应格局有没有变。
+**当 `watchlist` 有新增或变化时**，在区块末尾附一张当前合作格局表（合作方 / 车辆 / L4 技术 / 类型 / 状态），让用户一眼看到技术供应格局有没有变。
 
-**与 daily 的关系**：Phase 4b 本身不写 daily 文件。但如果当天是**可核实的重大事件**（新合作、新城市测试或运营、牌照），它同时也是新闻，应在 daily 的「国外出行平台」section 正常收录一条（评级按常规标准），并在 Phase 4b 区块里注明「已收录进 daily」，避免两边说法不一致。
+**与 daily 的关系**：专题提醒本身不写 daily 文件。但如果当天是**可核实的重大事件**（新合作、新城市测试或运营、牌照），它同时也是新闻，应在 daily 的「国外出行平台」section 正常收录一条（评级按常规标准），并在区块里注明「已收录进 daily」、`seen` 里标 `in_daily: true`，避免两边说法不一致。
 
-### 无新进展时
+#### 无新进展时
 
-不提示，不写任何文件。结束动作里用一行带过。
+不提示，不改台账。结束动作里用一行带过。
 
----
+### 专题细则：`bis-auto-chips`（BIS 芯片管制 × 智驾芯片供给）
 
-## Phase 4c：专题追踪（自动执行，2026-12-10 新增）
-
-Phase 4b 完成后**立即执行**。用于用户指定要**长期盯住的一个具体问题**，不是某家公司：日报按公司和「自动驾驶」关键词召回，这类问题的新闻常常不含公司名，也不含自动驾驶字样，会在主召回和 Track C 的主题关键词过滤里被丢掉。实测 2026-12-08 晚点《芯片管制收紧，汽车智驾可能成为第一批受害者》、CnEVPost《TSMC, Samsung reportedly halt some Chinese automotive chip projects》都没进 12/08–12/10 的日报。
-
-### 机制：一个专题 = 一个台账文件
-
-`data/topics/<id>.json`，字段含义写在文件自己的 `_schema` 里：
-
-| 字段 | 作用 | 谁维护 |
-|---|---|---|
-| `core_question` / `answer_options` | 这个专题要回答的那一个问题，以及可能的几种答案 | 用户提出，建专题时写好 |
-| `signals` | 每条进展归入哪类信号（如 放行 / 收紧 / 排队 / 替代 / 背景） | 建专题时写好 |
-| `recall` | 召回配置：中英文检索式、专题自带订阅源、`match_groups`（每组至少命中一个词，组间为「且」） | 建专题时写好，漏召回时补词 |
-| `watchlist` | 重点对象状态表（本专题是各家芯片的审批状态） | **每天按新进展更新** |
-| `timeline` | 已核实的关键节点 | **每天追加** |
-| `assessment` | 对核心问题的当前判断（倾向、置信度、依据、接下来盯什么） | **出现新信号才改**，改前把旧判断追加进 `assessment.history` |
-| `seen` | 去重台账，按 url | **每天追加** |
-
-当前专题（新增专题照这个表登记）：
-
-| id | 专题 | 核心问题 | 建立 |
-|---|---|---|---|
-| `bis-auto-chips` | BIS 芯片管制 × 智驾芯片供给 | 台积电/三星代工的先进制程智驾芯片，是正常申报就能拿到（时间问题），还是很难拿到 | 2026-12-10 |
-
-Phase 4（Uber CEO 访谈）和 Phase 4b（Bolt）是在这个机制之前单独建的专项追踪，暂时保持原样，不迁移。
-
-### 步骤
-
-**1. 召回**（与 Phase 1/2 的抓取分开跑，放在主召回之后，减少对 Google News 的集中请求）：
-
-```bash
-python scripts/fetch_topics.py --date YYYY-MM-DD
-```
-
-输出 `data/tmp/raw_topics.json`，每个专题一组候选，三路来源：专题自带的 Google News 检索式、专题自带订阅源（如 Federal Register 的 BIS 文件 RSS）、复扫 `## 行业媒体 RSS` 里的综合媒体源（不含 X 账号）。`already_seen=true` 的直接跳过。命令行会打印每个专题的候选数和错误；Google News 被限流（429/503）时召回会偏少，在运行统计里注明。
-
-**2. 补搜**：脚本只覆盖 RSS。每个专题再用 WebSearch 按 `recall.google_news` 里的中文检索式搜 2–3 组（限近 2 天），补晚点、36氪、财新这类没有 RSS 的源，以及公司高管微博、财报电话会的转述。
-
-**3. 核实与归类**：和日报同一套标准——打开原文核实发布日期，转载以最早原始发布为准；能找到官方原文（Federal Register、BIS、公司公告）的，优先用官方原文并标 `verified: official`。每条归入一类 `signals`。同一事件多家报道只记一条，其余写进 `note`。
-
-**4. 更新台账**（一律用 Python `json.load` / `json.dump`）：
-- 新进展追加进 `seen`、关键节点追加进 `timeline`
-- 涉及 `watchlist` 里的对象（某款芯片拿到 CCATS、某家公司称库存还够几个月）→ 更新对应行的 `status`、`as_of`、`basis`、`url`；出现新对象就新增一行
-- **只有出现会改变判断的新信号**（如首个公开拒批、代工厂恢复交付、新规则）才改 `assessment`：先把旧的 `{as_of, lean, confidence, summary}` 追加进 `assessment.history`，再写新判断。普通的重复报道、评论稿不改判断
-
-**5. 发布到网页**：
-
-```bash
-python scripts/build_topics_data.py
-```
-
-生成 `docs/data/topics.json`，网页「专题追踪」tab 读它（核心问题、当前判断、状态表、时间线、最近报道）。与 daily.json 一起提交。
-
-**6. 与日报的关系**：专题里**本身就是行业新闻**的事件（新规则发布、代工厂暂停或恢复、某公司芯片获批或被拒、车企换平台），同时按常规标准写进日报：公司字段写涉及的公司，没有具体公司的写「行业」；评级照常；该条在 `seen` 里标 `in_daily: true`。只是评论、解读、旧闻重提的，只进台账不进日报。
-
-### 结束动作里怎么写
-
-有新进展：单独成块，放在 Phase 4b 之后、DMV 之前：
-
-```markdown
-## 🔎 专题追踪：BIS 芯片管制 × 智驾芯片供给（2 条新进展）
-
-- [放行] 12月9日，xx 称 xx 芯片已取得 CCATS（已核实：公司公告）——已收进日报
-- [排队] 12月9日，xx 报道 BIS 审批平均需 xx 个月（媒体报道）
-- **判断**：未变（分化，置信度中低）／ 由「分化」改为「时间问题」，原因：……
-```
-
-无新进展：一行带过「专题追踪：无新进展（召回 N 条，均为已收录或评论稿）」。台账和 topics.json 没变化就不改文件。
-
-### 新增 / 暂停专题
-
-- 用户说「单独关注 xx 问题」→ 和用户确认核心问题的表述，然后复制一个现有台账改：`id`、`title`、`core_question`、`answer_options`、`signals`、`recall`，`watchlist` / `timeline` / `seen` 用当下能核实的资料填初稿；在上面的专题表里登记一行
-- 建好后先回看一周试跑：`python scripts/fetch_topics.py --topic <id> --lookback-days 7`，看候选是否对题，误报多就收紧 `match_groups`，漏报就补检索式
-- 暂停：把 `active` 改成 `false`（台账保留，网页显示「已暂停」）
+- **核心判断框架**：规则层面看三件事——芯片性能是否超过 3A090 门槛（TPP 4800，约合单颗 INT8 600 TOPS）；拿到的是分类裁定（CCATS，认定不属于管制品）还是许可；许可审查是个案审查（TPP<21,000 且带宽<6,500 GB/s 的对华申请）还是推定拒绝。实务层面看排队时长与库存能撑多久
+- **官方原文优先**：Federal Register（BIS 文件 RSS 已在召回里）、BIS 新闻稿；公司口径以公告、财报电话会、高管本人微博为准，媒体转述标 `media`
+- **补搜**：`BIS 芯片 管制 汽车`、`台积电 车规芯片 暂停`、`CCATS 芯片`、`出口管制 智驾芯片`；英文 `TSMC China automotive chip export license`、`foundry due diligence rule China`
+- **watchlist 每行一款芯片**：状态只写原文说法（已获 CCATS / 审查近收尾 / 未披露），带上 `as_of` 和依据
+- 晚点、36氪 等有付费墙或无 RSS 的源，召回脚本抓不到，必须靠补搜
 
 ---
 
 ## Phase 5：德州 DMV 车队登记追踪（自动执行）
 
-Phase 4c 完成后执行一条命令即可：
+Phase 4 完成后执行一条命令即可：
 
 ```bash
 python scripts/track_tx_av_registrations.py
@@ -777,7 +783,7 @@ python scripts/track_tx_av_registrations.py
 当时的崩溃原因：`except` 块里打印 `❌` 在 Windows GBK 控制台抛 `UnicodeEncodeError`，该异常发生在异常处理内部，绕过了 `failures` 记账直接终止脚本。已在 `main()` 开头把 stdout/stderr 重设为 utf-8 修复。
 
 
-**为什么这条要写进 daily 而 Phase 4/4b/6 不写**：车队数量变化是当日发生的、可核实的行业事实，属于新闻；而访谈提醒和源健康告警是流程元信息。
+**为什么这条要写进 daily 而 Phase 4 / 6 的提醒不写**：车队数量变化是当日发生的、可核实的行业事实，属于新闻；而访谈提醒和源健康告警是流程元信息。
 
 ### 注意
 
@@ -852,7 +858,7 @@ Phase 5 完成后执行（本流程最后一步）。目的：**抓取源静默�
 
 ## 结束动作
 
-Phase 1 ~ Phase 6（含 4b、4c）全部完成后,统一告诉用户。
+Phase 1 ~ Phase 6 全部完成后,统一告诉用户。
 
 **顺序很重要**：如果有 `critical` 健康告警，它排在**最前面**，因为那是唯一需要用户动手的事；其余按下面的模板。
 
@@ -863,18 +869,16 @@ Phase 1 ~ Phase 6（含 4b、4c）全部完成后,统一告诉用户。
 - 共 X 条新闻(⭐⭐⭐ x 条 / ⭐⭐ x 条 / ⭐ x 条),写入 data/daily/YYYY-MM-DD.md
 - 自动发布:X 条已写入 docs/data/daily.json
 - 抓取源健康:正常（N 个源）/ N 个警告,详见上方
-- Uber CEO 访谈:无新内容 / 见下方单独区块
-- Bolt 自动驾驶:无新进展 / 见下方单独区块
-- 专题追踪:无新进展 / 见下方单独区块（每个 active 专题一行或一块）
+- 专题追踪:每个 active 专题一行（Uber CEO 访谈 / Bolt 自动驾驶 / BIS 芯片管制 …）：无新进展，或见下方单独区块
 - 德州车队登记:共 N 辆（Model Y x / Cybercab y），较昨日 +z / 无变化（DMV 永远放在新闻条目之后）
 
 发布网页请运行:git add -A && git commit -m "daily YYYY-MM-DD" && git push
 
-## 🎙️ Uber CEO 访谈提醒（仅当有新内容时，按 Phase 4 的格式单独成块）
+## 🎙️ Uber CEO 访谈提醒（仅当有新内容时，按 Phase 4 专题细则 uber-ceo-interviews 的格式单独成块）
 
-## 🟢 Bolt 自动驾驶进展（仅当有新内容时，按 Phase 4b 的格式单独成块）
+## 🟢 Bolt 自动驾驶进展（仅当有新内容时，按 Phase 4 专题细则 bolt-av 的格式单独成块）
 
-## 🔎 专题追踪（仅当有新进展时，按 Phase 4c 的格式单独成块）
+## 🔎 其他专题（仅当有新进展时，按 Phase 4「结束动作里怎么写」单独成块）
 ```
 
 如果有 fetch 失败,补充提示:"注意:X 个 URL fetch 失败,请检查文件末尾的 ⚠️ 列表"

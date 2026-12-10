@@ -27,20 +27,18 @@ description: 全球 Robotaxi、L2/L4 智能驾驶、政策法规的每日新闻�
 | "发布今日精选" / "publish daily" | `workflows/daily-publish.md` | 一般不用手动触发,daily-fetch 自动串接 |
 | "发布本周周报到网页" / "publish weekly" | `workflows/weekly-publish.md` | 一般不用手动触发,weekly-report 自动串接 |
 | "更新竞品 list" / "加一家公司到 list" | 直接编辑 `competitors.md`（Robotaxi Competitor & Keywords） | 任意时间 |
-| "单独关注 xx 问题" / "加一个专题" | `workflows/daily-fetch.md` Phase 4c「新增 / 暂停专题」 | 任意时间 |
+| "单独关注 xx 问题" / "加一个专题" | `workflows/daily-fetch.md` Phase 4「新增 / 暂停专题」 | 任意时间 |
 | "把这条加进 examples" | 直接编辑 `important-examples.md`（仅在发现评级明显偏差时手动补充） | 按需 |
 
 **默认执行策略(重要)**:
-- 说"跑今日新闻"时,skill **默认自动跑完 Phase 1–6（含 4b、4c，共 8 步）**:
+- 说"跑今日新闻"时,skill **默认自动跑完 Phase 1–6**:
 
 | Phase | 做什么 | 产出去哪 |
 |------|------|------|
 | 1 | 国外组抓取 | `data/daily/YYYY-MM-DD.md` 国外 section |
 | 2 | 国内组抓取 | 同一文件的国内 section |
 | 3 | 自动发布**全部条目**（不按 rating 过滤） | `docs/data/daily.json` |
-| 4 | **Uber CEO 访谈查询** | **不写文件,单独提醒用户**(见下) |
-| 4b | **Bolt 自动驾驶进展**（重点 Bolt AD Solutions；判定每个合作的 L4 技术由谁提供） | **不写文件,单独提醒用户**；维护 `data/bolt_av_tracker.json`(见下) |
-| 4c | **专题追踪**（用户指定长期盯的问题，如 BIS 芯片管制 × 智驾芯片供给；一个专题一个台账 `data/topics/<id>.json`） | 台账 + 网页「专题追踪」tab（`docs/data/topics.json`）；结束动作单独成块；本身是新闻的事件同时写进 daily |
+| 4 | **专题追踪**（长期盯的问题或对象，一个专题一个台账 `data/topics/<id>.json`：Uber CEO 访谈、Bolt 自动驾驶、BIS 芯片管制 × 智驾芯片…） | 台账 + 网页「专题追踪」tab（`docs/data/topics.json`）；结束动作每个专题一行或一块；本身是新闻的事件同时写进 daily |
 | 5 | **德州 DMV 车队登记** | **每天写进 daily**，包括无变化；全部已追踪玩家合成一条 |
 | 6 | **抓取源健康告警**（流程最后一步） | **不写文件,单独提醒用户**(见下) |
 
@@ -48,7 +46,7 @@ description: 全球 Robotaxi、L2/L4 智能驾驶、政策法规的每日新闻�
   - 2026-10-08 ~ 10-11 曾临时使用「冻结编号候选 → 用户选编号 → 核查 → 只发布选中项」的流程（Codex 临时接替期间单独设置），**已于 2026-10-11 废止**。`important-examples.md` 里那几天的记录只保留内容判断与核查口径作参考，其中关于等待用户选择的步骤不再执行
   - 核查严格度沿用那段时间的标准：首发时间统一换算北京时间再比对窗口；事件日期、首发、转载分开记；核不实的不发布，并在 daily 末尾「📊 本次运行统计」里写明暂缓原因
 - Phase 1、2 的产物**合并写入同一份文件** `data/daily/YYYY-MM-DD.md`（包含 "## 国外 L4" 和 "## 国内 L4" 等 section）,体感是一次跑完、一份文件
-- Phase 4、4b、4c、6 **刻意不把提醒本身写进 daily 文件**（4c 的判断与时间线在网页「专题追踪」tab 展示）:它们不是当日新闻,也不进周报,混进去只会干扰阅读
+- Phase 4、6 **刻意不把提醒本身写进 daily 文件**（专题的判断与时间线在网页「专题追踪」tab 展示）:它们不是当日新闻,也不进周报,混进去只会干扰阅读
 - 分阶段的好处:避免单次 tool 调用过多导致上下文或 5 小时额度问题
 - 如果 Phase 1 跑完后中断(网络/额度),隔一段时间说"只跑国内组"即可补跑 Phase 2,不会覆盖已有的国外组内容
 
@@ -81,6 +79,13 @@ description: 全球 Robotaxi、L2/L4 智能驾驶、政策法规的每日新闻�
 
 **关于链接（重要,别再重复踩坑）**:Google News RSS 给的是几天后就失效的包装 URL,**还原成真实链接的路子已全部实测排除**——base64 解码、Google `batchexecute` 私有接口、302 跳转、Bing News RSS、DuckDuckGo 全部不可行(细节见 `workflows/daily-fetch.md` 的「链接策略」)。因此 Track A/B 的条目存的是**精心构造的搜索链接**(去发布方后缀 + 精确短语引号 + `site:` 限定 + 走网页索引而非新闻索引),目标是"每次点开都能稳定找到同一篇"。**同一事件若 Track C 也抓到,优先用 Track C 的真实链接。**
 
+**Google News 限流（2026-12-10 治理）**：这台机器是数据中心 IP，Google 对它很敏感。11 月中起每天十几到二十几个 429，12-10 整个 IP 被打成 503「automated queries」拦截页。现在 `python_rss_fetch.py` 的做法：
+- 所有 Google 请求至少间隔 1 秒（`GOOGLE_MIN_INTERVAL`）；429 按 20s / 60s 退避重试；503（拦截页）或连续 5 次限流即**熔断**，本次运行不再请求 Google
+- Track A 与专题检索在 Google 失败或熔断时**自动改走 Bing News RSS**（返回媒体原文真实链接）；Track B 的 `site:` 查询 Bing 不支持，被限流的站点当天缺项
+- 请求量减半：普通公司不再跑不限日期的变体，Track B 只跑带日期的变体（原来 391 个站点 × 2）
+- `health` 里合成 `GOOGLE_RATE_LIMITED` 告警（warning），命令行打印 `google requests=… throttled=… bing_fallback=… blocked=…`
+- 封禁通常几小时到一天自愈；手动排查用 `curl -s -o /dev/null -w "%{http_code}" "https://news.google.com/rss/search?q=test"`，200 即恢复。**测试抓取脚本时别短时间内反复全量跑**，这是 12-10 被封的直接诱因
+
 **第二层:Claude 去重 + 结构化理解**
 - 候选新闻先由 Claude 做 URL 归一化去重 + 语义去重,避免同一事件重复写入
 - 去重后保留"主来源 + 辅助来源"链路,降低遗漏风险
@@ -93,30 +98,20 @@ description: 全球 Robotaxi、L2/L4 智能驾驶、政策法规的每日新闻�
 - 旧的 Tier URL fetch 流程已下线,不再作为主流程执行
 - `archive/legacy-fetch/sources.md` 仅作历史归档与应急兜底参考,默认不批量抓取
 
-### 每天自动盯着的几件事(Phase 4 / 4b / 4c / 6)
+### 每天自动盯着的几件事(Phase 4 / Phase 6)
 
 这几件都是**每天 daily 跑完自动执行、有情况才提醒**,不需要单独触发,也不写进 daily 文件。
 
-**Phase 4:Uber CEO Dara Khosrowshahi 访谈**
-- 覆盖 YouTube、Spotify、Apple Podcasts、媒体专访、现场活动 —— 不只是 YouTube
-- **强制核实发布日期**:搜索摘要里出现"2026"不算数,必须打开页面确认真实上传/发布日期,确认不了就不报
-- 只报**距今 ≤ 14 天**的新访谈
-- 去重台账 `data/uber_ceo_interviews.json`:报过的不再报,避免同一期天天弹。不想再被某条打扰,手动加进 `seen` 即可
-
-**Phase 4b:Bolt 自动驾驶进展**
-- 重点看 **Bolt Autonomous Driving Solutions**（Bolt AD Solutions）的动作：新合作、新城市、牌照、人事、车队规模
-- **每条都回答：L4 技术是谁提供的**——Bolt 自研（如基于 NVIDIA Hyperion + Alpamayo 自建） / 整车厂 / 第三方 L4 公司（如小马智行） / 未披露。只按原文写明的判，NVIDIA Hyperion 这类参考架构不等于提供驾驶软件
-- 台账 `data/bolt_av_tracker.json`：`seen` 去重；`partnerships` 记录每个合作的车辆方、L4 技术方与判定依据，有新合作或口径变化就更新
-- 只报距今 ≤ 7 天、打开原文核实过日期的；Bolt 不在 `competitors.md` 里，Phase 1 抓不到，这里是唯一渠道
-- 当天若是可核实的重大事件（新合作、新城市、牌照），同时在 daily「国外出行平台」收录一条
-
-**Phase 4c:专题追踪**（2026-12-10 新增，通用机制）
-- 用来长期盯**一个具体问题**而不是一家公司。这类新闻常常不含公司名、也不含「自动驾驶」，主召回和 Track C 的主题关键词会把它们过滤掉（2026-12-08 晚点那篇芯片管制报道就没进日报）
-- 一个专题 = 一个台账 `data/topics/<id>.json`：核心问题与可能答案、信号分类、召回配置、重点对象状态表、时间线、当前判断（带历史）、去重 `seen`
-- 召回：`scripts/fetch_topics.py`（专题检索式 + 专题订阅源 + 复扫综合媒体源）→ Claude 补搜、核实、更新台账 → `scripts/build_topics_data.py` 生成 `docs/data/topics.json` → 网页「专题追踪」tab
+**Phase 4:专题追踪**（2026-12-10 起统一机制；原 Phase 4 Uber 访谈、4b Bolt 并入）
+- 用来长期盯**一个具体问题或对象**，而不是日报的常规公司新闻。这类新闻常常不含公司名、也不含「自动驾驶」，主召回和 Track C 的主题关键词会把它们过滤掉（2026-12-08 晚点那篇芯片管制报道就没进日报）
+- 一个专题 = 一个台账 `data/topics/<id>.json`：核心问题与可能答案、信号分类、召回配置、状态表、时间线、当前判断（带历史）、去重 `seen`
+- 流程：`scripts/fetch_topics.py` 召回（专题检索式 + 专题订阅源 + 复扫综合媒体源）→ Claude 按「专题细则」补搜、**打开原文核实日期**、更新台账 → `scripts/build_topics_data.py` 生成 `docs/data/topics.json` → 网页「专题追踪」tab
 - 判断只在出现新信号时改，旧判断留在 `assessment.history`；专题里本身是新闻的事件照常写进 daily
-- 当前专题：`bis-auto-chips`（BIS 芯片管制 × 智驾芯片供给）。新增 / 暂停专题的步骤见 `workflows/daily-fetch.md` Phase 4c
-- Phase 4、4b 是这个机制之前单独建的，暂不迁移
+- 当前专题：
+  - `uber-ceo-interviews`：Dara Khosrowshahi 的访谈（YouTube、播客、专访、现场活动），只报 ≤14 天、核实过发布日期的
+  - `bolt-av`：Bolt AD Solutions 的合作，**每条回答 L4 技术由谁提供**（只按原文判，NVIDIA Hyperion 参考架构不等于提供驾驶软件）；只报 ≤7 天的
+  - `bis-auto-chips`：BIS 芯片管制 × 智驾芯片供给（先进制程智驾芯片是正常申报能拿到，还是很难拿到）
+- 新增 / 暂停专题、各专题细则见 `workflows/daily-fetch.md` Phase 4
 
 **Phase 6:抓取源健康告警**（流程最后一步）
 - 抓取脚本在输出 JSON 的顶层 `health` 字段里做好分级,命令行也会打印
@@ -209,8 +204,8 @@ robotaxi-news/
 │   ├── publish_daily.py         # Phase 3:把 data/daily/*.md 发布进 docs/data/daily.json(带字段断言与 ±2 天过滤)
 │   ├── roll_daily_archive.py    # 定期:把 daily.json 的旧日期滚动进归档(带条目守恒校验)
 │   ├── compress_weekly_images.py # 定期:压缩周报内联图片(PNG→WebP,幂等)
-│   ├── fetch_topics.py          # Phase 4c:专题追踪召回(读 data/topics/*.json 的 recall 配置)
-│   ├── build_topics_data.py     # Phase 4c:专题台账 → docs/data/topics.json(网页「专题追踪」tab)
+│   ├── fetch_topics.py          # Phase 4:专题追踪召回(读 data/topics/*.json 的 recall 配置)
+│   ├── build_topics_data.py     # Phase 4:专题台账 → docs/data/topics.json(网页「专题追踪」tab)
 │   ├── track_tx_av_registrations.py # Phase 5:德州 DMV 车队登记追踪
 │   ├── normalize_companies.py   # 一次性迁移:按 company_aliases.json 归一公司名/slug(默认 dry-run)
 │   ├── validate_local_media.py  # 手动:抽查几组 local_media site: 查询能否出条目
@@ -225,9 +220,7 @@ robotaxi-news/
 │       └── ref/                 # 旧 Python/Gemini 抓取参考实现
 ├── data/
 │   ├── daily/                   # 每日抓取产物,文件名 YYYY-MM-DD.md
-│   ├── uber_ceo_interviews.json # Phase 4 去重台账(报过的访谈,避免重复提醒)
-│   ├── bolt_av_tracker.json     # Phase 4b 台账(Bolt 自动驾驶合作与 L4 技术来源,去重)
-│   ├── topics/                  # Phase 4c 专题台账,一个专题一个 <id>.json
+│   ├── topics/                  # Phase 4 专题台账,一个专题一个 <id>.json(含原 Uber 访谈、Bolt 台账)
 │   ├── tx_av_registrations.json # Phase 5 德州车队登记历史快照
 │   ├── local_media.json         # Track B 本地媒体清单(公司 → 城市 → 站点)
 │   ├── tmp/                     # 抓取原始 JSON(raw_news_*.json),gitignore,不提交
