@@ -404,6 +404,69 @@
       "signal": "context",
       "in_daily": false,
       "note": "自媒体评论，标题与正文矛盾（正文称神玑、A2000 已获批），不作依据"
+    },
+    {
+      "url": "https://m.21jingji.com/article/20261210/herald/e4a84b5993baed5042e0a2b223fa1876.html",
+      "title": "理想小鹏回应芯片供应受限：生产出货正常，多款芯片已获认证",
+      "published_at": "2026-12-10",
+      "signal": "approve",
+      "in_daily": false,
+      "note": "21世纪经济报道/一见Auto 12-10 22:13，汇总 12月9日 于涛、谢炎发文及 12月1日 李斌、余凯表态，无新事实",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://wap.cj.sina.cn/pc/7x24/5269438",
+      "title": "理想CTO谢炎回应芯片管制传闻：马赫M100正常出货",
+      "published_at": "2026-12-10",
+      "signal": "approve",
+      "in_daily": false,
+      "note": "新浪 7x24 12-10 11:45 转述谢炎 12月9日 社交平台发文：M100 一年前获 CCATS、每月正常生产出货，已上车超 25 万颗；M200 已获 CCATS。已在 12-10 更新中记录",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20261210A06LMR00",
+      "title": "小鹏回应BIS新规：两代图灵芯片均已获CCATS分类认证，生产及供应正常",
+      "published_at": "2026-12-10",
+      "signal": "approve",
+      "in_daily": false,
+      "note": "于涛 12月9日 表态的跟进稿，同题另有新浪、凤凰、stockstar 股价稿",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+      "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+      "published_at": "2026-12-10",
+      "signal": "context",
+      "in_daily": false,
+      "note": "CNBC 11:53 AM EST：众议院 197-224 未推进 NDAA，附带的 MATCH Act、AI Overwatch Act、Chip Security Act 前景变差；针对 AI 芯片与设备，未涉及车规芯片或 11月19日 代工规则",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-vows-retaliation-over-us-chip-ai-curbs-in-defense-bil",
+      "title": "China Vows Retaliation Over US Chip, AI Curbs in Defense Bill",
+      "published_at": "2026-12-10",
+      "signal": "context",
+      "in_daily": false,
+      "note": "NDAA 芯片条款背景，未打开原文",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://auto.gasgoo.com/news/202612/11I70480719C108.shtml",
+      "title": "美国BIS新规，为何智驾芯片“先慌了”？",
+      "published_at": "2026-12-10",
+      "signal": "context",
+      "in_daily": false,
+      "note": "盖世汽车评论稿",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://tech.ifeng.com/c/8yhDHnYY76N",
+      "title": "BIS收紧芯片管制！博主：已发布芯片影响不大",
+      "published_at": "2026-12-08",
+      "signal": "queue",
+      "in_daily": false,
+      "note": "快科技 12-08 20:51，转述博主数码闲聊站：已获批芯片可正常投产，在研芯片需走 BIS 审批，往年 8–12 个月，排队超 100 家 / 300 多款；未点名智驾芯片",
+      "first_seen": "2026-12-11"
     }
   ],
   "updates": [

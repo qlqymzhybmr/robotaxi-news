@@ -325,6 +325,15 @@
       "signal": "rule",
       "in_daily": false,
       "note": "12/04 日报未收；未提特别命令"
+    },
+    {
+      "url": "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/",
+      "title": "Tesla launches driverless Cybercab rides in Miami, marking its first expansion outside Texas",
+      "published_at": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "signal": "deploy",
+      "in_daily": true,
+      "note": "12月10日 11 AM ET 迈阿密公众载客，$5；FLHSMV 登记 Cybercab 215 辆（Sawyer Merritt 转述），两州 Robotaxi 合计 2,547 辆。12-10 更新已提迈阿密上线，不另发 update"
     }
   ]
 }

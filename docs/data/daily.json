@@ -1,5 +1,100 @@
 [
   {
+    "date": "2026-12-11",
+    "items": [
+      {
+        "id": "2026-12-11-001",
+        "date": "2026-12-11",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月10日，迈阿密Cybercab向公众开放载客，首日单程统一$5，为得州以外首个Cybercab城市",
+        "summary_html": "<p><b>12月10日 11 AM ET</b>（北京时间 12月11日 00:00），Tesla 在 <b>迈阿密</b> 开放 <b>Cybercab</b> 公众载客，乘客通过 <b>Robotaxi App</b> 下单，Tesla Robotaxi 官方 X 称 <b>\"Cybercab is all yours, Miami\"</b>。迈阿密是继 <b>奥斯汀、达拉斯</b> 后第三个 Cybercab 载客城市，也是 <b>得州以外首个</b>。Cybercab 为 <b>双座、无方向盘和踏板</b> 车型；Tesla Robotaxi 官方 X 称 <b>\"All Cybercab rides in Miami are currently $5\"</b>，是否为限时价格未说明。车内是否配安全员、服务时段原文未说明。</p><p>据 Sawyer Merritt 转述 Tesla 员工在当晚上线活动现场的说法，迈阿密现有 <b>200辆</b> Cybercab 在运营，<b>次日再加~100辆</b>（合计 <b>300辆</b>），<b>\"Thousands more will be added in the coming months\"</b>；车辆维护和清洁由当地 Tesla 服务中心 <b>增开夜班</b> 承担。以上为现场口头信息，Tesla 未发布正式公告。</p><p>据 Sawyer Merritt 援引 <b>佛州公路安全与机动车管理局（FLHSMV）</b> 数据，Tesla 在佛州登记 Robotaxi <b>589辆</b>（Cybercab <b>215</b> / Model Y <b>374</b>），连同得州 <b>1,958辆</b>，两州合计 <b>2,547辆</b>。<b>此前12月7日</b>，Tesla 迈阿密 Robotaxi 服务区扩大至~<b>125平方英里</b>（12/08 已报）。</p>",
+        "source_name": "CBS Miami 2026-12-10",
+        "source_url": "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/",
+        "published_at": "2026-12-10",
+        "rating": 3,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-11-002",
+        "date": "2026-12-11",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月10日，FSD V14向拉美地区Tesla员工开放",
+        "summary_html": "<p>Tesla 拉美官方账号 <b>12月10日</b> 发文 <b>\"FSD V14 disponible para empleados en Latino America\"</b>，Sawyer Merritt 转述为 <b>\"FSD V14 is now available to all Tesla employees in Latin America\"</b>。据 Tesla 博主 Nic Cruz Patane，覆盖 <b>智利、哥伦比亚、乌拉圭、阿根廷</b> 等国员工。</p><p>以上为私家车 <b>FSD（监督版）</b> 的员工内测，未涉及面向车主推送或各国监管审批；国家名单来自博主转述，Tesla 官方未列明。</p>",
+        "source_name": "X @SawyerMerritt 2026-12-10",
+        "source_url": "https://x.com/SawyerMerritt/status/2131125871763427536",
+        "published_at": "2026-12-10",
+        "rating": 1,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-11-003",
+        "date": "2026-12-11",
+        "company": "文远知行",
+        "company_slug": "weride",
+        "group": "国内",
+        "sub_group": "国内 L4",
+        "title": "文远知行：12月10日，发布升级版L4 Robobus LQR，车长8.5米，面向城市公交运营",
+        "summary_html": "<p>文远知行官方 X 于 <b>12月10日</b> 发布升级版 <b>L4 Robobus LQR</b>，称其 <b>\"Developed for real-world urban bus operations\"</b>，车长 <b>8.5m</b>，乘客区更宽敞，车头经优化以提升视野、减少盲区（<b>\"an optimized front end for better visibility &amp; fewer blind spots\"</b>）。</p><p>帖文未披露载客人数、量产时间、投放城市及是否已取得运营许可，详细参数指向公司 LinkedIn 页面。文远知行此前 Robobus 已在广州、新加坡圣淘沙名胜世界、比利时鲁汶等地运营。</p>",
+        "source_name": "X @WeRide_ai 2026-12-10",
+        "source_url": "https://x.com/WeRide_ai/status/2130833048493318464",
+        "published_at": "2026-12-10",
+        "rating": 2,
+        "lang": "zh"
+      },
+      {
+        "id": "2026-12-11-004",
+        "date": "2026-12-11",
+        "company": "滴滴",
+        "company_slug": "didi",
+        "group": "国内",
+        "sub_group": "国内出行平台",
+        "title": "滴滴：12月10日，滴滴自动驾驶启用新品牌「沃芽」（VOYAON），App入口与车身标识陆续更换",
+        "summary_html": "<p><b>12月10日</b> 起，<b>滴滴自动驾驶</b> 启用新品牌，中文名 <b>「沃芽」</b>、英文名 <b>VOYAON</b>，<b>滴滴 App</b> 自动驾驶入口及车辆上的品牌标识将陆续更新。官方称 <b>\"名称虽有变化，但我们坚持负责任的科技创新、始终将安全放在首位的初心不变\"</b>。</p><p>滴滴与 <b>广汽埃安</b> 联合打造的新一代 Robotaxi <b>R2</b> 于 <b>26年1月</b> 交付，<b>8月底</b> 起在 <b>北京、广州</b> 部分示范应用区域开启 <b>无人载客测试</b>。据快科技，新品牌发布前 6 天，滴滴自动驾驶获西班牙保险集团 <b>MUTUA</b> 战略投资，金额未披露。</p>",
+        "source_name": "IT之家 2026-12-10",
+        "source_url": "https://www.ithome.com/1/039/885.htm",
+        "published_at": "2026-12-10",
+        "rating": 2,
+        "lang": "zh"
+      },
+      {
+        "id": "2026-12-11-005",
+        "date": "2026-12-11",
+        "company": "北汽",
+        "company_slug": "baic",
+        "group": "国内",
+        "sub_group": "国内新势力 / 传统 OEM",
+        "title": "北汽：12月9日，L3级自动驾驶上路通行试点运营累计订单里程突破20万公里，累计服务6,967单",
+        "summary_html": "<p>据新浪财经 7×24 <b>12月10日</b> 援引北汽消息，截至 <b>12月9日</b>，北汽 <b>L3级自动驾驶上路通行试点</b> 运营累计订单里程达 <b>203,663公里</b>，累计服务订单 <b>6,967单</b>。</p><p>运营城市、车型及车内是否配安全员原文未说明。<b>此前12月8日</b>，北京智驾险首批适用范围纳入北汽 L3 车辆（12/09 已报）。</p>",
+        "source_name": "新浪财经 2026-12-10",
+        "source_url": "http://finance.sina.com.cn/7x24/2026-12-10/doc-inkcrskn6445302.shtml",
+        "published_at": "2026-12-10",
+        "rating": 1,
+        "lang": "zh"
+      },
+      {
+        "id": "2026-12-11-006",
+        "date": "2026-12-11",
+        "company": "行业",
+        "company_slug": "industry",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "德州 DMV：12家共登记4,240辆，12家数量与VIN集合均无变化",
+        "summary_html": "<p><b>12月11日09:58（北京时间）</b>，逐家抓取德州 TxMCCS 官方登记快照，<b>12家请求全部成功</b>，快照日期均为当日。对比 <b>12月10日</b> 快照，12 家新增、移除 VIN 均为 <b>0</b>。</p><p><b>Tesla Robotaxi 1,958辆</b>（Cybercab 1,224 / Model Y 734，沿用此前按 VIN 前缀推断的分布）、<b>Waymo 1,535辆</b>（I-PACE 892 / RT 643，同上）、Avride 344、Aurora 91、Zoox 85、Gatik AI 64、Nuro 47、Kodiak Robotics 36、Torc Robotics 32、May Mobility 22、Waabi Logistics 13、Bot Auto TX 13。合计 <b>4,240辆</b>，对比9月3日基线（2,111辆）净增 <b>2,129辆</b>。这是12家已追踪玩家的合计，不是全州企业普查；<b>登记车辆不等于实际运营车队</b>，快照晚于09:00新闻截止；官方接口不返回车型字段。Tesla 同期在佛州的登记见上方迈阿密条目（来自 FLHSMV，非本追踪数据源）。</p>",
+        "source_name": "Automated Motor Vehicles：Tesla Robotaxi 登记接口",
+        "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles?limit=100&offset=0",
+        "published_at": "2026-12-11",
+        "rating": 1,
+        "lang": "en"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "items": [
       {
