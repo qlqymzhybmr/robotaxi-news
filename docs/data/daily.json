@@ -1,5 +1,85 @@
 [
   {
+    "date": "2026-12-12",
+    "items": [
+      {
+        "id": "2026-12-12-001",
+        "date": "2026-12-12",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月11日，迈阿密Cybercab上线后Robotaxi App登上美区App Store旅游类第一",
+        "summary_html": "<p><b>12月11日</b>，Sawyer Merritt 发布 App Store 截图称，Tesla <b>Robotaxi App</b> 在 <b>美国 Apple App Store「Travel」类别排名第一</b>，时间在 <b>12月10日</b> 迈阿密 <b>Cybercab</b> 公众载客上线之后；Nic Cruz Patane <b>12月12日</b> 发帖称其排名超过 <b>Uber、Waymo、Lyft、Airbnb</b>。</p><p>排名为单日榜单截图，Tesla 未公布下载量或用户数。迈阿密 Cybercab 上线（单程统一 <b>$5</b>）为 12/11 已报。</p>",
+        "source_name": "X @SawyerMerritt 2026-12-11",
+        "source_url": "https://x.com/SawyerMerritt/status/2131244917993222234",
+        "published_at": "2026-12-11",
+        "rating": 1,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-12-002",
+        "date": "2026-12-12",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月9日，Cybercab在菲尼克斯被拍到路边用玩偶和牛奶箱做测试",
+        "summary_html": "<p>Tesla 粉丝账号 <b>@SuperMariossss</b> 于 <b>12月9日</b> 在 X 发布一段 <b>18秒</b> 视频：<b>亚利桑那州菲尼克斯</b>，一辆金色 <b>Cybercab</b> 停在公共道路路肩、车门打开，一名男子把塑料牛奶箱放到路边，箱上放一个身高接近幼儿的玩偶。发帖者称 <b>\"That's Tesla testing the sensors so the robotaxi knows to stop for kids.\"</b></p><p>Electrek <b>12月11日</b> 报道该视频，称 Tesla 未说明这一设置的用途；The Dawn Project 的 Dan O'Dowd 转发并质疑 <b>\"Why wasn't this simple test worth running on FSD before you shipped it to millions of customers?\"</b> 视频未显示车内是否有人、是否在自动驾驶状态。Cybercab 尚未在菲尼克斯开放载客。</p>",
+        "source_name": "Electrek 2026-12-11",
+        "source_url": "https://electrek.co/2026/12/11/tesla-cybercab-janky-test-dolls-milk-crates/",
+        "published_at": "2026-12-11",
+        "rating": 1,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-12-003",
+        "date": "2026-12-12",
+        "company": "Uber",
+        "company_slug": "uber",
+        "group": "国外",
+        "sub_group": "国外出行平台",
+        "title": "Uber / Lyft：12月11日，Wells Fargo以Tesla、Waymo Robotaxi冲击为由下调Uber、Lyft评级",
+        "summary_html": "<p><b>12月11日</b>，<b>Wells Fargo</b> 分析师 <b>Ken Gawrelski</b> 将 <b>Uber</b> 评级由 <b>Overweight</b> 下调至 <b>Equal Weight</b>，目标价由 <b>$87</b> 降至 <b>$64</b>；将 <b>Lyft</b> 下调至 <b>Underweight</b>，目标价由 <b>$17</b> 降至 <b>$14</b>。</p><p>报告预计 <b>Waymo 与 Tesla</b> 在美国网约车市场的份额将由 <b>2026年的2%</b> 升至 <b>2028年的13%</b>，<b>2028年底</b> 车队规模 <b>Waymo 44,000辆</b>、<b>Tesla 86,000辆</b>；按美国 ~<b>$23</b> 的平均单程计算，Tesla Robotaxi 单程赚 ~<b>$9</b>，人类司机网约车 ~<b>$3</b>、Waymo ~<b>$1</b>；奥斯汀实测 Tesla 定价比 <b>UberX</b> 低 <b>20%以上</b>。报告下调 Uber <b>2027/2028年</b> 出行 EBITDA 预期 <b>4% / 8%</b>，Lyft <b>2028年</b> EBITDA 预期 <b>31%</b>，称 Lyft 处境 <b>\"far more precarious\"</b>。以上为单一券商观点。</p>",
+        "source_name": "Investing.com 2026-12-11",
+        "source_url": "https://www.investing.com/news/stock-market-news/wells-fargo-cuts-uber-lyft-on-tesla-waymo-robotaxi-threat-to-us-rideshare-5081966",
+        "published_at": "2026-12-11",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-12-004",
+        "date": "2026-12-12",
+        "company": "Momenta",
+        "company_slug": "momenta",
+        "group": "国内",
+        "sub_group": "国内智驾方案商",
+        "title": "Momenta：12月11日，与奔驰、LUMO在阿布扎比启动S-Class Robotaxi试点运营，车内配安全员，计划2027年上半年商业运营",
+        "summary_html": "<p><b>12月11日</b>，<b>Mercedes-Benz、Momenta</b> 与阿布扎比网约车平台 <b>LUMO</b> 宣布，已完成从 <b>LUMO App</b> 下单到乘坐基于 <b>新款奔驰 S-Class</b> 的 <b>Robolimousine</b> 完成行程的 <b>端到端乘车体验</b>；<b>阿布扎比综合交通中心（ITC / Abu Dhabi Mobility）</b> 同日宣布启动该市 <b>首个自动驾驶豪华礼宾车载客服务试点运营</b>，在真实路况下测试，<b>车内配安全员</b>（<b>\"with a safety driver on board\"</b>）。</p><p>三方计划 <b>2027年上半年</b> 在 <b>阿布扎比部分区域</b> 开展 <b>商业运营</b>；奔驰提供整车，Momenta 提供 <b>L4</b> 自动驾驶技术，LUMO（阿联酋 <b>K2 集团</b> 旗下出行运营商）负责平台运营。奔驰 CTO <b>Jörg Burzer</b> 称车辆 <b>\"now on the road for their first test drives\"</b>。车队规模、是否向公众开放下单原文未说明。<b>此前25年12月</b>，三方宣布该合作。</p>",
+        "source_name": "TimesLIVE / Reuters 2026-12-11",
+        "source_url": "https://www.timeslive.co.za/motoring/2026-12-11-momenta-joins-mercedes-benz-lumo-to-launch-robolimousine-service-in-abu-dhabi/",
+        "published_at": "2026-12-11",
+        "rating": 3,
+        "lang": "zh"
+      },
+      {
+        "id": "2026-12-12-005",
+        "date": "2026-12-12",
+        "company": "行业",
+        "company_slug": "industry",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "德州 DMV：12家共登记4,577辆，Tesla单日新增337辆Cybercab至2,295辆，其余11家无变化",
+        "summary_html": "<p><b>12月12日09:30前后（北京时间）</b>，逐家抓取德州 TxMCCS 官方登记快照，<b>12家请求全部成功</b>，快照日期均为当日。对比 <b>12月11日</b> 快照：<b>Tesla Robotaxi 新增337个VIN、移除0个</b>，337个前缀均为 <b>5YJAJEEU</b>（与既有 <b>Cybercab</b> 一致，按 VIN 前缀推断），<b>Tesla Robotaxi 2,295辆</b>（Cybercab <b>1,561</b> / Model Y <b>734</b>），在德州登记数首次超过 <b>2,000辆</b>；其余 11 家新增、移除 VIN 均为 <b>0</b>。本追踪此前最大单次增量为 <b>11月27日</b> 的 <b>+285</b>。</p><p><b>Tesla Robotaxi 2,295辆</b>、<b>Waymo 1,535辆</b>（I-PACE 892 / RT 643，沿用此前按 VIN 前缀推断的分布）、Avride 344、Aurora 91、Zoox 85、Gatik AI 64、Nuro 47、Kodiak Robotics 36、Torc Robotics 32、May Mobility 22、Waabi Logistics 13、Bot Auto TX 13。合计 <b>4,577辆</b>，对比9月3日基线（2,111辆）净增 <b>2,466辆</b>。这是12家已追踪玩家的合计，不是全州企业普查；<b>登记车辆不等于实际运营车队</b>，官方接口不返回车型字段；登记变更发生时间无法从快照推定。Robotaxi Tracker、Sawyer Merritt 于北京时间 12-12 08:31–08:55 已在 X 发布同一增量；Sawyer Merritt 另称过去~2周 Tesla 在得州与佛州共登记 <b>1,023辆</b>（Cybercab 占 <b>87%</b>，佛州数据来自 FLHSMV，非本追踪数据源）。</p>",
+        "source_name": "Automated Motor Vehicles：Tesla Robotaxi 登记接口",
+        "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles?limit=100&offset=0",
+        "published_at": "2026-12-12",
+        "rating": 3,
+        "lang": "en"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "items": [
       {

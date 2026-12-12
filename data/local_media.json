@@ -1978,5 +1978,22 @@
       "site": "ktvu.com",
       "name": "KTVU FOX 2"
     }
+  ],
+  "Momenta": [
+    {
+      "city": "Abu Dhabi UAE",
+      "site": "thenationalnews.com",
+      "name": "The National"
+    },
+    {
+      "city": "Abu Dhabi UAE",
+      "site": "aletihad.ae",
+      "name": "Aletihad"
+    },
+    {
+      "city": "Abu Dhabi UAE",
+      "site": "wam.ae",
+      "name": "Emirates News Agency (WAM)"
+    }
   ]
 }

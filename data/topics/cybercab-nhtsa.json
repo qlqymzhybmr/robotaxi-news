@@ -334,6 +334,24 @@
       "signal": "deploy",
       "in_daily": true,
       "note": "12月10日 11 AM ET 迈阿密公众载客，$5；FLHSMV 登记 Cybercab 215 辆（Sawyer Merritt 转述），两州 Robotaxi 合计 2,547 辆。12-10 更新已提迈阿密上线，不另发 update"
+    },
+    {
+      "url": "https://www.digitaltoday.co.kr/cn/view/138209/tesla-cybercab-begins-paid-service-in-miami-with-5-flat-fare",
+      "title": "Tesla Cybercab落地迈阿密付费运营 首日统一收费5美元",
+      "published_at": "2026-12-11",
+      "signal": "deploy",
+      "in_daily": false,
+      "note": "迈阿密 Cybercab 上线（12-10）的中文转载，12/11 日报已收录 CBS Miami 主来源；无监管新进展",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcuspf4856001.shtml",
+      "title": "特斯拉Robotaxi服务落地迈阿密 Cybercab一口价5美元",
+      "published_at": "2026-12-11",
+      "signal": "deploy",
+      "in_daily": false,
+      "note": "迈阿密 Cybercab 上线（12-10）的中文转载，12/11 日报已收录 CBS Miami 主来源；无监管新进展",
+      "first_seen": "2026-12-12"
     }
   ]
 }

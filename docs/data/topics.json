@@ -253,6 +253,132 @@
       ],
       "recent": [
         {
+          "url": "https://operativmm.az/en/post/us-imposes-worldwide-export-controls-on-quantum-and-semiconductor-technologies/91755",
+          "title": "US imposes worldwide export controls on quantum and semiconductor technologies",
+          "published_at": "2026-12-12",
+          "signal": "context",
+          "in_daily": false,
+          "note": "与智驾芯片无直接关系或为评论稿；12-11 多家外媒称美方对量子计算与背面供电（backside power delivery）等半导体技术新增许可要求，未找到 BIS / Federal Register 原文，未核实",
+          "first_seen": "2026-12-12"
+        },
+        {
+          "url": "https://www.huxiu.com/moment/1304617.html",
+          "title": "吉隆坡强调“主权独立”，与中国合作不受干涉，马来西亚总理给美对华芯片管制“划红线”。马来西亚总理安瓦尔12月10日对美国企图进一步收紧对华芯片和算力出口管...",
+          "published_at": "2026-12-12",
+          "signal": "context",
+          "in_daily": false,
+          "note": "背景：非车规芯片（数据中心 / 国会立法 / 外交表态 / 家电备货），不改变判断",
+          "first_seen": "2026-12-12"
+        },
+        {
+          "url": "https://www.digitaltoday.co.kr/en/view/137982/us-rules-hit-southeast-asia-data-centre-projects-aimed-at-china-ai-demand",
+          "title": "U.S. rules hit Southeast Asia data centre projects aimed at China AI demand",
+          "published_at": "2026-12-11",
+          "signal": "context",
+          "in_daily": false,
+          "note": "背景：非车规芯片（数据中心 / 国会立法 / 外交表态 / 家电备货），不改变判断",
+          "first_seen": "2026-12-12"
+        },
+        {
+          "url": "https://www.sohu.com/a/1113230610_126781",
+          "title": "【汽车人】从英伟达到车规工艺：智驾供应链的一场压力测试",
+          "published_at": "2026-12-11",
+          "signal": "context",
+          "in_daily": false,
+          "note": "搜狐【汽车人】12-11：智驾供应链压力测试评论稿",
+          "first_seen": "2026-12-12"
+        },
+        {
+          "url": "https://finance.eastmoney.com/a/202612113953271359.html",
+          "title": "BIS新规之下，地平线的“AA模式”能否打开另一条供货通道？",
+          "published_at": "2026-12-11",
+          "signal": "substitute",
+          "in_daily": false,
+          "note": "东方财富 12-11：评论稿，讨论地平线 AA 模式（授权/代工）能否绕开供货限制",
+          "first_seen": "2026-12-12"
+        },
+        {
+          "url": "https://www.briefs.co/news/congress-hustles-to-lock-in-chip-export-controls-as-shutdown/",
+          "title": "Congress Hustles to Lock in Chip Export Controls as Shutdown Looms",
+          "published_at": "2026-12-11",
+          "signal": "context",
+          "in_daily": false,
+          "note": "背景：非车规芯片（数据中心 / 国会立法 / 外交表态 / 家电备货），不改变判断",
+          "first_seen": "2026-12-12"
+        },
+        {
+          "url": "https://www.briefs.co/news/beijing-warns-countermeasures-as-u-s-export-rules-target-nvi/",
+          "title": "Beijing Warns Countermeasures as U.S. Export Rules Target Nvidia",
+          "published_at": "2026-12-11",
+          "signal": "context",
+          "in_daily": false,
+          "note": "背景：非车规芯片（数据中心 / 国会立法 / 外交表态 / 家电备货），不改变判断",
+          "first_seen": "2026-12-12"
+        },
+        {
+          "url": "https://www.scmp.com/business/china-evs/article/3377693/chinese-ev-makers-say-tighter-us-export-controls-have-not-hit-self-driving-chip-supply",
+          "title": "Chinese EV makers say tighter US export controls have not hit self-driving chip supply",
+          "published_at": "2026-12-11",
+          "signal": "queue",
+          "in_daily": false,
+          "note": "SCMP 12-11 14:00：蔚来、小鹏、理想重申已满足合规要求、供应正常，地平线称库存够~4个月——均为 12月1日–9日 已有表态的汇总，无新信号",
+          "first_seen": "2026-12-12"
+        },
+        {
+          "url": "https://m.163.com/news/article/LDU7V8K7051188EA.html",
+          "title": "中国车企芯片战，换了新裁判",
+          "published_at": "2026-12-11",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网易 12-11：评论稿",
+          "first_seen": "2026-12-12"
+        },
+        {
+          "url": "https://ee.ofweek.com/2026-12/ART-12003-2801-30716271.html",
+          "title": "家电龙头, 也开始屯芯片了",
+          "published_at": "2026-12-11",
+          "signal": "context",
+          "in_daily": false,
+          "note": "背景：非车规芯片（数据中心 / 国会立法 / 外交表态 / 家电备货），不改变判断",
+          "first_seen": "2026-12-12"
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/us-expands-semiconductor-export-controls-to-include-backside-power-delivery-and-quantum-tech",
+          "title": "U.S. Expands Semiconductor Export Controls to Include Backside Power Delivery and Quantum Technologies",
+          "published_at": "2026-12-11",
+          "signal": "context",
+          "in_daily": false,
+          "note": "与智驾芯片无直接关系或为评论稿；12-11 多家外媒称美方对量子计算与背面供电（backside power delivery）等半导体技术新增许可要求，未找到 BIS / Federal Register 原文，未核实",
+          "first_seen": "2026-12-12"
+        },
+        {
+          "url": "https://cryptobriefing.com/us-licensing-requirements-quantum-semiconductor/",
+          "title": "US implements licensing requirements for certain quantum and semiconductor technologies",
+          "published_at": "2026-12-11",
+          "signal": "context",
+          "in_daily": false,
+          "note": "与智驾芯片无直接关系或为评论稿；12-11 多家外媒称美方对量子计算与背面供电（backside power delivery）等半导体技术新增许可要求，未找到 BIS / Federal Register 原文，未核实",
+          "first_seen": "2026-12-12"
+        },
+        {
+          "url": "https://ua.news/en/dovkolo-svitu/ssha-posilili-eksportnii-kontrol-kvantovikh-i-napivprovidnikovikh-tekhnologii-anadolu-agency",
+          "title": "US tightens export controls on quantum and semiconductor technologies — Anadolu Agency",
+          "published_at": "2026-12-11",
+          "signal": "context",
+          "in_daily": false,
+          "note": "与智驾芯片无直接关系或为评论稿；12-11 多家外媒称美方对量子计算与背面供电（backside power delivery）等半导体技术新增许可要求，未找到 BIS / Federal Register 原文，未核实",
+          "first_seen": "2026-12-12"
+        },
+        {
+          "url": "https://www.aa.com.tr/en/economy/us-tightens-export-controls-on-quantum-computing-semiconductor-technology/4156283",
+          "title": "US tightens export controls on quantum computing, semiconductor technology",
+          "published_at": "2026-12-11",
+          "signal": "context",
+          "in_daily": false,
+          "note": "与智驾芯片无直接关系或为评论稿；12-11 多家外媒称美方对量子计算与背面供电（backside power delivery）等半导体技术新增许可要求，未找到 BIS / Federal Register 原文，未核实",
+          "first_seen": "2026-12-12"
+        },
+        {
           "url": "https://m.21jingji.com/article/20261210/herald/e4a84b5993baed5042e0a2b223fa1876.html",
           "title": "理想小鹏回应芯片供应受限：生产出货正常，多款芯片已获认证",
           "published_at": "2026-12-10",
@@ -1075,6 +1201,24 @@
         }
       ],
       "recent": [
+        {
+          "url": "https://www.digitaltoday.co.kr/cn/view/138209/tesla-cybercab-begins-paid-service-in-miami-with-5-flat-fare",
+          "title": "Tesla Cybercab落地迈阿密付费运营 首日统一收费5美元",
+          "published_at": "2026-12-11",
+          "signal": "deploy",
+          "in_daily": false,
+          "note": "迈阿密 Cybercab 上线（12-10）的中文转载，12/11 日报已收录 CBS Miami 主来源；无监管新进展",
+          "first_seen": "2026-12-12"
+        },
+        {
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcuspf4856001.shtml",
+          "title": "特斯拉Robotaxi服务落地迈阿密 Cybercab一口价5美元",
+          "published_at": "2026-12-11",
+          "signal": "deploy",
+          "in_daily": false,
+          "note": "迈阿密 Cybercab 上线（12-10）的中文转载，12/11 日报已收录 CBS Miami 主来源；无监管新进展",
+          "first_seen": "2026-12-12"
+        },
         {
           "url": "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/",
           "title": "Tesla launches driverless Cybercab rides in Miami, marking its first expansion outside Texas",
