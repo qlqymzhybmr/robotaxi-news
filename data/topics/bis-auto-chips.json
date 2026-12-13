@@ -593,6 +593,69 @@
       "in_daily": false,
       "note": "背景：非车规芯片（数据中心 / 国会立法 / 外交表态 / 家电备货），不改变判断",
       "first_seen": "2026-12-12"
+    },
+    {
+      "url": "https://quantumzeitgeist.com/quantum-semiconductor-exports-bis-implements-controls/",
+      "title": "Bureau of Industry and Security Implements Controls on Quantum & Semiconductor Exports",
+      "published_at": "2026-12-12",
+      "signal": "context",
+      "in_daily": false,
+      "note": "背景：量子计算与半导体制造技术出口管制（12-11 起外媒报道，12-12 转载及美商务部征求意见），不涉及车规 / 智驾芯片，不改变判断",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://www.arabtimesonline.com/news/us-tightens-global-export-controls-on-quantum-computing-semiconductor-technologies/",
+      "title": "US Tightens Global Export Controls on Quantum Computing, Semiconductor Technologies",
+      "published_at": "2026-12-12",
+      "signal": "context",
+      "in_daily": false,
+      "note": "背景：量子计算与半导体制造技术出口管制（12-11 起外媒报道，12-12 转载及美商务部征求意见），不涉及车规 / 智驾芯片，不改变判断",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://io-fund.com/ai-stocks/us-chip-export-controls-china-loopholes",
+      "title": "New US Chip Export Controls: Three China Loopholes and the Impact on AI Chip Makers",
+      "published_at": "2026-12-12",
+      "signal": "context",
+      "in_daily": false,
+      "note": "背景：量子计算与半导体制造技术出口管制（12-11 起外媒报道，12-12 转载及美商务部征求意见），不涉及车规 / 智驾芯片，不改变判断",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://www.36kr.com/newsflashes/4108755651151366",
+      "title": "华为徐直军：要有底线思维，提前做好AI关键供应产能准备和国产化替代",
+      "published_at": "2026-12-12",
+      "signal": "context",
+      "in_daily": false,
+      "note": "背景：华为徐直军谈 AI 关键供应产能准备与国产化替代（非车规芯片表态），不改变判断",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://phemex.com/news/article/us-commerce-dept-opens-public-comment-period-on-quantum-tech-and-semiconductor-export-controls-106439",
+      "title": "US Commerce Dept Opens Public Comment Period on Quantum Tech and Semiconductor Export Controls",
+      "published_at": "2026-12-12",
+      "signal": "context",
+      "in_daily": false,
+      "note": "背景：量子计算与半导体制造技术出口管制（12-11 起外媒报道，12-12 转载及美商务部征求意见），不涉及车规 / 智驾芯片，不改变判断",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://panews.io/articles/01a26abb-da7d-73fc-858a-bacba11f2052",
+      "title": "US Commerce Department Seeks Comment on Quantum Technology and Semiconductor Export Licensing Rules",
+      "published_at": "2026-12-12",
+      "signal": "context",
+      "in_daily": false,
+      "note": "背景：量子计算与半导体制造技术出口管制（12-11 起外媒报道，12-12 转载及美商务部征求意见），不涉及车规 / 智驾芯片，不改变判断",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://www.caixin.com/2026-12-12/102514899.html",
+      "title": "泰国拟划定数据中心专属区域 储备项目容量达8.7吉瓦",
+      "published_at": "2026-12-12",
+      "signal": "context",
+      "in_daily": false,
+      "note": "无关：泰国数据中心规划，召回误报",
+      "first_seen": "2026-12-13"
     }
   ],
   "updates": [

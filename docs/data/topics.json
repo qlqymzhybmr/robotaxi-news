@@ -271,6 +271,69 @@
           "first_seen": "2026-12-12"
         },
         {
+          "url": "https://quantumzeitgeist.com/quantum-semiconductor-exports-bis-implements-controls/",
+          "title": "Bureau of Industry and Security Implements Controls on Quantum & Semiconductor Exports",
+          "published_at": "2026-12-12",
+          "signal": "context",
+          "in_daily": false,
+          "note": "背景：量子计算与半导体制造技术出口管制（12-11 起外媒报道，12-12 转载及美商务部征求意见），不涉及车规 / 智驾芯片，不改变判断",
+          "first_seen": "2026-12-13"
+        },
+        {
+          "url": "https://www.arabtimesonline.com/news/us-tightens-global-export-controls-on-quantum-computing-semiconductor-technologies/",
+          "title": "US Tightens Global Export Controls on Quantum Computing, Semiconductor Technologies",
+          "published_at": "2026-12-12",
+          "signal": "context",
+          "in_daily": false,
+          "note": "背景：量子计算与半导体制造技术出口管制（12-11 起外媒报道，12-12 转载及美商务部征求意见），不涉及车规 / 智驾芯片，不改变判断",
+          "first_seen": "2026-12-13"
+        },
+        {
+          "url": "https://io-fund.com/ai-stocks/us-chip-export-controls-china-loopholes",
+          "title": "New US Chip Export Controls: Three China Loopholes and the Impact on AI Chip Makers",
+          "published_at": "2026-12-12",
+          "signal": "context",
+          "in_daily": false,
+          "note": "背景：量子计算与半导体制造技术出口管制（12-11 起外媒报道，12-12 转载及美商务部征求意见），不涉及车规 / 智驾芯片，不改变判断",
+          "first_seen": "2026-12-13"
+        },
+        {
+          "url": "https://www.36kr.com/newsflashes/4108755651151366",
+          "title": "华为徐直军：要有底线思维，提前做好AI关键供应产能准备和国产化替代",
+          "published_at": "2026-12-12",
+          "signal": "context",
+          "in_daily": false,
+          "note": "背景：华为徐直军谈 AI 关键供应产能准备与国产化替代（非车规芯片表态），不改变判断",
+          "first_seen": "2026-12-13"
+        },
+        {
+          "url": "https://phemex.com/news/article/us-commerce-dept-opens-public-comment-period-on-quantum-tech-and-semiconductor-export-controls-106439",
+          "title": "US Commerce Dept Opens Public Comment Period on Quantum Tech and Semiconductor Export Controls",
+          "published_at": "2026-12-12",
+          "signal": "context",
+          "in_daily": false,
+          "note": "背景：量子计算与半导体制造技术出口管制（12-11 起外媒报道，12-12 转载及美商务部征求意见），不涉及车规 / 智驾芯片，不改变判断",
+          "first_seen": "2026-12-13"
+        },
+        {
+          "url": "https://panews.io/articles/01a26abb-da7d-73fc-858a-bacba11f2052",
+          "title": "US Commerce Department Seeks Comment on Quantum Technology and Semiconductor Export Licensing Rules",
+          "published_at": "2026-12-12",
+          "signal": "context",
+          "in_daily": false,
+          "note": "背景：量子计算与半导体制造技术出口管制（12-11 起外媒报道，12-12 转载及美商务部征求意见），不涉及车规 / 智驾芯片，不改变判断",
+          "first_seen": "2026-12-13"
+        },
+        {
+          "url": "https://www.caixin.com/2026-12-12/102514899.html",
+          "title": "泰国拟划定数据中心专属区域 储备项目容量达8.7吉瓦",
+          "published_at": "2026-12-12",
+          "signal": "context",
+          "in_daily": false,
+          "note": "无关：泰国数据中心规划，召回误报",
+          "first_seen": "2026-12-13"
+        },
+        {
           "url": "https://www.digitaltoday.co.kr/en/view/137982/us-rules-hit-southeast-asia-data-centre-projects-aimed-at-china-ai-demand",
           "title": "U.S. rules hit Southeast Asia data centre projects aimed at China AI demand",
           "published_at": "2026-12-11",
@@ -458,49 +521,6 @@
           "signal": "queue",
           "in_daily": false,
           "note": "深圳市汽车电子行业协会汇编，转述晚点报道，称 4nm/5nm 智驾芯片在列，未注明出处"
-        },
-        {
-          "url": "https://news.qq.com/rain/a/20261209A0G0J000",
-          "title": "智驾芯片“全军覆没”，只剩华为乾崑这颗独苗？",
-          "published_at": "2026-12-09",
-          "first_seen": "2026-12-10",
-          "signal": "context",
-          "in_daily": false,
-          "note": "自媒体评论，标题与正文矛盾（正文称神玑、A2000 已获批），不作依据"
-        },
-        {
-          "url": "https://tech.ifeng.com/c/8ygngBLtIe2",
-          "title": "芯片管制收紧，汽车智驾可能成为第一批受害者",
-          "published_at": "2026-12-08",
-          "first_seen": "2026-12-10",
-          "signal": "queue",
-          "in_daily": false
-        },
-        {
-          "url": "https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcmuzk2735386.shtml",
-          "title": "BIS收紧芯片管制！博主：已发布芯片影响不大",
-          "published_at": "2026-12-08",
-          "first_seen": "2026-12-10",
-          "signal": "context",
-          "in_daily": false
-        },
-        {
-          "url": "https://cnevpost.com/2026/12/08/tsmc-samsung-halt-some-chinese-automotive-chip-projects-report/",
-          "title": "TSMC, Samsung reportedly halt some Chinese automotive chip projects as US tightens export controls",
-          "published_at": "2026-12-08",
-          "first_seen": "2026-12-10",
-          "signal": "queue",
-          "in_daily": false,
-          "note": "CnEVPost 英文转述晚点 12-08 报道，同一事件"
-        },
-        {
-          "url": "https://tech.ifeng.com/c/8yhDHnYY76N",
-          "title": "BIS收紧芯片管制！博主：已发布芯片影响不大",
-          "published_at": "2026-12-08",
-          "signal": "queue",
-          "in_daily": false,
-          "note": "快科技 12-08 20:51，转述博主数码闲聊站：已获批芯片可正常投产，在研芯片需走 BIS 审批，往年 8–12 个月，排队超 100 家 / 300 多款；未点名智驾芯片",
-          "first_seen": "2026-12-11"
         }
       ]
     },
@@ -1201,6 +1221,15 @@
         }
       ],
       "recent": [
+        {
+          "url": "https://www.yahoo.com/news/us/articles/tesla-starts-5-cybercab-rides-114500144.html",
+          "title": "Tesla Starts $5 Cybercab Rides in Miami With No Steering Wheel or Pedals as a Federal Audit Stays Open — Now Miami-Dade Wants a Say",
+          "published_at": "2026-12-12",
+          "signal": "context",
+          "in_daily": false,
+          "note": "迈阿密 $5 Cybercab 上线转载稿，称联邦审计（AQ26002）仍未结案；无新的监管动作，不改变判断",
+          "first_seen": "2026-12-13"
+        },
         {
           "url": "https://www.digitaltoday.co.kr/cn/view/138209/tesla-cybercab-begins-paid-service-in-miami-with-5-flat-fare",
           "title": "Tesla Cybercab落地迈阿密付费运营 首日统一收费5美元",

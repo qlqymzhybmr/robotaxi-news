@@ -352,6 +352,15 @@
       "in_daily": false,
       "note": "迈阿密 Cybercab 上线（12-10）的中文转载，12/11 日报已收录 CBS Miami 主来源；无监管新进展",
       "first_seen": "2026-12-12"
+    },
+    {
+      "url": "https://www.yahoo.com/news/us/articles/tesla-starts-5-cybercab-rides-114500144.html",
+      "title": "Tesla Starts $5 Cybercab Rides in Miami With No Steering Wheel or Pedals as a Federal Audit Stays Open — Now Miami-Dade Wants a Say",
+      "published_at": "2026-12-12",
+      "signal": "context",
+      "in_daily": false,
+      "note": "迈阿密 $5 Cybercab 上线转载稿，称联邦审计（AQ26002）仍未结案；无新的监管动作，不改变判断",
+      "first_seen": "2026-12-13"
     }
   ]
 }

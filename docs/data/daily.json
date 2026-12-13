@@ -1,5 +1,70 @@
 [
   {
+    "date": "2026-12-13",
+    "items": [
+      {
+        "id": "2026-12-13-001",
+        "date": "2026-12-13",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月12日，宣布FSD（监督版）即将在智利、哥伦比亚、乌拉圭、阿根廷推出，未给出上线日期",
+        "summary_html": "<p><b>Tesla Latinoamérica</b> 官方 X 账号于北京时间 <b>12月12日 09:12</b>（美东 12月11日 20:12）发布 33 秒视频，称 FSD（Supervised）<b>\"the launch will begin soon in Chile, Colombia, Uruguay, and Argentina\"</b>，视频结尾为 <b>\"¡Hola, Sudamérica!\"</b>。Tesla 未给出各国上线日期，也未说明适用车型；Sawyer Merritt 称这是 FSD（监督版）进入的 <b>第5个大洲</b>。</p><p>据 TeslAnt，阿根廷官网已列出 <b>$119/月</b> 订阅价；智利 BioBioChile <b>12月12日</b> 报道 Tesla 公布了在 <b>圣地亚哥</b> 街头的首批 FSD 行驶视频，称智利将是 <b>第一站</b>、<b>\"En unos meses\"</b> 推出（该说法仅见此一家）。Nic Cruz Patane 统计 FSD 已上线或宣布的国家合计 <b>24个</b>。以上为私家车 L2 场景。<b>此前12月10日</b>，Tesla 拉美账号称 FSD V14 已向拉美员工开放，12/11 已报。</p>",
+        "source_name": "Drive Tesla Canada 2026-12-11",
+        "source_url": "https://driveteslacanada.ca/news/tesla-fsd-supervised-south-america-launch/",
+        "published_at": "2026-12-12",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-13-002",
+        "date": "2026-12-13",
+        "company": "Verne",
+        "company_slug": "verne",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Verne：萨格勒布机场附近一辆空载Verne Robotaxi等待左转时被奥迪追尾，连环撞上前方Tesla与相邻车道大众（日期待核实）",
+        "summary_html": "<p>据 CarBuzz <b>12月12日</b> 报道，引述 Rimac Group 创始人 <b>Mate Rimac</b> 的 Facebook 帖子及一段 Tesla 车主行车记录仪视频：在克罗地亚 <b>萨格勒布 Franjo Tuđman 国际机场以南</b> 的一个路口，一辆 <b>Verne</b> Robotaxi 在第二条车道 <b>静止等待左转</b> 时，被后方一辆 <b>Audi A2 1.4 TDI</b> 追尾，Verne 随后撞上前方的 <b>Tesla Model 3</b>，并被推向相邻车道的一辆 <b>大众跨界车</b>。</p><p>Rimac 称事发时车内 <b>\"neither a supervisory driver nor any passengers on board\"</b>（无安全员、无乘客）。伤情原文未说明；CarBuzz 推测为后车驾驶员分心所致，警方结论、事故具体日期以及车辆当时是否处于载客服务中均未见披露。</p>",
+        "source_name": "CarBuzz 2026-12-12",
+        "source_url": "https://carbuzz.com/rimac-robotaxi-crash-video-december-2026/",
+        "published_at": "2026-12-12",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-13-003",
+        "date": "2026-12-13",
+        "company": "轻舟智航",
+        "company_slug": "qingzhou",
+        "group": "国内",
+        "sub_group": "国内智驾方案商",
+        "title": "轻舟智航：12月12日，钛媒体称两位副总裁相继离职、研发部门受波及，公司回应「相关消息不实」",
+        "summary_html": "<p>钛媒体 <b>12月12日</b> 独家报道，援引独立信源与知情人士称，轻舟智航年底进行新一轮人员调整：<b>副总裁兼 L4 业务线总经理李燚博</b> 于 <b>12月10日晚</b> 宣布离开（任职 <b>五年</b>），<b>负责商务、生态合作及出海落地的副总裁赵刚</b> 也已离开（日期未披露）；工程、算法等核心研发部门受到波及，调整始于 <b>今年七八月份</b>，主要涉及 <b>北京、苏州</b> 两地。</p><p>报道将调整与 <b>理想汽车 AD Pro</b> 业务缩减相关联，并称 <b>奇瑞</b> 一项定点项目被取消（车型不明）。轻舟智航回应称 <b>\"相关消息不实\"</b>，表示正加大 <b>L4</b> 业务投入、稳定 <b>L2</b> 基本盘。人事细节均来自知情人士，未经公司证实。</p>",
+        "source_name": "钛媒体 2026-12-12",
+        "source_url": "https://www.tmtpost.com/8237799.html",
+        "published_at": "2026-12-12",
+        "rating": 2,
+        "lang": "zh"
+      },
+      {
+        "id": "2026-12-13-004",
+        "date": "2026-12-13",
+        "company": "行业",
+        "company_slug": "industry",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "德州 DMV：12家共登记4,577辆，数量与VIN集合均无变化，Tesla Robotaxi维持2,295辆",
+        "summary_html": "<p><b>12月13日09:30前后（北京时间）</b>，逐家抓取德州 TxMCCS 官方登记快照，<b>12家请求全部成功</b>，快照日期均为当日。对比 <b>12月12日</b> 快照，12 家新增、移除 VIN 均为 <b>0</b>，数量与 VIN 集合均无变化。观测时间为美国中部时间 <b>12月12日（周六）晚</b>。</p><p><b>Tesla Robotaxi 2,295辆</b>（Cybercab <b>1,561</b> / Model Y <b>734</b>，沿用此前按 VIN 前缀推断的分布）、<b>Waymo 1,535辆</b>（I-PACE 892 / RT 643，同上）、Avride 344、Aurora 91、Zoox 85、Gatik AI 64、Nuro 47、Kodiak Robotics 36、Torc Robotics 32、May Mobility 22、Waabi Logistics 13、Bot Auto TX 13。合计 <b>4,577辆</b>，对比9月3日基线（2,111辆）净增 <b>2,466辆</b>。这是12家已追踪玩家的合计，不是全州企业普查；<b>登记车辆不等于实际运营车队</b>，官方接口不返回车型字段；登记变更发生时间无法从快照推定。</p>",
+        "source_name": "Automated Motor Vehicles：Tesla Robotaxi 登记接口",
+        "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles?limit=100&offset=0",
+        "published_at": "2026-12-13",
+        "rating": 1,
+        "lang": "en"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "items": [
       {

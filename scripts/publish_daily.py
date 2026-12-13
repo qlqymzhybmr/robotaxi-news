@@ -65,6 +65,7 @@ COMPANY = {
     "Avride": ("Avride", "avride"),
     "Einride": ("Einride", "einride"),
     "Tensor": ("Tensor", "tensor"),
+    "Verne": ("Verne", "verne"),
     "Uber": ("Uber", "uber"),
     "Lyft": ("Lyft", "lyft"),
     "Grab": ("Grab", "grab"),
