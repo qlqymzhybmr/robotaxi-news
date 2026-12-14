@@ -2195,6 +2195,21 @@
       {
         "id": "2026-11-23-002",
         "date": "2026-11-23",
+        "company": "Verne",
+        "company_slug": "verne",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Verne：11月22日，萨格勒布一辆Verne Robotaxi红灯停车时被前方两车相撞波及，三车受损、无人受伤",
+        "summary_html": "<p><b>11月22日</b> 上午约 <b>11:45</b>（当地时间），萨格勒布 <b>Avenija Marina Držića</b> 与 <b>Ulica kneza Branimira</b> 路口，三辆北行车辆发生碰撞，其中一辆为 <b>Verne</b> Robotaxi。警方称 <b>只有财产损失、无人受伤</b>。Verne 称其车辆 <b>停在红灯前</b>，只是被另外两辆车相撞 <b>间接波及</b>，\"没有人受伤，我们的车有轻微财产损失\"。车内是否有乘客或安全员，报道未说明。</p><p>Verne 车队为搭载 <b>小马智行第七代系统</b> 的 <b>极狐阿尔法 T5</b>，4月8日 起在萨格勒布收费运营。这是 Verne 在萨格勒布 <b>见报的首起事故</b>；此后 12月8日（Velika Gorica，四车连撞、1人受伤）、12月9日（Arena 附近，三车追尾）又发生两起（见 12/09、12/10 日报）。</p>",
+        "source_name": "N1 Hrvatska 2026-11-22",
+        "source_url": "https://n1info.hr/vijesti/u-prometnoj-nesreci-sudjelovao-i-rimcev-robotaksi-nase-vozilo-stajalo-je-na-semaforu",
+        "published_at": "2026-11-22",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-11-23-003",
+        "date": "2026-11-23",
         "company": "行业",
         "company_slug": "industry",
         "group": "国外",
