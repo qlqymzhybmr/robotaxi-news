@@ -460,10 +460,10 @@ def _parse(url: str, attempts: int = 3, **kwargs):
 # 不再请求 Google（继续请求只会延长封禁）；④ Track A / 专题检索在 Google 失败或熔断
 # 时改走 Bing News RSS（Track B 的 site: 查询 Bing 不支持，只能缺项）。
 GOOGLE_MIN_INTERVAL = 1.5
-# 503 拦截页第一次出现时冷却一段时间再试一次（12-10 实测：间隔 1s 跑到第 ~370 个请求时出现 503）
-GOOGLE_COOLDOWN_503 = 300
-GOOGLE_BACKOFF = (20, 60)
-GOOGLE_BREAKER_AFTER = 5
+# 2026-12-14 用户要求：Google 一拦就果断换 Bing，不再冷却等待。
+# 503 =「automated queries」拦截页 → 立即熔断；429 只做一次短退避，连续 3 次仍限流也熔断。
+GOOGLE_BACKOFF = (10,)
+GOOGLE_BREAKER_AFTER = 3
 GOOGLE_STATE = {"requests": 0, "throttled": 0, "consecutive": 0, "blocked": False, "cooldowns": 0,
                 "bing_fallback": 0, "bing_failed": 0, "_last": 0.0}
 _BING_CACHE: Dict[str, object] = {}
@@ -489,13 +489,8 @@ def google_parse(url: str):
             GOOGLE_STATE["consecutive"] = 0
             return parsed
         GOOGLE_STATE["throttled"] += 1
-        # 503 是「automated queries」拦截页：第一次冷却 GOOGLE_COOLDOWN_503 秒再试；
-        # 冷却后仍是 503 说明封禁没解除，直接熔断（继续请求只会延长封禁）
+        # 503 是「automated queries」拦截页：IP 已被封，立即熔断，剩下的检索全部走 Bing
         if getattr(parsed, "status", None) == 503:
-            if GOOGLE_STATE["cooldowns"] == 0:
-                GOOGLE_STATE["cooldowns"] += 1
-                time.sleep(GOOGLE_COOLDOWN_503)
-                continue
             GOOGLE_STATE["consecutive"] = GOOGLE_BREAKER_AFTER - 1
             break
         if attempt < len(GOOGLE_BACKOFF):
@@ -919,6 +914,41 @@ def is_relevant_local_media(company_name: str, title: str) -> bool:
     return is_media_topic_relevant(title, "")
 
 
+def _bing_city_fallback(company_name, query_name, company_key, sites, window_start, window_end, seen_titles):
+    out, cities = [], []
+    for si in sites:
+        c = re.sub(r"\s+[A-Z]{2}$", "", si.get("city", "")).strip()
+        if c and not si.get("bing") and c not in cities:
+            cities.append(c)
+    for city in cities:
+        q = f'"{query_name}" {city}'
+        b = bing_parse(q, "en")
+        if _http_failed(b) or _network_failed(b):
+            continue
+        GOOGLE_STATE["bing_fallback"] += 1
+        for entry in getattr(b, "entries", []):
+            if not getattr(entry, "published_parsed", None):
+                continue
+            published = datetime.fromtimestamp(
+                _utc_timestamp(entry.published_parsed), tz=timezone.utc).astimezone(CN_TZ)
+            if not (window_start <= published <= window_end):
+                continue
+            title = getattr(entry, "title", "")
+            # 不限站点的检索噪音更大：标题必须出现公司名（如「Detroit Lions on X」会被正文里的 Waymo 带进来）
+            if ("bing", title) in seen_titles or query_name.lower() not in title.lower():
+                continue
+            seen_titles.add(("bing", title))
+            link = bing_real_link(getattr(entry, "link", ""))
+            out.append({
+                "company": company_name, "company_key": company_key, "region": "overseas",
+                "is_focus": True, "lang": "en", "title": title,
+                "published_at": published.isoformat(), "source": _domain_of(link),
+                "source_home": "https://" + _domain_of(link), "url": link,
+                "summary": getattr(entry, "summary", ""), "query": f"bing_fallback:{q}", "city": city,
+            })
+    return out
+
+
 def fetch_local_media_news(
     company_name: str,
     sites: List[dict],
@@ -970,8 +1000,10 @@ def fetch_local_media_news(
                 })
             continue
         if GOOGLE_STATE["blocked"]:
-            # 熔断后逐站报错只会刷屏（几百条），汇总成一条
-            errors.append(f"{company_name} [local] google_blocked: 跳过剩余站点")
+            # Google 熔断后 site: 查询无法进行（Bing News 不支持 site:），改成每个城市一条
+            # Bing「"公司" 城市」检索（2026-12-14 用户要求：被封就果断换 Bing）
+            items.extend(_bing_city_fallback(company_name, query_name, company_key, sites,
+                                             window_start, window_end, seen_titles))
             break
         site = site_info["site"]
         site_name = site_info.get("name", site)
@@ -1062,7 +1094,7 @@ ALERT_RULES = [
      "网络层请求失败（如经本地代理的 TLS 握手中断），重试 3 次后仍未取到",
      "多为瞬时问题；同一天大量出现时先检查本地代理（127.0.0.1:7890），不是凭证或源本身的问题"),
     ("GOOGLE_RATE_LIMITED", "warning",
-     "Google News 限流（429/503），部分检索已退避重试或改走 Bing News 备用源；本地媒体（Track B）被限流的站点本次缺项",
+     "Google News 限流或封禁（429/503），已切换 Bing News：公司检索直接改走 Bing，本地媒体改为「公司 + 城市」的 Bing 检索（不再按站点）",
      "通常数小时到一天内自愈，无需操作；若熔断连续多天出现，考虑进一步减少 Track B 站点或给抓取加出口代理"),
     ("REDDIT_429", "warning",
      "Reddit 限速，已按退避重试仍未取到",
@@ -1094,7 +1126,7 @@ def build_health_report(errors: List[str], raw_counts: Dict[str, int],
         errors.append(
             f"⚠️ [GOOGLE_RATE_LIMITED] Google News: {GOOGLE_STATE['requests']} 次请求中 "
             f"{GOOGLE_STATE['throttled']} 次被限流，改走 Bing {GOOGLE_STATE['bing_fallback']} 次"
-            + ("，已熔断（后续 Google 请求本次全部跳过）" if GOOGLE_STATE["blocked"] else ""))
+            + ("，已熔断：之后的公司检索和本地媒体全部改走 Bing（本地媒体按「公司 + 城市」检索）" if GOOGLE_STATE["blocked"] else ""))
     down = [e for e in errors if "network_error" in e and RSSHUB_BASE in e]
     if len(down) >= 3:
         errors.append(f"⚠️ [RSSHUB_DOWN] {RSSHUB_BASE}: {len(down)} 个源网络层失败")
