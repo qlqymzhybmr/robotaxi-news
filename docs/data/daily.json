@@ -1,5 +1,115 @@
 [
   {
+    "date": "2026-12-14",
+    "items": [
+      {
+        "id": "2026-12-14-001",
+        "date": "2026-12-14",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月13日，迈阿密一辆Cybercab在路口左转时被违规左转的皮卡撞上，警方称无人受伤",
+        "summary_html": "<p>据 <b>NBC 6 South Florida</b> 援引迈阿密警方，<b>12月13日（周日）上午</b>，一辆 <b>Tesla Cybercab</b> 在迈阿密 <b>NW 7th Avenue 与 NW 19th Street</b> 路口从正确车道左转时，一辆皮卡 <b>\"made an improper left turn\"</b> 撞上 Cybercab，<b>\"No injuries were reported\"</b>。WSVN 称警方已向皮卡司机开出罚单，罪名未公布。事发时 Cybercab 车内有无乘客或安全员，各家报道均未说明。</p><p>NBC 6 最初的 X 帖写作 <b>\"A Tesla Cybercab... collided with a pickup truck\"</b>，随后更新标题为 <b>\"Pickup truck makes improper turn, collides with Cybercab in Miami, police say\"</b>，并加注说明修改原因。Sawyer Merritt 称原标题 <b>\"completely misleading\"</b>；据 CBS12，Musk 回应 <b>\"More fake news\"</b>。这是迈阿密 Cybercab <b>12月10日</b> 开放公众载客后见报的首起碰撞。</p>",
+        "source_name": "NBC 6 South Florida 2026-12-13",
+        "source_url": "https://www.nbcmiami.com/news/local/cybercab-and-pickup-truck-collided-in-miami-police-say/3900002/",
+        "published_at": "2026-12-13",
+        "rating": 3,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-14-002",
+        "date": "2026-12-14",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月13日，迈阿密Cybercab等车最长约1小时，Robotaxi团队成员称等待时间促使更快造车投车；车队拟由约200辆增至约300辆",
+        "summary_html": "<p>据 Drive Tesla <b>12月13日</b> 报道，迈阿密 Cybercab 上线后乘客报告等车时间 <b>\"up to an hour\"</b>，上线首日等车 <b>常超过30分钟</b>，同期 <b>Model Y</b> Robotaxi 仅需几分钟。一名乘客称 <b>周五</b> 等两辆 Cybercab 用了一小时以上，其中第二辆车的 <b>蝴蝶门</b> 碰到另一辆车，造成 <b>Design District</b> 交通堵塞（乘客自述，未见警方或 Tesla 说明）。</p><p>Tesla Robotaxi 团队成员 <b>Eric</b>（@EricETesla，X 简介为 Robotaxi Leader）于北京时间 <b>12月13日 09:30</b> 回复用户投诉：<b>\"Wait times motivate us to build and launch cars even faster! Just wait\"</b>。Drive Tesla 称首批车队约 <b>200辆</b>，Tesla 正准备再投放约 <b>100辆</b>、增至 <b>300辆</b>，未注明出处。迈阿密 Cybercab 目前统一促销价 <b>$5/次</b>，Model Y 行程按常规计价。</p>",
+        "source_name": "Drive Tesla 2026-12-13",
+        "source_url": "https://driveteslacanada.ca/news/tesla-cybercab-miami-hour-long-wait-times/",
+        "published_at": "2026-12-13",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-14-003",
+        "date": "2026-12-14",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月13日，2026假日更新（2026.44.25.6）随FSD V15.1.1开始向AI4普通车主推送",
+        "summary_html": "<p>据 Not a Tesla App 发布说明，固件 <b>2026.44.25.6</b> 于 <b>12月13日</b> 发布，包含 <b>FSD (Supervised) v15.1.1</b>（标注 HW4）。Sawyer Merritt 于北京时间 <b>12月14日 07:15</b> 称 <b>\"Tesla's 2026 Holiday Update has just officially started rolling out to AI4 vehicles. It comes with FSD V15.1.1\"</b>。<b>12月12日</b> 先推出的 2026.44.25 不含 FSD V15。</p><p>发布说明列出的 FSD 改动：到达选项新增 <b>Home Garage</b>；<b>\"v15 upgrades every part of the end-to-end driving network\"</b>；新增实时生成式驾驶可视化 <b>Tesla Reality View</b>；另有 <b>Speed Camera Slowdown</b>、<b>Bike Rack Mode</b>。V15 此前已于 <b>11月21日</b> 以 v15.0.1 推给首批 Early Access 车主，<b>12月9日</b> V15.1 推向员工（12/10 已报）；V15.1.1 是首个随假日更新面向 AI4 普通车主推送的 V15 版本。以上为私家车 L2 场景。</p>",
+        "source_name": "Not a Tesla App 2026-12-13",
+        "source_url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.6/release-notes",
+        "published_at": "2026-12-13",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-14-004",
+        "date": "2026-12-14",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月14日，Musk称Cybercab V1是对每英里全成本的极致优化",
+        "summary_html": "<p>Musk 于北京时间 <b>12月14日 08:58</b> 引用 @JessePeltan 的帖子发文：<b>\"Cybercab V1 is just an extreme optimization of fully-loaded cost per mile.\"</b> 据 TokenPost、Crypto Briefing 转述，同帖称所有搭载 <b>AI4</b> 生产的 Tesla 都可以作为 Robotaxi 运营（第二句未取得逐字原文）。帖子未给出具体成本数字；Musk 此前多次提过 Cybercab 每英里成本约 <b>$0.20</b> 的目标。</p>",
+        "source_name": "X @elonmusk 2026-12-14",
+        "source_url": "https://x.com/elonmusk/status/2132279060260642980",
+        "published_at": "2026-12-14",
+        "rating": 1,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-14-005",
+        "date": "2026-12-14",
+        "company": "RideFlux",
+        "company_slug": "rideflux",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "RideFlux：12月13日，首尔市公布上岩洞驾驶座无人Robotaxi 12月15日起免费载客，副驾驶座配安全员，经现代起亚Shucle叫车",
+        "summary_html": "<p>据首尔经济、京乡新闻 <b>12月13日</b> 报道，首尔市将于 <b>12月15日（周二）14:00</b> 起在 <b>麻浦区上岩 DMC 周边约 1.2 平方公里</b> 运营驾驶座无人的自动驾驶出租车，自动驾驶系统与车辆由 <b>RideFlux</b> 提供（改装 <b>Genesis GV80</b>），叫车平台为现代、起亚的 <b>Shucle</b>。首发 <b>1辆</b>，12月内再加 <b>1辆</b>，京乡称 <b>2027年一季度</b> 增至第3辆；运营时间为工作日 <b>10:00–17:00</b>，<b>免费</b>，RideFlux 称免费期约 <b>10个月</b>。</p><p>驾驶座无人，但 <b>\"a test driver will sit in the passenger seat to handle unexpected situations\"</b>，这是国土交通部临时运行许可的条件，另有远程监控，雨雪天安全员回到驾驶座。2027年1月起陆续接入 <b>TMoney GO</b>、<b>Kakao T</b>；区域计划 <b>2027年二季度</b> 扩至上岩全域，<b>2028年</b> 扩至江南和市中心。首尔市 <b>7月</b> 曾公布「11月起」在上岩引入 L4 Robotaxi 的计划，本期新增的是确定日期、运营分工、免费与车辆数。</p>",
+        "source_name": "Seoul Economic Daily 2026-12-13",
+        "source_url": "https://en.sedaily.com/society/2026/12/13/driverless-robotaxis-to-hit-seouls-sangam-streets-from-dec",
+        "published_at": "2026-12-13",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-14-006",
+        "date": "2026-12-14",
+        "company": "小马智行",
+        "company_slug": "xiaoma",
+        "group": "国内",
+        "sub_group": "国内 L4",
+        "title": "小马智行：12月13日，韩国《每日经济》刊发广州实乘与远程支持中心走访报道，称1名远程员管30辆车",
+        "summary_html": "<p>韩国《每日经济》<b>12月13日</b> 刊发两篇报道：记者在广州 <b>南沙</b> 万豪酒店门前叫到 <b>小马智行</b> Robotaxi，车速 <b>40–50 km/h</b>；报道称该报 <b>本月初</b> 以韩国媒体身份首次走访小马 <b>远程支持中心</b>，约 <b>30名</b> 员工三班倒，<b>1人管30辆车</b>，长期目标 <b>1人管100辆</b>。</p><p>对比稿引用小马数据：三季度车队 <b>2,768辆</b>、预计年内超过 <b>3,500辆</b>；广州可连续运营面积超过 <b>1,000平方公里</b>；累计无人驾驶里程 <b>5,800万公里</b>（对比 Waymo 截至6月约 <b>4.37亿公里</b>）；单车盈亏平衡广州 <b>2025年11月</b>、深圳 <b>2026年2月</b> 达成，日均 <b>23单</b>，单车日净收入广州 <b>299元</b>、深圳 <b>338元</b>；保险费为普通出租车的 <b>40%</b>（去年 50%，小马商务拓展负责人说法）。除实乘体验与远程中心人机比外，数字多为小马此前已公开数据。</p>",
+        "source_name": "每日经济（Nate 转载）2026-12-13",
+        "source_url": "https://m.news.nate.com/view/20261213n12178",
+        "published_at": "2026-12-13",
+        "rating": 2,
+        "lang": "zh"
+      },
+      {
+        "id": "2026-12-14-007",
+        "date": "2026-12-14",
+        "company": "行业",
+        "company_slug": "industry",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "德州 DMV：12家共登记4,577辆，数量与VIN集合均无变化，Tesla Robotaxi维持2,295辆",
+        "summary_html": "<p><b>12月14日09:40前后（北京时间）</b>，逐家抓取德州 TxMCCS 官方登记快照，<b>12家请求全部成功</b>，快照日期均为当日。对比 <b>12月13日</b> 快照，12 家新增、移除 VIN 均为 <b>0</b>，数量与 VIN 集合均无变化（连续第2天）。观测时间为美国中部时间 <b>12月13日（周日）晚</b>。</p><p><b>Tesla Robotaxi 2,295辆</b>（Cybercab <b>1,561</b> / Model Y <b>734</b>，沿用此前按 VIN 前缀推断的分布）、<b>Waymo 1,535辆</b>（I-PACE 892 / RT 643，同上）、Avride 344、Aurora 91、Zoox 85、Gatik AI 64、Nuro 47、Kodiak Robotics 36、Torc Robotics 32、May Mobility 22、Waabi Logistics 13、Bot Auto TX 13。合计 <b>4,577辆</b>，对比9月3日基线（2,111辆）净增 <b>2,466辆</b>。这是12家已追踪玩家的合计，不是全州企业普查；<b>登记车辆不等于实际运营车队</b>，官方接口不返回车型字段；登记变更发生时间无法从快照推定。</p>",
+        "source_name": "Automated Motor Vehicles：Tesla Robotaxi 登记接口",
+        "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles?limit=100&offset=0",
+        "published_at": "2026-12-14",
+        "rating": 1,
+        "lang": "en"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "items": [
       {

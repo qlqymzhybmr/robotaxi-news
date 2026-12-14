@@ -253,6 +253,51 @@
       ],
       "recent": [
         {
+          "url": "https://biz.chosun.com/en/en-international/2026/12/14/HD3XQDWE7JCQZNEEVTLKJWD6XU/",
+          "title": "U.S.-China AI dialogue stalls amid semiconductor restrictions",
+          "published_at": "2026-12-14",
+          "signal": "context",
+          "in_daily": false,
+          "note": "背景：中美 AI 对话停滞，泛半导体管制，不涉及车规芯片",
+          "first_seen": "2026-12-14"
+        },
+        {
+          "url": "https://www.huxiu.com/moment/1304910.html",
+          "title": "厄尔尼诺冲击东南亚数据中心",
+          "published_at": "2026-12-14",
+          "signal": "context",
+          "in_daily": false,
+          "note": "无关：数据中心供水供电，召回误报",
+          "first_seen": "2026-12-14"
+        },
+        {
+          "url": "https://www.sohu.com/a/1114159760_122656839",
+          "title": "美国这招够狠，对中国车用智驾芯片一刀切，猜猜只有哪家没事？",
+          "published_at": "2026-12-13",
+          "signal": "context",
+          "in_daily": false,
+          "note": "评论：搜狐自媒体稿，复述 12-08 晚点 / CnEVPost 代工暂停报道，无新信源，不改变判断",
+          "first_seen": "2026-12-14"
+        },
+        {
+          "url": "https://www.aboluowang.com/2026/1213/2469903.html",
+          "title": "静悄悄战争：中国家电龙头 开始屯芯片",
+          "published_at": "2026-12-13",
+          "signal": "context",
+          "in_daily": false,
+          "note": "无关：家电企业囤芯片，非车规 / 智驾芯片，召回误报",
+          "first_seen": "2026-12-14"
+        },
+        {
+          "url": "https://cj.sina.com.cn/articles/view/9123214541/21fc934cd07201rh48",
+          "title": "美国禁中国车15年，国内车载芯片的出口会不会受影响？",
+          "published_at": "2026-12-13",
+          "signal": "context",
+          "in_daily": false,
+          "note": "评论：新浪财经自媒体稿，讨论中国车载芯片出口而非进口代工，不改变判断",
+          "first_seen": "2026-12-14"
+        },
+        {
           "url": "https://operativmm.az/en/post/us-imposes-worldwide-export-controls-on-quantum-and-semiconductor-technologies/91755",
           "title": "US imposes worldwide export controls on quantum and semiconductor technologies",
           "published_at": "2026-12-12",
@@ -476,51 +521,6 @@
           "in_daily": false,
           "note": "CNBC 11:53 AM EST：众议院 197-224 未推进 NDAA，附带的 MATCH Act、AI Overwatch Act、Chip Security Act 前景变差；针对 AI 芯片与设备，未涉及车规芯片或 11月19日 代工规则",
           "first_seen": "2026-12-11"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-vows-retaliation-over-us-chip-ai-curbs-in-defense-bil",
-          "title": "China Vows Retaliation Over US Chip, AI Curbs in Defense Bill",
-          "published_at": "2026-12-10",
-          "signal": "context",
-          "in_daily": false,
-          "note": "NDAA 芯片条款背景，未打开原文",
-          "first_seen": "2026-12-11"
-        },
-        {
-          "url": "https://auto.gasgoo.com/news/202612/11I70480719C108.shtml",
-          "title": "美国BIS新规，为何智驾芯片“先慌了”？",
-          "published_at": "2026-12-10",
-          "signal": "context",
-          "in_daily": false,
-          "note": "盖世汽车评论稿",
-          "first_seen": "2026-12-11"
-        },
-        {
-          "url": "https://www.ithome.com/1/039/373.htm",
-          "title": "理想汽车谢炎回应自研芯片受限传闻：马赫 M100 目前正常生产和出货，马赫 M200 也已获 CCATS 认证",
-          "published_at": "2026-12-09",
-          "first_seen": "2026-12-10",
-          "signal": "approve",
-          "in_daily": false,
-          "note": "12-10 日报将其归为 L2 芯片供应稿未收录；同事件另有 iheima、东方财富、网通社转载"
-        },
-        {
-          "url": "https://www.ithome.com/1/039/502.htm",
-          "title": "小鹏集团副总裁于涛回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常",
-          "published_at": "2026-12-09",
-          "first_seen": "2026-12-10",
-          "signal": "approve",
-          "in_daily": false,
-          "note": "同事件另有搜狐、证券之星、凤凰网、新浪等转载"
-        },
-        {
-          "url": "https://k.sina.com.cn/article_5953189932_162d6782c067055y9p.html",
-          "title": "【汽电速递】台积电三星卡住4nm车规芯片……",
-          "published_at": "2026-12-09",
-          "first_seen": "2026-12-10",
-          "signal": "queue",
-          "in_daily": false,
-          "note": "深圳市汽车电子行业协会汇编，转述晚点报道，称 4nm/5nm 智驾芯片在列，未注明出处"
         }
       ]
     },

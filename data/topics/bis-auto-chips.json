@@ -656,6 +656,51 @@
       "in_daily": false,
       "note": "无关：泰国数据中心规划，召回误报",
       "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://www.sohu.com/a/1114159760_122656839",
+      "title": "美国这招够狠，对中国车用智驾芯片一刀切，猜猜只有哪家没事？",
+      "published_at": "2026-12-13",
+      "signal": "context",
+      "in_daily": false,
+      "note": "评论：搜狐自媒体稿，复述 12-08 晚点 / CnEVPost 代工暂停报道，无新信源，不改变判断",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://www.aboluowang.com/2026/1213/2469903.html",
+      "title": "静悄悄战争：中国家电龙头 开始屯芯片",
+      "published_at": "2026-12-13",
+      "signal": "context",
+      "in_daily": false,
+      "note": "无关：家电企业囤芯片，非车规 / 智驾芯片，召回误报",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://cj.sina.com.cn/articles/view/9123214541/21fc934cd07201rh48",
+      "title": "美国禁中国车15年，国内车载芯片的出口会不会受影响？",
+      "published_at": "2026-12-13",
+      "signal": "context",
+      "in_daily": false,
+      "note": "评论：新浪财经自媒体稿，讨论中国车载芯片出口而非进口代工，不改变判断",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://biz.chosun.com/en/en-international/2026/12/14/HD3XQDWE7JCQZNEEVTLKJWD6XU/",
+      "title": "U.S.-China AI dialogue stalls amid semiconductor restrictions",
+      "published_at": "2026-12-14",
+      "signal": "context",
+      "in_daily": false,
+      "note": "背景：中美 AI 对话停滞，泛半导体管制，不涉及车规芯片",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://www.huxiu.com/moment/1304910.html",
+      "title": "厄尔尼诺冲击东南亚数据中心",
+      "published_at": "2026-12-14",
+      "signal": "context",
+      "in_daily": false,
+      "note": "无关：数据中心供水供电，召回误报",
+      "first_seen": "2026-12-14"
     }
   ],
   "updates": [

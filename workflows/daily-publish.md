@@ -40,6 +40,7 @@
 | Waabi | waabi |
 | Tensor | tensor |
 | Verne | verne |
+| RideFlux | rideflux |
 | 小马智行 | xiaoma |
 | 文远知行 | weride |
 | 萝卜快跑 | apollo |
