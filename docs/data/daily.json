@@ -130,21 +130,6 @@
       {
         "id": "2026-12-13-002",
         "date": "2026-12-13",
-        "company": "Verne",
-        "company_slug": "verne",
-        "group": "国外",
-        "sub_group": "国外 L4",
-        "title": "Verne：萨格勒布机场附近一辆空载Verne Robotaxi等待左转时被奥迪追尾，连环撞上前方Tesla与相邻车道大众（日期待核实）",
-        "summary_html": "<p>据 CarBuzz <b>12月12日</b> 报道，引述 Rimac Group 创始人 <b>Mate Rimac</b> 的 Facebook 帖子及一段 Tesla 车主行车记录仪视频：在克罗地亚 <b>萨格勒布 Franjo Tuđman 国际机场以南</b> 的一个路口，一辆 <b>Verne</b> Robotaxi 在第二条车道 <b>静止等待左转</b> 时，被后方一辆 <b>Audi A2 1.4 TDI</b> 追尾，Verne 随后撞上前方的 <b>Tesla Model 3</b>，并被推向相邻车道的一辆 <b>大众跨界车</b>。</p><p>Rimac 称事发时车内 <b>\"neither a supervisory driver nor any passengers on board\"</b>（无安全员、无乘客）。伤情原文未说明；CarBuzz 推测为后车驾驶员分心所致，警方结论、事故具体日期以及车辆当时是否处于载客服务中均未见披露。</p>",
-        "source_name": "CarBuzz 2026-12-12",
-        "source_url": "https://carbuzz.com/rimac-robotaxi-crash-video-december-2026/",
-        "published_at": "2026-12-12",
-        "rating": 2,
-        "lang": "en"
-      },
-      {
-        "id": "2026-12-13-003",
-        "date": "2026-12-13",
         "company": "轻舟智航",
         "company_slug": "qingzhou",
         "group": "国内",
@@ -158,7 +143,7 @@
         "lang": "zh"
       },
       {
-        "id": "2026-12-13-004",
+        "id": "2026-12-13-003",
         "date": "2026-12-13",
         "company": "行业",
         "company_slug": "industry",
@@ -430,6 +415,21 @@
       {
         "id": "2026-12-10-006",
         "date": "2026-12-10",
+        "company": "Verne",
+        "company_slug": "verne",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Verne：12月9日，萨格勒布Arena附近一辆Verne Robotaxi因道路施工停车时卷入三车追尾，无人受伤，为24小时内第二起事故",
+        "summary_html": "<p>据当地媒体，<b>12月9日</b> 上午约 <b>10:50</b>，萨格勒布 <b>Jadranska 大道</b> Arena 体育馆附近发生 <b>3 车</b> 相撞，其中一辆为 <b>Verne</b> Robotaxi，<b>无人受伤</b>，仅财产损失。Verne 称其车辆因 <b>道路施工停车</b>，第三辆车撞上了停在 Robotaxi 后方的车辆。据斯洛文尼亚 24ur 等报道，这次车内有 <b>乘客和安全员</b>。</p><p>这是 Verne 在 <b>24 小时内第二起</b> 事故；Index.hr 另提到 <b>11月22日</b> 在 Marina Držića 大道还有一起事故（车内有乘客）。Verne 称会向警方提供视频和数据。</p>",
+        "source_name": "Zagreb.info",
+        "source_url": "https://www.zagreb.info/vijesti/novi-sudar-robotaksija-u-zagrebu-vec-drugi-u-manje-od-24-sata/901520/",
+        "published_at": "2026-12-09",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-10-007",
+        "date": "2026-12-10",
         "company": "Uber",
         "company_slug": "uber",
         "group": "国外",
@@ -443,7 +443,7 @@
         "lang": "en"
       },
       {
-        "id": "2026-12-10-007",
+        "id": "2026-12-10-008",
         "date": "2026-12-10",
         "company": "Rivian",
         "company_slug": "rivian",
@@ -458,7 +458,7 @@
         "lang": "en"
       },
       {
-        "id": "2026-12-10-008",
+        "id": "2026-12-10-009",
         "date": "2026-12-10",
         "company": "文远知行",
         "company_slug": "weride",
@@ -473,7 +473,7 @@
         "lang": "zh"
       },
       {
-        "id": "2026-12-10-009",
+        "id": "2026-12-10-010",
         "date": "2026-12-10",
         "company": "行业",
         "company_slug": "industry",
@@ -540,6 +540,21 @@
       {
         "id": "2026-12-09-004",
         "date": "2026-12-09",
+        "company": "Verne",
+        "company_slug": "verne",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Verne：12月8日，萨格勒布附近一辆无安全员、无乘客的Robotaxi（小马智行第七代系统、极狐阿尔法T5）红灯停车时被奥迪追尾，四车连撞、1人受伤送医",
+        "summary_html": "<p><b>12月8日（周二）18:50</b>，在萨格勒布机场以南的 <b>Velika Gorica</b>（Zagrebačka 街与 Rudolfa Fizira 街路口），一辆 <b>Verne</b> Robotaxi 在红灯前 <b>静止等待</b> 时被后方一辆 <b>Audi A2</b> 追尾，被推撞上前方 <b>Tesla Model 3</b>，又被推向相邻车道撞上一辆 <b>大众 SUV</b>，共 <b>4 车</b> 相撞，<b>1 人受伤</b> 送往萨格勒布大学医院（KBC Zagreb）。Verne 称事发时车内 <b>无乘客、无安全员</b>，\"在当前测试阶段，车辆自动驾驶，车内没有安全操作员\"。</p><p><b>Mate Rimac</b> 在 Facebook 发布 Tesla 车主的行车记录仪视频，称 Verne 车辆完全静止、被追尾；有当地报道称警方初步认为原因是后车 <b>车速不当</b>，最终责任仍在调查中。据 Net.hr，萨格勒布街头运营的是中国 <b>极狐（Arcfox）阿尔法 T5</b>，<b>不是</b> Rimac 自研的无方向盘车型；Verne 与 <b>小马智行</b> 合作，小马提供自动驾驶系统，4月8日 起在萨格勒布收费运营，9月起在 Buzin 至机场的 22 公里路线上开展无安全员载客。</p>",
+        "source_name": "Net.hr 2026-12-08",
+        "source_url": "https://net.hr/danas/vijesti/robotaksi-bez-vozaca-sudjelovao-u-lancanom-sudaru-stajao-je-na-crvenom-audi-se-zabio-u-njega-b2eeafb2-f33f-11f1-96ed-9600040c8f8e",
+        "published_at": "2026-12-08",
+        "rating": 3,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-09-005",
+        "date": "2026-12-09",
         "company": "Lyft",
         "company_slug": "lyft",
         "group": "国外",
@@ -553,7 +568,7 @@
         "lang": "en"
       },
       {
-        "id": "2026-12-09-005",
+        "id": "2026-12-09-006",
         "date": "2026-12-09",
         "company": "萝卜快跑",
         "company_slug": "apollo",
@@ -568,7 +583,7 @@
         "lang": "zh"
       },
       {
-        "id": "2026-12-09-006",
+        "id": "2026-12-09-007",
         "date": "2026-12-09",
         "company": "行业",
         "company_slug": "industry",
@@ -583,7 +598,7 @@
         "lang": "zh"
       },
       {
-        "id": "2026-12-09-007",
+        "id": "2026-12-09-008",
         "date": "2026-12-09",
         "company": "行业",
         "company_slug": "industry",
