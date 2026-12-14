@@ -16,6 +16,7 @@
 - ⭐ Zoox
 - ⭐ Wayve
 - Cruise
+- Verne
 
 ### 出行平台
 - ⭐ Uber

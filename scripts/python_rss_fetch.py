@@ -88,6 +88,9 @@ MEDIA_TOPIC_KEYWORDS = [
     "robotaxi", "waymo", "cybercab", "autopilot", "full self-driving",
     " fsd ", "adas", "lidar", "teleoperation", "safety driver",
     "zoox", "pony.ai", "weride", "nuro", "mobileye", "motional", "wayve",
+    # 克罗地亚 / 斯洛文尼亚 / 波黑语的 robotaxi（2026-12-14 加）：Verne 在萨格勒布的
+    # 事故报道标题写「Rimčev robotaksi」，不含 Verne 也不含英文 robotaxi，此前被全部过滤
+    "robotaksi",
 ]
 
 # Reddit blocks non-browser UAs; use a full Chrome UA to avoid 403
@@ -571,6 +574,9 @@ def rss_url(query: str, lang: str) -> str:
     cfg = {
         "zh": {"hl": "zh-CN", "gl": "CN", "ceid": "CN:zh-Hans"},
         "en": {"hl": "en-US", "gl": "US", "ceid": "US:en"},
+        # 非英语本地媒体要用对应语言版 Google News，美国英文版基本检索不到
+        # （2026-12-14 Verne 回测：克罗地亚语报道在 US:en 版全部 0 条）
+        "hr": {"hl": "hr", "gl": "HR", "ceid": "HR:hr"},
     }[lang]
     q = urllib.parse.quote(query)
     return (
@@ -705,9 +711,19 @@ def is_relevant(company_name: str, title: str, summary: str) -> bool:
 
     ad_kw = [
         "autonomous", "self-driving", "robotaxi", "driverless", "adas", "fsd", "noa", "lidar",
-        "自动驾驶", "无人驾驶", "智驾", "robotaxi", "高阶智驾", "端到端", "激光雷达",
+        "自动驾驶", "无人驾驶", "智驾", "robotaxi", "高阶智驾", "端到端", "激光雷达", "robotaksi",
     ]
-    return any(k in text for k in ad_kw)
+    # 短英文词按整词匹配：子串匹配会让 "noa"（Noah）、"adas"、"fsd" 误中无关文章
+    # （2026-12-14：「La Verne 高中篮球」因此被当成 Verne 自动驾驶新闻）
+    short = {"adas", "fsd", "noa"}
+    for k in ad_kw:
+        if k in short:
+            # 只看两侧是不是英文字母：中文紧挨着（「城市NOA」）也要算命中，\b 在中文旁不成立
+            if re.search(rf"(?<![a-z]){k}(?![a-z])", text):
+                return True
+        elif k in text:
+            return True
+    return False
 
 
 def fetch_company_news(
@@ -924,6 +940,35 @@ def fetch_local_media_news(
     seen_titles = set()
 
     for site_info in sites:
+        # Bing 关键词条目（{"bing": "检索式"}）：Google News 不收录、也没有本地语言版的
+        # 市场（如克罗地亚）改走 Bing News。Bing 按时间倒序、返回原文真实链接（2026-12-14）
+        if site_info.get("bing"):
+            q = site_info["bing"]
+            b = bing_parse(q, site_info.get("lang", "xx"))
+            if _http_failed(b) or _network_failed(b):
+                errors.append(f"{company_name} [bing:{q}] http_{getattr(b, 'status', '?')}")
+                continue
+            for entry in getattr(b, "entries", []):
+                if not getattr(entry, "published_parsed", None):
+                    continue
+                published = datetime.fromtimestamp(
+                    _utc_timestamp(entry.published_parsed), tz=timezone.utc).astimezone(CN_TZ)
+                if not (window_start <= published <= window_end):
+                    continue
+                title = getattr(entry, "title", "")
+                link = bing_real_link(getattr(entry, "link", ""))
+                if ("bing", title) in seen_titles or not is_relevant_local_media(company_name, title):
+                    continue
+                seen_titles.add(("bing", title))
+                items.append({
+                    "company": company_name, "company_key": company_key, "region": "overseas",
+                    "is_focus": True, "lang": site_info.get("lang", "en"), "title": title,
+                    "published_at": published.isoformat(), "source": _domain_of(link),
+                    "source_home": "https://" + _domain_of(link), "url": link,
+                    "summary": getattr(entry, "summary", ""), "query": f"bing:{q}",
+                    "city": site_info.get("city", ""),
+                })
+            continue
         if GOOGLE_STATE["blocked"]:
             # 熔断后逐站报错只会刷屏（几百条），汇总成一条
             errors.append(f"{company_name} [local] google_blocked: 跳过剩余站点")
@@ -938,7 +983,7 @@ def fetch_local_media_news(
         # （Track B 391 个站点 × 2 曾是 Google 请求的最大头，2026-12-10 限流治理）
         for q in (query + scope,):
             try:
-                feed = google_parse(rss_url(q, "en"))
+                feed = google_parse(rss_url(q, site_info.get("lang", "en")))
             except Exception as exc:
                 errors.append(f"{company_name} [local:{site}] parse_error: {exc}")
                 continue

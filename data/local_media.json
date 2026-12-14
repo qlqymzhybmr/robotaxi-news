@@ -1,5 +1,5 @@
 {
-  "_comment": "公司→本地媒体映射表。新城市宣布运营时在对应公司下追加条目。site 字段必须是可用于 Google News site: 搜索的域名（不含 https://）。注意：Track B 遍历本文件全部 key，但只在 --group overseas 时运行，因此国内出海玩家（萝卜快跑/文远知行/小马智行）的海外本地媒体结果会落在 raw_news_overseas.json，而非 raw_news_china.json。key 的括号内容会被拆成标题匹配别名，故萝卜快跑用 Apollo Go / Baidu（英文），不用 百度。",
+  "_comment": "公司→本地媒体映射表。新城市宣布运营时在对应公司下追加条目。site 字段必须是可用于 Google News site: 搜索的域名（不含 https://）。注意：Track B 遍历本文件全部 key，但只在 --group overseas 时运行，因此国内出海玩家（萝卜快跑/文远知行/小马智行）的海外本地媒体结果会落在 raw_news_overseas.json，而非 raw_news_china.json。key 的括号内容会被拆成标题匹配别名，故萝卜快跑用 Apollo Go / Baidu（英文），不用 百度。 条目也可以是 {\"bing\": \"检索式\"}：Google News 不收录的本地语言市场改走 Bing News（2026-12-14 起用于克罗地亚：Google News 无克罗地亚版，N1、Net.hr 等不被收录）。",
   "Waymo": [
     {
       "city": "San Francisco CA",
@@ -1994,6 +1994,30 @@
       "city": "Abu Dhabi UAE",
       "site": "wam.ae",
       "name": "Emirates News Agency (WAM)"
+    }
+  ],
+  "Verne": [
+    {
+      "city": "Zagreb HR",
+      "bing": "Verne robotaksi",
+      "lang": "hr",
+      "name": "Bing News：克罗地亚语 Verne"
+    },
+    {
+      "city": "Zagreb HR",
+      "bing": "Rimčev robotaksi",
+      "lang": "hr",
+      "name": "Bing News：克罗地亚语 Rimac 的 Robotaxi"
+    },
+    {
+      "city": "Zagreb HR",
+      "site": "croatiaweek.com",
+      "name": "Croatia Week"
+    },
+    {
+      "city": "Zagreb HR",
+      "site": "total-croatia-news.com",
+      "name": "Total Croatia News"
     }
   ]
 }

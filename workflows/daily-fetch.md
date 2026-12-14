@@ -68,6 +68,7 @@
 
 **Track B 工作原理**:
 - 脚本读取 `data/local_media.json`，对每个 `(公司, 站点)` 组合构建 `"CompanyName" site:outlet.com` 查询
+- **非英语市场先查 Google News 收不收录**（2026-12-14 Verne 教训）：Google News 没有克罗地亚版（`hl=hr` 会被跳回美国英文版），N1、Net.hr、Index 等基本不收录，`site:` 查询永远 0 条。这类市场在 local_media.json 里写 **Bing 条目** `{"city": "…", "bing": "Verne robotaksi", "lang": "hr"}`，脚本改走 Bing News（按时间倒序、返回原文真实链接）。检索式用当地语言写，覆盖标题里不出现公司名的写法（如「Rimčev robotaksi」）。新增海外市场时先用 Bing 和 Google 各搜一次当地近期报道，看哪边有结果再决定
 - Track B 和 Track A 结果合并后走统一 URL 去重，同一篇文章只保留一条
 
 **Track B 的相关性判定有两条通路**（`is_relevant_local_media()`，2026-09-09 起）:
