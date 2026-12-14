@@ -151,6 +151,7 @@ let currentTab = 'daily';
 let weeklyView = 'classic';
 let topicsData = [];
 let topicUpdates = [];   // 每日精选里按日报日期显示的专题进展
+let stockDays = {};      // { 日报日期: 股价追踪数据 }
 
 const GH_OWNER = 'qlqymzhybmr';
 const GH_REPO = 'robotaxi-news';
@@ -173,9 +174,10 @@ async function init() {
   if (location.hash.startsWith('#weekly')) currentTab = 'weekly';
   else if (location.hash.startsWith('#selections')) currentTab = 'selections';
   else if (location.hash.startsWith('#topics')) currentTab = 'topics';
-  const [d, w, s, wo, aliases, tp] = await Promise.all([fetchJSON('data/daily.json'), fetchJSON('data/weekly.json'), fetchJSON('data/selections.json'), fetchJSON('data/weekly_overrides.json'), fetchJSON('data/company_aliases.json'), fetchJSON('data/topics.json')]);
+  const [d, w, s, wo, aliases, tp, st] = await Promise.all([fetchJSON('data/daily.json'), fetchJSON('data/weekly.json'), fetchJSON('data/selections.json'), fetchJSON('data/weekly_overrides.json'), fetchJSON('data/company_aliases.json'), fetchJSON('data/topics.json'), fetchJSON('data/stocks.json')]);
   topicsData = (tp && Array.isArray(tp.topics)) ? tp.topics : [];
   topicUpdates = (tp && Array.isArray(tp.updates)) ? tp.updates : [];
+  ((st && Array.isArray(st.days)) ? st.days : []).forEach((x) => { if (x && x.date) stockDays[x.date] = x; });
   companyAliases = (aliases && aliases.alias && typeof aliases.alias === 'object') ? aliases.alias : {};
   dailyData = Array.isArray(d) ? d : [];
   weeklyData = Array.isArray(w) ? w : [];
@@ -423,7 +425,7 @@ function renderDaily(dateFilter, groupFilter) {
     let items = [...(day.items || [])];
     if (groupFilter) items = items.filter((i) => i.group === groupFilter);
     if (selectedCompanies.size > 0) items = items.filter((i) => selectedCompanies.has(normalizeCompanyName(i.company)));
-    if (items.length === 0 && !topicBox(day.date)) return '';
+    if (items.length === 0 && !topicBox(day.date) && !stockBox(day.date)) return '';
     items.sort((a, b) => {
       // 德州 DMV 每日汇总固定排在当天最后，不按星级混进新闻中间
       if (isDmvItem(a) !== isDmvItem(b)) return isDmvItem(a) ? 1 : -1;
@@ -434,7 +436,7 @@ function renderDaily(dateFilter, groupFilter) {
     });
     totalShown += items.length;
     // 专题追踪提示只在没按公司 / 地区筛选时显示，免得和筛选结果混在一起
-    const tbox = (!groupFilter && selectedCompanies.size === 0) ? topicBox(day.date) : '';
+    const tbox = (!groupFilter && selectedCompanies.size === 0) ? topicBox(day.date) + stockBox(day.date) : '';
     return `<section class="mb-8"><h2 class="text-base font-semibold text-gray-700 mb-3 flex items-center gap-2"><span>${formatDate(day.date)}</span><span class="text-xs font-normal text-gray-400">${items.length} items</span></h2>${tbox}<div class="space-y-3">${items.map((item) => renderCard(item)).join('')}</div></section>`;
   }).join('');
   if (totalShown === 0) {
@@ -457,6 +459,42 @@ function topicBox(date) {
   return `<div class="mb-3 rounded-xl border border-indigo-200 bg-indigo-50/60 p-3">
     <div class="text-sm font-semibold text-indigo-900 mb-1">🔎 专题追踪 · ${ups.length} 个专题有新进展</div>
     <ul>${lines}</ul></div>`;
+}
+
+// 股价追踪（Uber / Lyft / 小马智行 / 文远知行）：每天都显示；波动大的标 ⚠️ 并附归因。红涨绿跌
+function stockPct(v) {
+  if (v == null) return '<span class="text-gray-400">—</span>';
+  const cls = v > 0 ? 'text-red-600' : (v < 0 ? 'text-green-600' : 'text-gray-500');
+  return `<span class="${cls}">${v > 0 ? '+' : ''}${Number(v).toFixed(2)}%</span>`;
+}
+
+function stockBox(date) {
+  const day = stockDays[date];
+  if (!day || !Array.isArray(day.rows) || !day.rows.length) return '';
+  const flagged = day.rows.filter((r) => r.needs_attribution);
+  const rows = day.rows.map((r) => `<tr class="border-t border-amber-100 align-top">
+      <td class="py-1 pr-2 whitespace-nowrap">${escHtml(r.name)} <span class="text-xs text-gray-400">${escHtml(r.symbol)}</span>${r.needs_attribution ? ' <span title="波动大，需要归因">⚠️</span>' : ''}</td>
+      <td class="py-1 pr-2 text-right whitespace-nowrap">${escHtml(String(r.close))} <span class="text-xs text-gray-400">${escHtml(r.currency || '')}</span></td>
+      <td class="py-1 pr-2 text-right font-medium">${stockPct(r.change_pct)}</td>
+      <td class="py-1 pr-2 text-right">${stockPct(r.change_5d_pct)}</td>
+      <td class="py-1 pr-2 text-right text-xs whitespace-nowrap">${escHtml(r.index || '')} ${stockPct(r.index_change_pct)}</td>
+      <td class="py-1 text-xs text-gray-400 whitespace-nowrap">${escHtml((r.session || '').slice(5))}${r.new_session === false ? ' 休市' : ''}</td>
+    </tr>`).join('');
+  const attrib = flagged.map((r) => {
+    const a = r.attribution;
+    const src = a && Array.isArray(a.sources) ? a.sources.map((x) => `<a href="${escAttr(x.url)}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">${escHtml(x.title || '来源')}</a>`).join('；') : '';
+    return `<li class="py-1"><b>${escHtml(r.name)} ${escHtml(r.symbol)} ${stockPct(r.change_pct)}</b>
+      <span class="text-xs text-gray-500">（${escHtml((r.flags || []).join('；'))}）</span><br>
+      ${a ? `<span class="text-xs px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 mr-1">${escHtml(a.category || '归因')} · 置信度${escHtml(a.confidence || '—')}</span>${escHtml(a.summary || '')}${src ? `<div class="text-xs text-gray-500 mt-0.5">来源：${src}</div>` : ''}` : '<span class="text-gray-500">归因待补</span>'}
+    </li>`;
+  }).join('');
+  return `<div class="mb-3 rounded-xl border border-amber-200 bg-amber-50/60 p-3">
+    <div class="text-sm font-semibold text-amber-900 mb-1">📈 股价追踪${flagged.length ? ` · ${flagged.length} 只波动较大` : ' · 无异常波动'}</div>
+    <div class="overflow-x-auto"><table class="w-full text-sm">
+      <thead><tr class="text-xs text-gray-400"><th class="text-left font-normal pr-2">公司</th><th class="text-right font-normal pr-2">收盘</th><th class="text-right font-normal pr-2">涨跌</th><th class="text-right font-normal pr-2">5日</th><th class="text-right font-normal pr-2">对照指数</th><th class="text-left font-normal">交易日</th></tr></thead>
+      <tbody>${rows}</tbody></table></div>
+    ${attrib ? `<ul class="mt-2 text-sm text-gray-800">${attrib}</ul>` : ''}
+  </div>`;
 }
 
 function goToTopic(id) {

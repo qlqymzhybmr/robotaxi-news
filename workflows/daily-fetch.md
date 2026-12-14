@@ -705,9 +705,50 @@ Bolt 不在 `competitors.md` 的公司清单里，Phase 1 抓不到它（X 账�
 
 ---
 
+## Phase 4b：股价追踪（自动执行，2026-12-14 新增）
+
+Phase 4 完成后执行。**每天都做、每天都在网页「每日精选」当天顶部显示**（用户要求每天提醒），不写进 daily md、不进选稿。
+
+### 跟踪哪些
+`data/stocks/watchlist.json`：Uber（UBER）、Lyft（LYFT）、小马智行（PONY + 2026.HK）、文远知行（WRD + 0800.HK）。对照指数：Uber、Lyft 用纳指，PONY、WRD 用中概互联网 ETF（KWEB），港股用恒指。
+
+### 步骤
+
+```bash
+python scripts/fetch_stocks.py fetch --date YYYY-MM-DD   # 日报日期
+```
+
+脚本取每只股票**最近一个已收盘交易日**（JST 10:30 跑时美股是前一晚、港股是前一个交易日；当天盘中的港股 K 线自动丢弃），算单日涨跌、5 日涨跌、相对对照指数的超额、成交量 / 20 日均量，写 `data/stocks/YYYY-MM-DD.json`。周末、节假日拿到的交易日和上一份相同，标「休市」，不重复要求归因。
+
+**任一条件满足 → 标 `needs_attribution`（⚠️）**，阈值在 watchlist.json：单日 ±5%；相对对照指数超额 ±4 个百分点；5 日 ±15%；成交量 ≥ 20 日均量 2.5 倍。
+
+### 归因（只对 ⚠️ 的股票做）
+1. 先看是不是板块 / 大盘行情：对照指数同向大涨大跌、同类股（PONY 与 WRD、UBER 与 LYFT）同向 → 归「板块/宏观」，写明指数涨跌
+2. 再查公司层面：财报与业绩指引、公告（SEC 8-K / 港交所公告）、新合作 / 新城市 / 牌照、融资增发配售、解禁、评级调整、做空报告、高管变动、监管调查、事故
+3. 再查关联事件：Tesla / Waymo 的重大 Robotaxi 消息常带动小马、文远；中概政策、中美关系
+4. 检索：WebSearch `"<公司英文名> stock <月 日>"`、`"<公司> 股价 <月日> 涨/跌 原因"`、`美股异动 <公司>`、`港股异动 <公司>`；新浪美股热点小时报、智通财经、富途、Investing.com 的逐日异动稿最有用
+5. 写回 `<date>.json` 对应行的 `attribution`（Python json.load/dump）：
+
+```json
+{"summary": "一两句话：主要原因 + 证据（指数涨跌、公告、新闻）", "category": "公司消息 / 板块/宏观 / 关联事件 / 资金面 / 未找到明确原因",
+ "confidence": "高 / 中 / 低", "sources": [{"title": "...", "url": "..."}], "written_at": "YYYY-MM-DD"}
+```
+
+**找不到原因就写「未找到明确原因」+ 置信度低，不要编**。只有板块数据、没有个股消息时，就写「随板块」，不要硬套某条新闻。
+
+6. 生成网页数据：`python scripts/fetch_stocks.py build`（→ `docs/data/stocks.json`，随当日提交）
+
+### 与日报的关系
+股价本身不写进 daily md。归因时发现的**公司层面新消息**（公告、财报、合作）如果是自动驾驶相关的新闻、且日报还没收，按常规标准写进日报对应公司。
+
+### 结束动作里怎么写
+一行：`股价追踪：UBER +x.x% / LYFT … / PONY … / WRD …；⚠️ PONY +6.3%（随中概板块，置信度中）`。无 ⚠️ 就写「无异常波动」。
+
+---
+
 ## Phase 5：德州 DMV 车队登记追踪（自动执行）
 
-Phase 4 完成后执行一条命令即可：
+Phase 4b 完成后执行一条命令即可：
 
 ```bash
 python scripts/track_tx_av_registrations.py
@@ -855,6 +896,7 @@ Phase 1 ~ Phase 6 全部完成后,统一告诉用户。
 - 共 X 条新闻(⭐⭐⭐ x 条 / ⭐⭐ x 条 / ⭐ x 条),写入 data/daily/YYYY-MM-DD.md
 - 自动发布:X 条已写入 docs/data/daily.json
 - 抓取源健康:正常（N 个源）/ N 个警告,详见上方
+- 股价追踪:各家涨跌一行;⚠️ 的写归因与置信度(Phase 4b)
 - 专题追踪:每个 active 专题一行（Uber CEO 访谈 / Bolt 自动驾驶 / BIS 芯片管制 …）：无新进展，或见下方单独区块
 - 德州车队登记:共 N 辆（Model Y x / Cybercab y），较昨日 +z / 无变化（DMV 永远放在新闻条目之后）
 

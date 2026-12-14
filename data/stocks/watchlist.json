@@ -1,0 +1,53 @@
+{
+  "_comment": "股价追踪清单与「需要归因」的触发规则（daily-fetch Phase 4b）。任一条件满足即标记需要归因。阈值按这几只票的日常波动定：小马、文远日常就常有 ±3–5% 的波动，所以单日门槛定在 5%，另用「相对大盘」排除普涨普跌。 美股中概（PONY、WRD）的对照指数用 KWEB（中概互联网 ETF）而不是纳指：中概股经常整体齐涨齐跌（如 2026-12-11 金龙指数涨超 2%），用纳指会把板块行情误判成个股异动。",
+  "thresholds": {
+    "day_abs_pct": 5.0,
+    "excess_vs_index_pct": 4.0,
+    "five_day_abs_pct": 15.0,
+    "volume_ratio": 2.5
+  },
+  "tickers": [
+    {
+      "name": "Uber",
+      "symbol": "UBER",
+      "market": "美股",
+      "index": "^IXIC",
+      "index_name": "纳指"
+    },
+    {
+      "name": "Lyft",
+      "symbol": "LYFT",
+      "market": "美股",
+      "index": "^IXIC",
+      "index_name": "纳指"
+    },
+    {
+      "name": "小马智行",
+      "symbol": "PONY",
+      "market": "美股",
+      "index": "KWEB",
+      "index_name": "中概互联网ETF(KWEB)"
+    },
+    {
+      "name": "小马智行",
+      "symbol": "2026.HK",
+      "market": "港股",
+      "index": "^HSI",
+      "index_name": "恒指"
+    },
+    {
+      "name": "文远知行",
+      "symbol": "WRD",
+      "market": "美股",
+      "index": "KWEB",
+      "index_name": "中概互联网ETF(KWEB)"
+    },
+    {
+      "name": "文远知行",
+      "symbol": "0800.HK",
+      "market": "港股",
+      "index": "^HSI",
+      "index_name": "恒指"
+    }
+  ]
+}

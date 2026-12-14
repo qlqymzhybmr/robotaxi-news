@@ -39,6 +39,7 @@ description: 全球 Robotaxi、L2/L4 智能驾驶、政策法规的每日新闻�
 | 2 | 国内组抓取 | 同一文件的国内 section |
 | 3 | 自动发布**全部条目**（不按 rating 过滤） | `docs/data/daily.json` |
 | 4 | **专题追踪**（长期盯的问题或对象，一个专题一个台账 `data/topics/<id>.json`：Uber CEO 访谈、Bolt 自动驾驶、BIS 芯片管制 × 智驾芯片…） | 台账 + 网页「专题追踪」tab（`docs/data/topics.json`）；结束动作每个专题一行或一块；本身是新闻的事件同时写进 daily |
+| 4b | **股价追踪**（Uber、Lyft、小马智行美股+港股、文远知行美股+港股；波动大的做归因） | `data/stocks/<date>.json` → 网页「每日精选」当天顶部「📈 股价追踪」，**每天都显示**；不写 daily md |
 | 5 | **德州 DMV 车队登记** | **每天写进 daily**，包括无变化；全部已追踪玩家合成一条 |
 | 6 | **抓取源健康告警**（流程最后一步） | **不写文件,单独提醒用户**(见下) |
 
@@ -206,6 +207,7 @@ robotaxi-news/
 │   ├── publish_daily.py         # Phase 3:把 data/daily/*.md 发布进 docs/data/daily.json(带字段断言与 ±2 天过滤)
 │   ├── roll_daily_archive.py    # 定期:把 daily.json 的旧日期滚动进归档(带条目守恒校验)
 │   ├── compress_weekly_images.py # 定期:压缩周报内联图片(PNG→WebP,幂等)
+│   ├── fetch_stocks.py          # Phase 4b:股价追踪(fetch 抓已收盘交易日并标记需归因;build → docs/data/stocks.json)
 │   ├── fetch_topics.py          # Phase 4:专题追踪召回(读 data/topics/*.json 的 recall 配置)
 │   ├── build_topics_data.py     # Phase 4:专题台账 → docs/data/topics.json(网页「专题追踪」tab)
 │   ├── track_tx_av_registrations.py # Phase 5:德州 DMV 车队登记追踪
@@ -222,6 +224,7 @@ robotaxi-news/
 │       └── ref/                 # 旧 Python/Gemini 抓取参考实现
 ├── data/
 │   ├── daily/                   # 每日抓取产物,文件名 YYYY-MM-DD.md
+│   ├── stocks/                  # Phase 4b 股价追踪：watchlist.json(清单+阈值) + 每日 <date>.json(含归因)
 │   ├── topics/                  # Phase 4 专题台账,一个专题一个 <id>.json(含原 Uber 访谈、Bolt 台账)
 │   ├── tx_av_registrations.json # Phase 5 德州车队登记历史快照
 │   ├── local_media.json         # Track B 本地媒体清单(公司 → 城市 → 站点)
@@ -234,6 +237,7 @@ robotaxi-news/
         ├── daily-archive.json   # 每日精选,更早的历史(只由 roll_daily_archive.py 维护)
         ├── weekly.json          # 周报数据(Claude 自动写入)
         ├── weekly_overrides.json # 周报人工修订 + 内联图片(网页编辑直接写 GitHub;定期跑压缩脚本)
+        ├── stocks.json          # 股价追踪(fetch_stocks.py build 生成,不手改)
         ├── topics.json          # 专题追踪(build_topics_data.py 由 data/topics/ 生成,不手改)
         ├── selections.json      # 周报选稿(网页选稿 UI 直接写 GitHub,生成周报前必须 pull)
         └── company_aliases.json # 公司名归一表(网页筛选与 publish_daily.py 共用)
