@@ -152,6 +152,7 @@ let weeklyView = 'classic';
 let topicsData = [];
 let topicUpdates = [];   // 每日精选里按日报日期显示的专题进展
 let stockDays = {};      // { 日报日期: 股价追踪数据 }
+let stockPeriods = {};   // { 日报日期: [周度 / 半月 / 月度回顾] }
 
 const GH_OWNER = 'qlqymzhybmr';
 const GH_REPO = 'robotaxi-news';
@@ -178,6 +179,7 @@ async function init() {
   topicsData = (tp && Array.isArray(tp.topics)) ? tp.topics : [];
   topicUpdates = (tp && Array.isArray(tp.updates)) ? tp.updates : [];
   ((st && Array.isArray(st.days)) ? st.days : []).forEach((x) => { if (x && x.date) stockDays[x.date] = x; });
+  ((st && Array.isArray(st.periods)) ? st.periods : []).forEach((x) => { if (x && x.date) (stockPeriods[x.date] = stockPeriods[x.date] || []).push(x); });
   companyAliases = (aliases && aliases.alias && typeof aliases.alias === 'object') ? aliases.alias : {};
   dailyData = Array.isArray(d) ? d : [];
   weeklyData = Array.isArray(w) ? w : [];
@@ -425,7 +427,7 @@ function renderDaily(dateFilter, groupFilter) {
     let items = [...(day.items || [])];
     if (groupFilter) items = items.filter((i) => i.group === groupFilter);
     if (selectedCompanies.size > 0) items = items.filter((i) => selectedCompanies.has(normalizeCompanyName(i.company)));
-    if (items.length === 0 && !topicBox(day.date) && !stockBox(day.date)) return '';
+    if (items.length === 0 && !topicBox(day.date) && !stockBox(day.date) && !periodBox(day.date)) return '';
     items.sort((a, b) => {
       // 德州 DMV 每日汇总固定排在当天最后，不按星级混进新闻中间
       if (isDmvItem(a) !== isDmvItem(b)) return isDmvItem(a) ? 1 : -1;
@@ -436,7 +438,7 @@ function renderDaily(dateFilter, groupFilter) {
     });
     totalShown += items.length;
     // 专题追踪提示只在没按公司 / 地区筛选时显示，免得和筛选结果混在一起
-    const tbox = (!groupFilter && selectedCompanies.size === 0) ? topicBox(day.date) + stockBox(day.date) : '';
+    const tbox = (!groupFilter && selectedCompanies.size === 0) ? topicBox(day.date) + periodBox(day.date) + stockBox(day.date) : '';
     return `<section class="mb-8"><h2 class="text-base font-semibold text-gray-700 mb-3 flex items-center gap-2"><span>${formatDate(day.date)}</span><span class="text-xs font-normal text-gray-400">${items.length} items</span></h2>${tbox}<div class="space-y-3">${items.map((item) => renderCard(item)).join('')}</div></section>`;
   }).join('');
   if (totalShown === 0) {
@@ -495,6 +497,30 @@ function stockBox(date) {
       <tbody>${rows}</tbody></table></div>
     ${attrib ? `<ul class="mt-2 text-sm text-gray-800">${attrib}</ul>` : ''}
   </div>`;
+}
+
+// 周一 / 1 号 / 16 号：股价周度、半月、月度回顾，单独一块放在当天日报顶部
+function periodBox(date) {
+  const ps = stockPeriods[date] || [];
+  if (!ps.length) return '';
+  const order = { month: 0, half: 1, week: 2 };
+  return ps.slice().sort((a, b) => (order[a.kind] ?? 9) - (order[b.kind] ?? 9)).map((p) => {
+    const rows = (p.rows || []).map((r) => `<tr class="border-t border-sky-100">
+        <td class="py-1 pr-2 whitespace-nowrap">${escHtml(r.name)} <span class="text-xs text-gray-400">${escHtml(r.symbol)}</span></td>
+        <td class="py-1 pr-2 text-right font-medium">${stockPct(r.return_pct)}</td>
+        <td class="py-1 pr-2 text-right text-xs whitespace-nowrap">${escHtml(r.index || '')} ${stockPct(r.index_return_pct)}</td>
+        <td class="py-1 pr-2 text-right text-xs whitespace-nowrap">最好 ${escHtml((r.best_day || [''])[0].slice(5))} ${stockPct((r.best_day || [])[1])}</td>
+        <td class="py-1 text-right text-xs whitespace-nowrap">最差 ${escHtml((r.worst_day || [''])[0].slice(5))} ${stockPct((r.worst_day || [])[1])}</td>
+      </tr>`).join('');
+    const sm = p.summary || {};
+    const drivers = (sm.drivers || []).map((d) => `<li>${escHtml((d.symbols || []).join(' / '))}：${d.url ? `<a href="${escAttr(d.url)}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">${escHtml(d.text)}</a>` : escHtml(d.text)} <span class="text-xs text-gray-400">${escHtml(d.category || '')}</span></li>`).join('');
+    return `<div class="mb-3 rounded-xl border border-sky-200 bg-sky-50/60 p-3">
+      <div class="text-sm font-semibold text-sky-900 mb-1">📊 股价${escHtml(p.label || '')} · ${escHtml(p.start)} ~ ${escHtml(p.end)}</div>
+      ${sm.text ? `<p class="text-sm text-gray-800 mb-2">${escHtml(sm.text)}${sm.confidence ? ` <span class="text-xs text-gray-500">（置信度：${escHtml(sm.confidence)}）</span>` : ''}</p>` : '<p class="text-sm text-gray-500 mb-2">总结待补</p>'}
+      <div class="overflow-x-auto"><table class="w-full text-sm"><tbody>${rows}</tbody></table></div>
+      ${drivers ? `<ul class="list-disc pl-5 mt-2 text-sm text-gray-700 space-y-0.5">${drivers}</ul>` : ''}
+    </div>`;
+  }).join('');
 }
 
 function goToTopic(id) {

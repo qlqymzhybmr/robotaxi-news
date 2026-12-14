@@ -1,7 +1,8 @@
 """股价追踪（daily-fetch Phase 4b）：Uber / Lyft / 小马智行 / 文远知行 的二级市场表现。
 
-两个子命令：
+三个子命令：
     python scripts/fetch_stocks.py fetch --date 2026-12-15   # 抓最近一个已收盘交易日，写 data/stocks/<date>.json
+    python scripts/fetch_stocks.py period --date 2026-12-15  # 周一 / 1 号 / 16 号：生成周度、半月、月度回顾
     python scripts/fetch_stocks.py build                     # 汇总 data/stocks/*.json → docs/data/stocks.json（网页用）
 
 fetch 只做计算和标记：哪只股票「波动大、需要归因」（规则见 data/stocks/watchlist.json 的 thresholds）。
@@ -146,12 +147,102 @@ def cmd_fetch(date: str) -> None:
         print(f"  ❌ {e}")
 
 
+PERIOD_DIR = DIR / "periods"
+PERIOD_LABEL = {"week": "周度回顾", "half": "半月回顾", "month": "月度回顾"}
+
+
+def due_periods(date: str) -> list:
+    """日报日期 → 当天要出的回顾 [(kind, start, end)]（含首尾的自然日区间）。
+    周一：上周一至上周日；16 号：本月 1–15 日；1 号：上月 16 日–月底（半月）+ 上月整月。"""
+    d = datetime.strptime(date, "%Y-%m-%d").date()
+    out = []
+    if d.weekday() == 0:
+        out.append(("week", d - timedelta(days=7), d - timedelta(days=1)))
+    if d.day == 16:
+        out.append(("half", d.replace(day=1), d.replace(day=15)))
+    if d.day == 1:
+        last = d - timedelta(days=1)
+        out.append(("half", last.replace(day=16), last))
+        out.append(("month", last.replace(day=1), last))
+    return out
+
+
+def cmd_period(date: str) -> None:
+    due = due_periods(date)
+    if not due:
+        print(f"{date} 不是周一 / 1 号 / 16 号，无需回顾")
+        return
+    cfg = json.loads(WATCHLIST.read_text(encoding="utf-8"))
+    series = {}
+
+    def ser(sym):
+        if sym not in series:
+            series[sym] = sessions(chart(sym))
+        return series[sym]
+
+    def ret(rows, start, end):
+        inside = [r for r in rows if start <= r[0] <= end]
+        before = [r for r in rows if r[0] < start]
+        if not inside or not before:
+            return None
+        base = before[-1][1]
+        daily = []
+        prev = base
+        for r in inside:
+            daily.append((r[0].isoformat(), pct(r[1], prev)))
+            prev = r[1]
+        return {"first_session": inside[0][0].isoformat(), "last_session": inside[-1][0].isoformat(),
+                "sessions": len(inside), "base_close": round(base, 3), "end_close": round(inside[-1][1], 3),
+                "return_pct": pct(inside[-1][1], base),
+                "high": round(max(r[1] for r in inside), 3), "low": round(min(r[1] for r in inside), 3),
+                "best_day": max(daily, key=lambda x: x[1]), "worst_day": min(daily, key=lambda x: x[1])}
+
+    # 区间内日报里写过的归因，回顾时直接引用
+    attributions = {}
+    for p in sorted(DIR.glob("20*.json")):
+        for r in json.loads(p.read_text(encoding="utf-8")).get("rows", []):
+            if r.get("attribution"):
+                attributions.setdefault(r["symbol"], []).append(
+                    {"session": r["session"], "change_pct": r["change_pct"], "summary": r["attribution"].get("summary"),
+                     "category": r["attribution"].get("category")})
+
+    PERIOD_DIR.mkdir(parents=True, exist_ok=True)
+    for kind, start, end in due:
+        rows = []
+        for t in cfg["tickers"]:
+            try:
+                r = ret(ser(t["symbol"]), start, end)
+                if r is None:
+                    continue
+                idx = ret(ser(t["index"]), start, end)
+                rows.append({"name": t["name"], "symbol": t["symbol"], "market": t["market"], **r,
+                             "index": t["index_name"], "index_return_pct": idx["return_pct"] if idx else None,
+                             "excess_pct": round(r["return_pct"] - idx["return_pct"], 2) if idx else None,
+                             "attributions": [a for a in attributions.get(t["symbol"], [])
+                                              if start.isoformat() <= a["session"] <= end.isoformat()]})
+            except Exception as e:  # noqa: BLE001
+                print(f"  ❌ {t['symbol']}: {e}")
+        path = PERIOD_DIR / f"{date}-{kind}.json"
+        old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        data = {"date": date, "kind": kind, "label": PERIOD_LABEL[kind],
+                "start": start.isoformat(), "end": end.isoformat(), "rows": rows,
+                "summary": old.get("summary")}  # 重跑保留已写好的总结
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"wrote {path.relative_to(ROOT)}  {PERIOD_LABEL[kind]} {start}~{end}")
+        for r in rows:
+            print(f"  {r['name']:<6} {r['symbol']:<8} {r['return_pct']:+7.2f}%  {r['index']} "
+                  f"{r['index_return_pct'] if r['index_return_pct'] is not None else '—'}%  "
+                  f"最好 {r['best_day'][0][5:]} {r['best_day'][1]:+.2f}%  最差 {r['worst_day'][0][5:]} {r['worst_day'][1]:+.2f}%")
+
+
 def cmd_build() -> None:
     days = []
     for p in sorted(DIR.glob("20*.json"), reverse=True)[:KEEP_DAYS_ON_WEB]:
         days.append(json.loads(p.read_text(encoding="utf-8")))
-    OUT.write_text(json.dumps({"days": days}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"wrote {OUT.relative_to(ROOT)} days={len(days)}")
+    periods = [json.loads(p.read_text(encoding="utf-8"))
+               for p in sorted(PERIOD_DIR.glob("*.json"), reverse=True)] if PERIOD_DIR.exists() else []
+    OUT.write_text(json.dumps({"days": days, "periods": periods}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"wrote {OUT.relative_to(ROOT)} days={len(days)} periods={len(periods)}")
 
 
 def main() -> None:
@@ -164,10 +255,14 @@ def main() -> None:
     f = sub.add_parser("fetch")
     f.add_argument("--date", default=datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d"),
                    help="日报日期（文件名），抓的是此刻最近一个已收盘交易日")
+    pp = sub.add_parser("period")
+    pp.add_argument("--date", default=datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d"))
     sub.add_parser("build")
     a = ap.parse_args()
     if a.cmd == "fetch":
         cmd_fetch(a.date)
+    elif a.cmd == "period":
+        cmd_period(a.date)
     else:
         cmd_build()
 

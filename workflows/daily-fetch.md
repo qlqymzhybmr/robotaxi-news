@@ -738,6 +738,30 @@ python scripts/fetch_stocks.py fetch --date YYYY-MM-DD   # 日报日期
 
 6. 生成网页数据：`python scripts/fetch_stocks.py build`（→ `docs/data/stocks.json`，随当日提交）
 
+### 周度 / 半月 / 月度回顾（2026-12-14 用户要求）
+
+**周一、每月 1 号、16 号**在日常步骤之后多做一步：
+
+```bash
+python scripts/fetch_stocks.py period --date YYYY-MM-DD
+```
+
+| 哪天 | 出什么 | 区间 |
+|---|---|---|
+| 周一 | 周度回顾 | 上周一至上周日 |
+| 16 号 | 半月回顾 | 本月 1–15 日 |
+| 1 号 | 半月回顾 + 月度回顾 | 上月 16 日–月底；上月整月 |
+
+脚本写 `data/stocks/periods/<date>-<week|half|month>.json`：每只股票的区间涨跌、对照指数涨跌、超额、区间最高最低、最好 / 最差一天，并带上区间内日报已写的归因。**Claude 再写 `summary`**（Python json.load/dump）：
+
+```json
+{"text": "3–5 句：这段时间整体怎么走、主要驱动是什么（评级、财报、关联事件、板块），各家相对对照指数强弱",
+ "drivers": [{"symbols": ["UBER","LYFT"], "text": "一句话驱动", "category": "评级调整 / 公司消息 / 板块/宏观 / 关联事件 / 未找到明确原因", "url": "..."}],
+ "confidence": "高 / 中 / 低（可分股票写）", "written_at": "YYYY-MM-DD"}
+```
+
+区间里没有日报归因的大波动（比如单日跌 6% 那天还没有这个模块），回顾时补查原因。然后 `python scripts/fetch_stocks.py build`。网页「每日精选」当天顶部会单独显示「📊 股价周度 / 半月 / 月度回顾」，结束动作里也单独成块（3–5 行）。
+
 ### 与日报的关系
 股价本身不写进 daily md。归因时发现的**公司层面新消息**（公告、财报、合作）如果是自动驾驶相关的新闻、且日报还没收，按常规标准写进日报对应公司。
 

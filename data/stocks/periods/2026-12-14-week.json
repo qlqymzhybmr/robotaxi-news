@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-14",
+  "kind": "week",
+  "label": "周度回顾",
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "rows": [
+    {
+      "name": "Uber",
+      "symbol": "UBER",
+      "market": "美股",
+      "first_session": "2026-12-07",
+      "last_session": "2026-12-11",
+      "sessions": 5,
+      "base_close": 64.56,
+      "end_close": 60.37,
+      "return_pct": -6.49,
+      "high": 63.86,
+      "low": 60.37,
+      "best_day": [
+        "2026-12-11",
+        -0.3
+      ],
+      "worst_day": [
+        "2026-12-08",
+        -2.32
+      ],
+      "index": "纳指",
+      "index_return_pct": -2.48,
+      "excess_pct": -4.01,
+      "attributions": []
+    },
+    {
+      "name": "Lyft",
+      "symbol": "LYFT",
+      "market": "美股",
+      "first_session": "2026-12-07",
+      "last_session": "2026-12-11",
+      "sessions": 5,
+      "base_close": 16.83,
+      "end_close": 14.92,
+      "return_pct": -11.35,
+      "high": 16.55,
+      "low": 14.92,
+      "best_day": [
+        "2026-12-09",
+        2.27
+      ],
+      "worst_day": [
+        "2026-12-08",
+        -6.89
+      ],
+      "index": "纳指",
+      "index_return_pct": -2.48,
+      "excess_pct": -8.87,
+      "attributions": []
+    },
+    {
+      "name": "小马智行",
+      "symbol": "PONY",
+      "market": "美股",
+      "first_session": "2026-12-07",
+      "last_session": "2026-12-11",
+      "sessions": 5,
+      "base_close": 3.12,
+      "end_close": 3.06,
+      "return_pct": -1.92,
+      "high": 3.06,
+      "low": 2.88,
+      "best_day": [
+        "2026-12-11",
+        6.25
+      ],
+      "worst_day": [
+        "2026-12-10",
+        -4.64
+      ],
+      "index": "中概互联网ETF(KWEB)",
+      "index_return_pct": 6.37,
+      "excess_pct": -8.29,
+      "attributions": [
+        {
+          "session": "2026-12-11",
+          "change_pct": 6.25,
+          "summary": "主要随中概股板块普涨，未见公司层面消息。当日纳斯达克中国金龙指数涨超 2%、中概互联网 ETF（KWEB）涨 3.27%，市场归因于国际油价大幅回落等宏观因素；小马智行涨幅高出板块约 3 个百分点，此前港股 12 月 9 日跌至上市新低，存在超跌反弹成分。",
+          "category": "板块/宏观"
+        }
+      ]
+    },
+    {
+      "name": "小马智行",
+      "symbol": "2026.HK",
+      "market": "港股",
+      "first_session": "2026-12-07",
+      "last_session": "2026-12-11",
+      "sessions": 5,
+      "base_close": 24.7,
+      "end_close": 23.4,
+      "return_pct": -5.26,
+      "high": 24.44,
+      "low": 22.8,
+      "best_day": [
+        "2026-12-10",
+        3.68
+      ],
+      "worst_day": [
+        "2026-12-09",
+        -4.36
+      ],
+      "index": "恒指",
+      "index_return_pct": -0.2,
+      "excess_pct": -5.06,
+      "attributions": []
+    },
+    {
+      "name": "文远知行",
+      "symbol": "WRD",
+      "market": "美股",
+      "first_session": "2026-12-07",
+      "last_session": "2026-12-11",
+      "sessions": 5,
+      "base_close": 3.18,
+      "end_close": 3.18,
+      "return_pct": 0.0,
+      "high": 3.19,
+      "low": 3.08,
+      "best_day": [
+        "2026-12-11",
+        3.25
+      ],
+      "worst_day": [
+        "2026-12-09",
+        -3.45
+      ],
+      "index": "中概互联网ETF(KWEB)",
+      "index_return_pct": 6.37,
+      "excess_pct": -6.37,
+      "attributions": []
+    },
+    {
+      "name": "文远知行",
+      "symbol": "0800.HK",
+      "market": "港股",
+      "first_session": "2026-12-07",
+      "last_session": "2026-12-11",
+      "sessions": 5,
+      "base_close": 8.36,
+      "end_close": 8.425,
+      "return_pct": 0.78,
+      "high": 8.425,
+      "low": 8.225,
+      "best_day": [
+        "2026-12-11",
+        2.43
+      ],
+      "worst_day": [
+        "2026-12-07",
+        -1.2
+      ],
+      "index": "恒指",
+      "index_return_pct": -0.2,
+      "excess_pct": 0.98,
+      "attributions": []
+    }
+  ],
+  "summary": {
+    "text": "Uber、Lyft 本周被「Robotaxi 冲击网约车」的担忧压着走：Wells Fargo 以 Tesla、Waymo 的 Robotaxi 威胁为由下调两家评级（Lyft 降至低配、目标价 $17→$14，Uber 目标价 $64），预测 Waymo 与 Tesla 2028 年占美国网约车市场 13%（今年约 2%）；MoffettNathanson 12月8日 把 Lyft 降至卖出（目标价 $19→$13），理由是美国订单增速放缓。Uber 跌 6.5%、连跌七天创 52 周新低，Lyft 跌 11.4%，均明显跑输纳指（−2.5%）。小马、文远美股本周基本持平，但中概互联网 ETF（KWEB）涨 6.4%，两家明显跑输板块；小马港股 12月9日 跌至上市新低、周跌 5.3%。小马、文远这周没有见到单一的公司层面利空，置信度低。",
+    "drivers": [
+      {
+        "symbols": [
+          "UBER",
+          "LYFT"
+        ],
+        "text": "Wells Fargo 以 Robotaxi 威胁下调 Uber、Lyft 评级",
+        "category": "评级调整 / 关联事件",
+        "url": "https://seekingalpha.com/news/4681579-wells-fargo-flags-tesla-robotaxi-threat-downgrades-uber-and-lyft"
+      },
+      {
+        "symbols": [
+          "LYFT"
+        ],
+        "text": "MoffettNathanson 12月8日 下调 Lyft 至卖出，目标价 $13",
+        "category": "评级调整",
+        "url": "https://stocktwits.com/news-articles/markets/equity/lyft-stock-draws-mixed-analyst-reactions-morgan-stanley-raises-price-target-moffett-nathanson-downgrades-shares-to-sell/cN50sZnR9H1"
+      },
+      {
+        "symbols": [
+          "UBER"
+        ],
+        "text": "Uber 连跌七日创 52 周新低",
+        "category": "资金面",
+        "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64088051/uber-stock-drops-to-new-52-week-low-whats-going-on"
+      },
+      {
+        "symbols": [
+          "PONY",
+          "WRD",
+          "2026.HK",
+          "0800.HK"
+        ],
+        "text": "小马、文远跑输中概板块，未见单一公司消息",
+        "category": "未找到明确原因",
+        "url": ""
+      }
+    ],
+    "confidence": "中（Uber、Lyft）/ 低（小马、文远）",
+    "written_at": "2026-12-14"
+  }
+}
