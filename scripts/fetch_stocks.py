@@ -56,6 +56,13 @@ def sessions(res: dict) -> list:
     end = meta.get("currentTradingPeriod", {}).get("regular", {}).get("end")
     if rows and end and time.time() < end and rows[-1][0] == datetime.fromtimestamp(end, tz).date():
         rows.pop()
+    # 收盘后几小时内，雅虎当天那根 K 线的 close 常为空，但 meta 已有收盘价
+    # （2026-12-15：12-14 美股因此被误判为「休市」）。交易时段已结束就用 meta 补上
+    rmt, rmp = meta.get("regularMarketTime"), meta.get("regularMarketPrice")
+    if rmt and rmp and not (end and time.time() < end):
+        rd = datetime.fromtimestamp(rmt, tz).date()
+        if not rows or rd > rows[-1][0]:
+            rows.append((rd, float(rmp), int(meta.get("regularMarketVolume") or 0)))
     # 同一天偶尔出现两根（盘后补的一根），保留最后一根
     dedup = {}
     for d, c, v in rows:
