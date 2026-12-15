@@ -701,6 +701,126 @@
       "in_daily": false,
       "note": "无关：数据中心供水供电，召回误报",
       "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20261214A01HMO00",
+      "title": "美国调整对华车用智驾芯片管制规则，相关企业推进供应链应对",
+      "source": "news.qq.com",
+      "published_at": "2026-12-14",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-15",
+      "note": "腾讯号「追寻地理」个人观点综述：复述11月19日规则关闭核验通道、台积电三星暂停部分项目（匿名供应链人士）、蔚来神玑/黑芝麻A2000获CCATS、地平线审批近收尾；无新规则或新审批"
+    },
+    {
+      "url": "https://www.eet-china.com/newsexpress/75981.html",
+      "title": "先进封装的窗口与缺口：承接受限之后，国产化为什么等不起",
+      "source": "eet-china.com",
+      "published_at": "2026-12-14",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-15",
+      "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
+    },
+    {
+      "url": "https://ee.ofweek.com/2026-12/ART-8480-2801-30716407.html",
+      "title": "突发！美对华AI全面封锁，从拦芯片到掐网线，补上最后缺口",
+      "source": "ee.ofweek.com",
+      "published_at": "2026-12-14",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-15",
+      "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
+    },
+    {
+      "url": "https://www.corporatecomplianceinsights.com/2026-year-export-controls-became-bargaining-chip/",
+      "title": "2026: The Year Export Controls Became a Bargaining Chip",
+      "source": "corporatecomplianceinsights.com",
+      "published_at": "2026-12-14",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-15",
+      "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
+    },
+    {
+      "url": "https://www.techtimes.com/articles/332544/20261214/us-imposes-quantum-export-controls-worldwide-helium-refrigerators-chip-software-need-licenses.htm",
+      "title": "US Imposes Quantum Export Controls Worldwide: Helium Refrigerators, Chip Software Need Licenses",
+      "source": "techtimes.com",
+      "published_at": "2026-12-14",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-15",
+      "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
+    },
+    {
+      "url": "https://cryptobriefing.com/bis-global-licensing-quantum-chip-technology/",
+      "title": "BIS imposes worldwide licensing rules on quantum and advanced chip technology",
+      "source": "cryptobriefing.com",
+      "published_at": "2026-12-14",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-15",
+      "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
+    },
+    {
+      "url": "https://mx.ibtimes.com/us-quantum-export-controls-5306",
+      "title": "US Imposes Worldwide Quantum Export Controls on Refrigeration and Chip Software",
+      "source": "mx.ibtimes.com",
+      "published_at": "2026-12-14",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-15",
+      "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
+    },
+    {
+      "url": "https://www.msn.com/en-ca/technology/tech-companies/chinese-automaker-li-auto-doubles-down-on-its-own-self-driving-chips-as-us-export-restrictions-intensify/ar-AA2jwwFp",
+      "title": "Chinese automaker Li Auto doubles down on its own self-driving chips as US export restrictions intensify",
+      "source": "msn.com",
+      "published_at": "2026-12-14",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-15",
+      "note": "理想加码自研智驾芯片（M100/M200）应对美国管制；原文404未核实发布时间"
+    },
+    {
+      "url": "https://wap.cj.sina.cn/pc/7x24/5278170",
+      "title": "好上好：公司功率半导体、MCU及ADAS芯片等汽车电子领域供应商以国产 ...",
+      "source": "wap.cj.sina.cn",
+      "published_at": "2026-12-14",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-15",
+      "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
+    },
+    {
+      "url": "https://www.sohu.com/a/1114661097_362225",
+      "title": "好上好回应台积电三星暂停出售：车用芯片供应商以国产为主",
+      "source": "sohu.com",
+      "published_at": "2026-12-14",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-15",
+      "note": "好上好12月14日互动平台称汽车电子（功率半导体、MCU、ADAS芯片）供应商以国产为主、影响不大；分销商表态"
+    },
+    {
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008892746",
+      "title": "Ahead of US-China Summit, China Protests US Export Controls on Semiconductor Technology",
+      "source": "news.sbs.co.kr",
+      "published_at": "2026-12-14",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-15",
+      "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
+    },
+    {
+      "url": "https://www.tmtpost.com/8240252.html",
+      "title": "Edge AI Daily 早报（12月15日）",
+      "source": "钛媒体 最新",
+      "published_at": "2026-12-15",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-15",
+      "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
     }
   ],
   "updates": [

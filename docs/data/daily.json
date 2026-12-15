@@ -1,5 +1,100 @@
 [
   {
+    "date": "2026-12-15",
+    "items": [
+      {
+        "id": "2026-12-15-001",
+        "date": "2026-12-15",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月14日，首次公布两座Robotaxi专用私有超充站，均位于奥斯汀，合计120个充电桩",
+        "summary_html": "<p>Tesla 充电官方账号 <b>@TeslaCharging</b> 于北京时间 <b>12月14日 17:45</b> 前后连发两帖：<b>\"New Private Supercharger: Austin, TX (96 stalls Robotaxi Only)\"</b> 与 <b>\"New Private Supercharger: Austin, TX (24 stalls Robotaxi Only)\"</b>，合计 <b>120个</b> 桩，只供 Robotaxi 车队使用。Sawyer Merritt 称这是 Tesla <b>\"For the first time ever\"</b> 宣布启用 Robotaxi 专用超充站。</p><p>Tesla 未公布地址。Teslarati 依据施工许可文件称，<b>96桩</b> 站点位于南奥斯汀 <b>405 E. St. Elmo Road</b> 附近，<b>24桩</b> 站点位于东北部 <b>2323 Ridgepoint Drive</b>；另有一座 <b>16桩</b> 专用站已在 Pond Springs 服务中心提交申请（媒体据许可文件，Tesla 未宣布）。Tesla 北美充电负责人 <b>Max de Zegher</b> 称：<b>\"We're building Robotaxi-only hubs that operate like a charging factory line with back-to-back sessions.\"</b> <b>此前12月1日</b>，媒体报道 Tesla 在坦帕机场附近申请建设 <b>48车位</b> 的 Robotaxi 私有充电站（12/02 已报）。</p>",
+        "source_name": "Teslarati 2026-12-14",
+        "source_url": "https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/",
+        "published_at": "2026-12-14",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-15-002",
+        "date": "2026-12-15",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月15日，Robotaxi里程计数器按扩大后的车队更新，日均里程增至~36.7万英里，累计~1,440万英里",
+        "summary_html": "<p>Sawyer Merritt 于北京时间 <b>12月15日 08:39</b> 发帖称，Tesla 更新了官网 Robotaxi 里程计数器以反映更大的车队：车队日均行驶 <b>367,000英里</b>，<b>12天前</b> 为 <b>230,000英里/天</b>（<b>+60%</b>），较两个月前约为 <b>4.3倍</b>；累计里程接近 <b>1,440万英里</b>。Nic Cruz Patane 据此换算周里程约 <b>2,573,338英里</b>。</p><p>Tesla 官网说明该计数器是按车队当前节奏 <b>估算</b> 的里程，不区分载客与空驶，也未说明是否包含湾区有安全员运营的里程。<b>此前12月2日</b>，Tesla 宣布 Robotaxi 车队累计里程超过 <b>1,000万英里</b>，当时日均 <b>~230,400英里</b>（12/03 已报）。</p>",
+        "source_name": "X @SawyerMerritt 2026-12-15",
+        "source_url": "https://x.com/SawyerMerritt/status/2132636652249980996",
+        "published_at": "2026-12-15",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-15-003",
+        "date": "2026-12-15",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月14日，官网FSD（监督版）订阅地区名单新增中国，中国官网仍只提供6.4万元买断",
+        "summary_html": "<p>据 CnEVPost 北京时间 <b>12月14日 14:44</b> 报道，Tesla 英文官网支持页面列出的 <b>FSD (Supervised) 月度订阅</b> 市场（<b>23个</b>）新增 <b>中国</b>，另一份监管进展页面也把中国列为已推出。但 Tesla 中国官网配置器仍只有 <b>6.4万元（$9,540）</b> 一次性购买的「特斯拉辅助驾驶」，<b>尚无订阅页面</b>；Tesla 中国客服称 <b>\"not yet received any related notice\"</b>。</p><p><b>此前12月4日</b>，FSD 以「特斯拉辅助驾驶」名义开始向中国大陆 AI4 车主推送，取消 3.2万元 EAP，只保留 6.4万元买断、<b>暂无订阅</b>（12/05 已报）。订阅价格与上线时间 Tesla 均未公布。以上为私家车 L2 场景。</p>",
+        "source_name": "CnEVPost 2026-12-14",
+        "source_url": "https://cnevpost.com/2026/12/14/tesla-site-adds-china-fsd-subscription-regions/",
+        "published_at": "2026-12-14",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-15-004",
+        "date": "2026-12-15",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月14日，FSD V15.1.1随假日更新扩至Model 3与Cybertruck；12月15日V15.1.2开始推送",
+        "summary_html": "<p>Sawyer Merritt 于北京时间 <b>12月14日 13:00</b> 与 <b>13:22</b> 先后称，<b>FSD V15</b> 与 <b>2026 假日更新</b> 开始向车主的 <b>Model 3</b>、<b>Cybertruck</b> 推送。据 Not a Tesla App <b>12月14日</b> 报道，固件 <b>2026.44.25.6</b> 把 <b>v15.1.1</b> 带到 Model 3、Model Y 与 Cybertruck，是 V15 首次扩展到 Model Y 以外车型；<b>Model S / X</b> 暂未获推，Musk 回复 <b>\"just a bit more polishing\"</b>，未给时间。</p><p>北京时间 <b>12月15日 08:20</b>，Sawyer Merritt 称 <b>FSD V15.1.2</b> 开始推送，<b>\"No change to release notes\"</b>。<b>此前12月13日</b>，V15.1.1 随假日更新开始向 AI4 普通车主推送（12/14 已报）。以上为私家车 L2 场景。</p>",
+        "source_name": "Not a Tesla App 2026-12-14",
+        "source_url": "https://www.notateslaapp.com/news/5197/tesla-rolls-out-fsd-v1511-to-model-3y-cybertruck-needs-more-time-for-wi",
+        "published_at": "2026-12-14",
+        "rating": 1,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-15-005",
+        "date": "2026-12-15",
+        "company": "Kodiak",
+        "company_slug": "kodiak",
+        "group": "国外",
+        "sub_group": "国外 OEM / Tier1",
+        "title": "Kodiak：12月14日，公布为IKEA在德州I-45开展每日无人驾驶干线货运，12月5日起撤下安全员",
+        "summary_html": "<p>据 TechCrunch <b>12月14日</b>（太平洋时间 15:13）报道，Kodiak AI 已在 <b>Interstate 45</b> 达拉斯—休斯顿之间为 <b>IKEA</b> 开展每日无人驾驶货运，目前 <b>1辆</b> 卡车，驾驶位无安全员；<b>\"Until December 5, those trucks always had a human safety operator behind the wheel.\"</b> The Verge 称首趟无人运输于 <b>12月5日</b> 完成。Kodiak 自有并运营车辆，以第三方承运商身份为 IKEA 提供 <b>卡车即服务（Trucking as a Service）</b>。</p><p>双方此前 <b>4年</b> 有人监督测试累计 <b>800,000英里</b>、<b>近1,400车次</b>。Kodiak 计划 <b>2026年底</b> 前在公路上运营 <b>5辆</b> 无人卡车，部分可能服务其他客户；夜间线路先行，2027年向全天候扩展（The Verge 等报道）。CEO <b>Don Burnette</b> 未给出车队扩张时间表。</p>",
+        "source_name": "TechCrunch 2026-12-14",
+        "source_url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+        "published_at": "2026-12-14",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-15-006",
+        "date": "2026-12-15",
+        "company": "行业",
+        "company_slug": "industry",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "德州 DMV：12家共登记4,713辆，Zoox新增91辆专用车型（85→176），Waymo新增45辆（1,535→1,580）",
+        "summary_html": "<p><b>12月15日09:30前后（北京时间）</b>，逐家抓取德州 TxMCCS 官方登记快照，<b>12家请求全部成功</b>，快照日期均为当日。对比 <b>12月14日</b> 快照：<b>Zoox 新增91个VIN、移除0个</b>，VIN 前缀均为 <b>7Z00XVHX</b>（与既有 Zoox 自研 <b>专用车型</b> 一致，按 VIN 前缀推断），专用车型由 <b>39辆增至130辆</b>，Highlander 改装车维持 <b>46辆</b>；<b>Waymo 新增45个VIN、移除0个</b>，其中 <b>24个</b> 前缀 <b>SADHW2S1</b>（I-PACE）、<b>21个</b> 前缀 <b>L6TZB1G1</b>（RT，Zeekr/Ojai），I-PACE <b>916</b> / RT <b>664</b>。其余 10 家新增、移除 VIN 均为 <b>0</b>。</p><p><b>Tesla Robotaxi 2,295辆</b>（Cybercab <b>1,561</b> / Model Y <b>734</b>，沿用此前按 VIN 前缀推断的分布）、<b>Waymo 1,580辆</b>、Avride 344、<b>Zoox 176辆</b>、Aurora 91、Gatik AI 64、Nuro 47、Kodiak Robotics 36、Torc Robotics 32、May Mobility 22、Waabi Logistics 13、Bot Auto TX 13。合计 <b>4,713辆</b>，对比9月3日基线（2,111辆）净增 <b>2,602辆</b>；Zoox 较基线（44辆，其中专用车型5辆）净增 132辆。Robotaxi Tracker 于北京时间 <b>12-15 01:51</b>（Waymo）、<b>04:12</b>（Zoox）已在 X 发布同一增量，并称 Zoox 新增中 <b>60辆</b> 为 2027 款、<b>31辆</b> 为 2026 款。这是12家已追踪玩家的合计，不是全州企业普查；<b>登记车辆不等于实际运营车队</b>，官方接口不返回车型字段；登记变更发生时间无法从快照推定。</p>",
+        "source_name": "Automated Motor Vehicles：Zoox 登记接口",
+        "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies/b5672c35-0996-4364-8ac7-080ea0333d2c/automated-motor-vehicles?limit=100&offset=0",
+        "published_at": "2026-12-15",
+        "rating": 3,
+        "lang": "en"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "items": [
       {

@@ -3,10 +3,10 @@
   "companies": {
     "Waymo": {
       "latest": {
-        "date": "2026-12-14",
-        "total": 1535,
+        "date": "2026-12-15",
+        "total": 1580,
         "by_model": {
-          "?": 1535
+          "?": 1580
         },
         "vins": [
           "L6TZB1G10SU006531",
@@ -84,6 +84,7 @@
           "L6TZB1G10TU049686",
           "L6TZB1G10TU049963",
           "L6TZB1G10TU051874",
+          "L6TZB1G10TU059778",
           "L6TZB1G11TU005289",
           "L6TZB1G11TU005311",
           "L6TZB1G11TU007303",
@@ -136,6 +137,7 @@
           "L6TZB1G11TU044996",
           "L6TZB1G11TU045372",
           "L6TZB1G11TU045503",
+          "L6TZB1G11TU045940",
           "L6TZB1G11TU047090",
           "L6TZB1G11TU047381",
           "L6TZB1G11TU047963",
@@ -148,6 +150,8 @@
           "L6TZB1G11TU051396",
           "L6TZB1G11TU051429",
           "L6TZB1G11TU051897",
+          "L6TZB1G11TU053617",
+          "L6TZB1G11TU059529",
           "L6TZB1G12SU026893",
           "L6TZB1G12TU005253",
           "L6TZB1G12TU005298",
@@ -182,6 +186,7 @@
           "L6TZB1G12TU021873",
           "L6TZB1G12TU022375",
           "L6TZB1G12TU022814",
+          "L6TZB1G12TU022960",
           "L6TZB1G12TU023087",
           "L6TZB1G12TU023218",
           "L6TZB1G12TU023526",
@@ -207,6 +212,7 @@
           "L6TZB1G12TU047504",
           "L6TZB1G12TU049186",
           "L6TZB1G12TU050743",
+          "L6TZB1G12TU050872",
           "L6TZB1G13SU028636",
           "L6TZB1G13SU029821",
           "L6TZB1G13SU030743",
@@ -258,7 +264,10 @@
           "L6TZB1G13TU048242",
           "L6TZB1G13TU048404",
           "L6TZB1G13TU049357",
+          "L6TZB1G13TU050265",
+          "L6TZB1G13TU051433",
           "L6TZB1G13TU051643",
+          "L6TZB1G13TU051948",
           "L6TZB1G13TU052288",
           "L6TZB1G14SU030220",
           "L6TZB1G14SU030475",
@@ -315,6 +324,7 @@
           "L6TZB1G14TU047682",
           "L6TZB1G14TU048038",
           "L6TZB1G14TU050078",
+          "L6TZB1G14TU051604",
           "L6TZB1G15SU026578",
           "L6TZB1G15SU028279",
           "L6TZB1G15SU029819",
@@ -414,6 +424,7 @@
           "L6TZB1G16TU041396",
           "L6TZB1G16TU043374",
           "L6TZB1G16TU043441",
+          "L6TZB1G16TU045481",
           "L6TZB1G16TU047408",
           "L6TZB1G16TU048039",
           "L6TZB1G16TU048283",
@@ -427,6 +438,7 @@
           "L6TZB1G16TU051393",
           "L6TZB1G16TU051524",
           "L6TZB1G16TU051569",
+          "L6TZB1G16TU052284",
           "L6TZB1G16TU052754",
           "L6TZB1G17SU025979",
           "L6TZB1G17SU025982",
@@ -470,7 +482,9 @@
           "L6TZB1G17TU043397",
           "L6TZB1G17TU044307",
           "L6TZB1G17TU044954",
+          "L6TZB1G17TU045831",
           "L6TZB1G17TU047059",
+          "L6TZB1G17TU047384",
           "L6TZB1G17TU047563",
           "L6TZB1G17TU047806",
           "L6TZB1G17TU048650",
@@ -479,6 +493,7 @@
           "L6TZB1G17TU049930",
           "L6TZB1G17TU049961",
           "L6TZB1G17TU050320",
+          "L6TZB1G17TU052066",
           "L6TZB1G18SU026591",
           "L6TZB1G18SU028289",
           "L6TZB1G18TU005208",
@@ -548,10 +563,12 @@
           "L6TZB1G18TU049354",
           "L6TZB1G18TU049645",
           "L6TZB1G18TU051525",
+          "L6TZB1G18TU052688",
           "L6TZB1G19SU028284",
           "L6TZB1G19SU030729",
           "L6TZB1G19SU031251",
           "L6TZB1G19SU031931",
+          "L6TZB1G19TU005332",
           "L6TZB1G19TU006206",
           "L6TZB1G19TU006982",
           "L6TZB1G19TU010532",
@@ -585,6 +602,7 @@
           "L6TZB1G19TU039111",
           "L6TZB1G19TU039254",
           "L6TZB1G19TU041215",
+          "L6TZB1G19TU043353",
           "L6TZB1G19TU043398",
           "L6TZB1G19TU043577",
           "L6TZB1G19TU044714",
@@ -592,6 +610,7 @@
           "L6TZB1G19TU047998",
           "L6TZB1G19TU049735",
           "L6TZB1G19TU050044",
+          "L6TZB1G19TU051680",
           "L6TZB1G19TU052070",
           "L6TZB1G1XSU025989",
           "L6TZB1G1XSU026883",
@@ -643,6 +662,7 @@
           "L6TZB1G1XTU043975",
           "L6TZB1G1XTU044463",
           "L6TZB1G1XTU044916",
+          "L6TZB1G1XTU045175",
           "L6TZB1G1XTU047735",
           "L6TZB1G1XTU047881",
           "L6TZB1G1XTU048769",
@@ -651,6 +671,7 @@
           "L6TZB1G1XTU050487",
           "L6TZB1G1XTU050649",
           "L6TZB1G1XTU050876",
+          "L6TZB1G1XTU050988",
           "L6TZB1G1XTU051994",
           "SADHW2S10M1614232",
           "SADHW2S10M1614506",
@@ -693,6 +714,7 @@
           "SADHW2S10R1637629",
           "SADHW2S10R1637680",
           "SADHW2S10R1637923",
+          "SADHW2S10R1637954",
           "SADHW2S10R1638277",
           "SADHW2S10R1638327",
           "SADHW2S10R1638361",
@@ -713,6 +735,7 @@
           "SADHW2S10R1640966",
           "SADHW2S10R1641230",
           "SADHW2S10R1641373",
+          "SADHW2S10R1641583",
           "SADHW2S10R1641647",
           "SADHW2S10R1641650",
           "SADHW2S10R1641695",
@@ -735,6 +758,7 @@
           "SADHW2S10R1642331",
           "SADHW2S10R1642345",
           "SADHW2S10R1642362",
+          "SADHW2S10R1642376",
           "SADHW2S10R1642393",
           "SADHW2S10R1642409",
           "SADHW2S10R1642460",
@@ -817,6 +841,7 @@
           "SADHW2S11R1641754",
           "SADHW2S11R1641785",
           "SADHW2S11R1641821",
+          "SADHW2S11R1641902",
           "SADHW2S11R1641950",
           "SADHW2S11R1642127",
           "SADHW2S11R1642144",
@@ -874,6 +899,7 @@
           "SADHW2S12R1638216",
           "SADHW2S12R1638300",
           "SADHW2S12R1638488",
+          "SADHW2S12R1638507",
           "SADHW2S12R1638717",
           "SADHW2S12R1638815",
           "SADHW2S12R1638877",
@@ -894,6 +920,7 @@
           "SADHW2S12R1641035",
           "SADHW2S12R1641195",
           "SADHW2S12R1641665",
+          "SADHW2S12R1641715",
           "SADHW2S12R1641746",
           "SADHW2S12R1641794",
           "SADHW2S12R1641973",
@@ -901,10 +928,12 @@
           "SADHW2S12R1642055",
           "SADHW2S12R1642086",
           "SADHW2S12R1642105",
+          "SADHW2S12R1642167",
           "SADHW2S12R1642279",
           "SADHW2S12R1642427",
           "SADHW2S12R1642461",
           "SADHW2S12R1642492",
+          "SADHW2S12R1642508",
           "SADHW2S12R1642511",
           "SADHW2S12R1642556",
           "SADHW2S12R1642587",
@@ -1114,6 +1143,7 @@
           "SADHW2S15R1640154",
           "SADHW2S15R1640185",
           "SADHW2S15R1640381",
+          "SADHW2S15R1640428",
           "SADHW2S15R1640638",
           "SADHW2S15R1640865",
           "SADHW2S15R1640915",
@@ -1158,6 +1188,7 @@
           "SADHW2S16M1617278",
           "SADHW2S16M1617569",
           "SADHW2S16R1634055",
+          "SADHW2S16R1634797",
           "SADHW2S16R1634816",
           "SADHW2S16R1635304",
           "SADHW2S16R1635349",
@@ -1204,9 +1235,11 @@
           "SADHW2S16R1640471",
           "SADHW2S16R1640504",
           "SADHW2S16R1640647",
+          "SADHW2S16R1640695",
           "SADHW2S16R1640728",
           "SADHW2S16R1640809",
           "SADHW2S16R1640857",
+          "SADHW2S16R1640874",
           "SADHW2S16R1641071",
           "SADHW2S16R1641104",
           "SADHW2S16R1641197",
@@ -1214,7 +1247,11 @@
           "SADHW2S16R1641474",
           "SADHW2S16R1641586",
           "SADHW2S16R1641698",
+          "SADHW2S16R1641846",
+          "SADHW2S16R1641913",
+          "SADHW2S16R1641975",
           "SADHW2S16R1642219",
+          "SADHW2S16R1642236",
           "SADHW2S16R1642270",
           "SADHW2S16R1642298",
           "SADHW2S16R1642320",
@@ -1270,8 +1307,11 @@
           "SADHW2S17R1639376",
           "SADHW2S17R1639474",
           "SADHW2S17R1639569",
+          "SADHW2S17R1639636",
           "SADHW2S17R1639720",
+          "SADHW2S17R1640124",
           "SADHW2S17R1640172",
+          "SADHW2S17R1640303",
           "SADHW2S17R1640379",
           "SADHW2S17R1640480",
           "SADHW2S17R1640625",
@@ -1355,6 +1395,7 @@
           "SADHW2S18R1640293",
           "SADHW2S18R1640469",
           "SADHW2S18R1640682",
+          "SADHW2S18R1640763",
           "SADHW2S18R1640861",
           "SADHW2S18R1641069",
           "SADHW2S18R1641086",
@@ -1370,6 +1411,7 @@
           "SADHW2S18R1642013",
           "SADHW2S18R1642030",
           "SADHW2S18R1642089",
+          "SADHW2S18R1642092",
           "SADHW2S18R1642108",
           "SADHW2S18R1642125",
           "SADHW2S18R1642366",
@@ -1481,6 +1523,7 @@
           "SADHW2S1XM1617414",
           "SADHW2S1XM1617638",
           "SADHW2S1XR1634625",
+          "SADHW2S1XR1634852",
           "SADHW2S1XR1634866",
           "SADHW2S1XR1635290",
           "SADHW2S1XR1635743",
@@ -1517,6 +1560,7 @@
           "SADHW2S1XR1640019",
           "SADHW2S1XR1640652",
           "SADHW2S1XR1640943",
+          "SADHW2S1XR1640988",
           "SADHW2S1XR1641025",
           "SADHW2S1XR1641042",
           "SADHW2S1XR1641123",
@@ -1532,6 +1576,7 @@
           "SADHW2S1XR1641753",
           "SADHW2S1XR1641817",
           "SADHW2S1XR1641851",
+          "SADHW2S1XR1641977",
           "SADHW2S1XR1642014",
           "SADHW2S1XR1642112",
           "SADHW2S1XR1642143",
@@ -3371,12 +3416,73 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-15",
+          "total": 1580,
+          "by_model": {
+            "?": 1580
+          },
+          "added_vins": [
+            "L6TZB1G10TU059778",
+            "L6TZB1G11TU045940",
+            "L6TZB1G11TU053617",
+            "L6TZB1G11TU059529",
+            "L6TZB1G12TU022960",
+            "L6TZB1G12TU050872",
+            "L6TZB1G13TU050265",
+            "L6TZB1G13TU051433",
+            "L6TZB1G13TU051948",
+            "L6TZB1G14TU051604",
+            "L6TZB1G16TU045481",
+            "L6TZB1G16TU052284",
+            "L6TZB1G17TU045831",
+            "L6TZB1G17TU047384",
+            "L6TZB1G17TU052066",
+            "L6TZB1G18TU052688",
+            "L6TZB1G19TU005332",
+            "L6TZB1G19TU043353",
+            "L6TZB1G19TU051680",
+            "L6TZB1G1XTU045175",
+            "L6TZB1G1XTU050988",
+            "SADHW2S10R1637954",
+            "SADHW2S10R1641583",
+            "SADHW2S10R1642376",
+            "SADHW2S11R1641902",
+            "SADHW2S12R1638507",
+            "SADHW2S12R1641715",
+            "SADHW2S12R1642167",
+            "SADHW2S12R1642508",
+            "SADHW2S15R1640428",
+            "SADHW2S16R1634797",
+            "SADHW2S16R1640695",
+            "SADHW2S16R1640874",
+            "SADHW2S16R1641846",
+            "SADHW2S16R1641913",
+            "SADHW2S16R1641975",
+            "SADHW2S16R1642236",
+            "SADHW2S17R1639636",
+            "SADHW2S17R1640124",
+            "SADHW2S17R1640303",
+            "SADHW2S18R1640763",
+            "SADHW2S18R1642092",
+            "SADHW2S1XR1634852",
+            "SADHW2S1XR1640988",
+            "SADHW2S1XR1641977"
+          ],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {
+              "?": 45
+            },
+            "removed_count": 0
+          }
         }
       ]
     },
     "Tesla Robotaxi": {
       "latest": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "total": 2295,
         "by_model": {
           "?": 2295
@@ -8614,12 +8720,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-15",
+          "total": 2295,
+          "by_model": {
+            "?": 2295
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Avride": {
       "latest": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "total": 344,
         "by_model": {
           "?": 344
@@ -10116,12 +10235,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-15",
+          "total": 344,
+          "by_model": {
+            "?": 344
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Aurora": {
       "latest": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "total": 91,
         "by_model": {
           "?": 91
@@ -11463,12 +11595,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-15",
+          "total": 91,
+          "by_model": {
+            "?": 91
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Gatik AI": {
       "latest": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "total": 64,
         "by_model": {
           "?": 64
@@ -12734,12 +12879,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-15",
+          "total": 64,
+          "by_model": {
+            "?": 64
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Nuro": {
       "latest": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "total": 47,
         "by_model": {
           "?": 47
@@ -13988,15 +14146,28 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-15",
+          "total": 47,
+          "by_model": {
+            "?": 47
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Zoox": {
       "latest": {
-        "date": "2026-12-14",
-        "total": 85,
+        "date": "2026-12-15",
+        "total": 176,
         "by_model": {
-          "?": 85
+          "?": 176
         },
         "vins": [
           "5TDDGRFH0HS030588",
@@ -14045,44 +14216,135 @@
           "5TDDGRFHXKS052511",
           "5TDDGRFHXKS056302",
           "5TDDGRFHXKS062892",
+          "7Z00XVHX0TC000724",
+          "7Z00XVHX0VC000127",
+          "7Z00XVHX0VC000161",
+          "7Z00XVHX0VC000189",
+          "7Z00XVHX0VC000192",
+          "7Z00XVHX0VC000208",
           "7Z00XVHX0VC000273",
+          "7Z00XVHX0VC000323",
+          "7Z00XVHX0VC000371",
+          "7Z00XVHX0VC000497",
           "7Z00XVHX0VC000550",
+          "7Z00XVHX0VC000631",
+          "7Z00XVHX1TC000733",
+          "7Z00XVHX1TC000747",
+          "7Z00XVHX1TC000845",
           "7Z00XVHX1VC000007",
+          "7Z00XVHX1VC000203",
+          "7Z00XVHX1VC000279",
           "7Z00XVHX1VC000282",
+          "7Z00XVHX1VC000346",
           "7Z00XVHX1VC000430",
           "7Z00XVHX2RK200325",
+          "7Z00XVHX2TC000739",
+          "7Z00XVHX2TC000742",
+          "7Z00XVHX2TC000787",
           "7Z00XVHX2VC000002",
           "7Z00XVHX2VC000081",
+          "7Z00XVHX2VC000145",
+          "7Z00XVHX2VC000159",
+          "7Z00XVHX2VC000176",
           "7Z00XVHX2VC000193",
+          "7Z00XVHX2VC000209",
           "7Z00XVHX2VC000243",
           "7Z00XVHX2VC000257",
+          "7Z00XVHX2VC000260",
           "7Z00XVHX2VC000338",
+          "7Z00XVHX2VC000422",
           "7Z00XVHX2VC000470",
+          "7Z00XVHX2VC000551",
+          "7Z00XVHX2VC000565",
           "7Z00XVHX3RK200320",
+          "7Z00XVHX3TC000751",
+          "7Z00XVHX3TC000765",
+          "7Z00XVHX3TC000782",
+          "7Z00XVHX3TC000832",
+          "7Z00XVHX3VC000137",
           "7Z00XVHX3VC000168",
           "7Z00XVHX3VC000252",
           "7Z00XVHX3VC000266",
+          "7Z00XVHX3VC000283",
           "7Z00XVHX3VC000381",
+          "7Z00XVHX3VC000400",
+          "7Z00XVHX3VC000476",
+          "7Z00XVHX3VC000526",
+          "7Z00XVHX3VC000591",
           "7Z00XVHX4RK200326",
+          "7Z00XVHX4TC000726",
+          "7Z00XVHX4TC000841",
+          "7Z00XVHX4VC000017",
+          "7Z00XVHX4VC000132",
+          "7Z00XVHX4VC000177",
+          "7Z00XVHX4VC000194",
           "7Z00XVHX4VC000244",
+          "7Z00XVHX4VC000387",
+          "7Z00XVHX4VC000423",
+          "7Z00XVHX4VC000440",
+          "7Z00XVHX4VC000664",
+          "7Z00XVHX5TC000847",
+          "7Z00XVHX5TC000850",
           "7Z00XVHX5VC000012",
           "7Z00XVHX5VC000057",
+          "7Z00XVHX5VC000169",
+          "7Z00XVHX5VC000236",
           "7Z00XVHX5VC000284",
           "7Z00XVHX5VC000513",
+          "7Z00XVHX5VC000527",
+          "7Z00XVHX5VC000592",
+          "7Z00XVHX6TC000730",
+          "7Z00XVHX6TC000758",
+          "7Z00XVHX6TC000825",
+          "7Z00XVHX6TC000842",
           "7Z00XVHX6VC000004",
+          "7Z00XVHX6VC000133",
           "7Z00XVHX6VC000245",
           "7Z00XVHX6VC000262",
           "7Z00XVHX6VC000276",
+          "7Z00XVHX6VC000360",
+          "7Z00XVHX6VC000388",
+          "7Z00XVHX6VC000407",
+          "7Z00XVHX6VC000410",
+          "7Z00XVHX6VC000424",
+          "7Z00XVHX6VC000438",
           "7Z00XVHX6VC000441",
           "7Z00XVHX6VC000505",
+          "7Z00XVHX6VC000584",
           "7Z00XVHX7RK200319",
           "7Z00XVHX7RK200322",
+          "7Z00XVHX7TC000722",
+          "7Z00XVHX7TC000753",
+          "7Z00XVHX7TC000767",
+          "7Z00XVHX7TC000770",
+          "7Z00XVHX7TC000817",
+          "7Z00XVHX7TC000834",
+          "7Z00XVHX7VC000156",
+          "7Z00XVHX7VC000206",
+          "7Z00XVHX7VC000285",
+          "7Z00XVHX7VC000349",
+          "7Z00XVHX7VC000433",
           "7Z00XVHX7VC000531",
+          "7Z00XVHX7VC000612",
+          "7Z00XVHX7VC000626",
+          "7Z00XVHX8TC000826",
+          "7Z00XVHX8TC000860",
           "7Z00XVHX8VC000005",
           "7Z00XVHX8VC000313",
+          "7Z00XVHX8VC000585",
+          "7Z00XVHX9TC000799",
+          "7Z00XVHX9TC000818",
           "7Z00XVHX9VC000076",
+          "7Z00XVHX9VC000157",
+          "7Z00XVHX9VC000188",
+          "7Z00XVHX9VC000207",
           "7Z00XVHX9VC000370",
           "7Z00XVHX9VC000434",
+          "7Z00XVHX9VC000627",
+          "7Z00XVHXXTC000746",
+          "7Z00XVHXXTC000827",
+          "7Z00XVHXXVC000331",
+          "7Z00XVHXXVC000409",
           "7Z00XVHXXVC000457"
         ]
       },
@@ -15339,12 +15601,119 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-15",
+          "total": 176,
+          "by_model": {
+            "?": 176
+          },
+          "added_vins": [
+            "7Z00XVHX0TC000724",
+            "7Z00XVHX0VC000127",
+            "7Z00XVHX0VC000161",
+            "7Z00XVHX0VC000189",
+            "7Z00XVHX0VC000192",
+            "7Z00XVHX0VC000208",
+            "7Z00XVHX0VC000323",
+            "7Z00XVHX0VC000371",
+            "7Z00XVHX0VC000497",
+            "7Z00XVHX0VC000631",
+            "7Z00XVHX1TC000733",
+            "7Z00XVHX1TC000747",
+            "7Z00XVHX1TC000845",
+            "7Z00XVHX1VC000203",
+            "7Z00XVHX1VC000279",
+            "7Z00XVHX1VC000346",
+            "7Z00XVHX2TC000739",
+            "7Z00XVHX2TC000742",
+            "7Z00XVHX2TC000787",
+            "7Z00XVHX2VC000145",
+            "7Z00XVHX2VC000159",
+            "7Z00XVHX2VC000176",
+            "7Z00XVHX2VC000209",
+            "7Z00XVHX2VC000260",
+            "7Z00XVHX2VC000422",
+            "7Z00XVHX2VC000551",
+            "7Z00XVHX2VC000565",
+            "7Z00XVHX3TC000751",
+            "7Z00XVHX3TC000765",
+            "7Z00XVHX3TC000782",
+            "7Z00XVHX3TC000832",
+            "7Z00XVHX3VC000137",
+            "7Z00XVHX3VC000283",
+            "7Z00XVHX3VC000400",
+            "7Z00XVHX3VC000476",
+            "7Z00XVHX3VC000526",
+            "7Z00XVHX3VC000591",
+            "7Z00XVHX4TC000726",
+            "7Z00XVHX4TC000841",
+            "7Z00XVHX4VC000017",
+            "7Z00XVHX4VC000132",
+            "7Z00XVHX4VC000177",
+            "7Z00XVHX4VC000194",
+            "7Z00XVHX4VC000387",
+            "7Z00XVHX4VC000423",
+            "7Z00XVHX4VC000440",
+            "7Z00XVHX4VC000664",
+            "7Z00XVHX5TC000847",
+            "7Z00XVHX5TC000850",
+            "7Z00XVHX5VC000169",
+            "7Z00XVHX5VC000236",
+            "7Z00XVHX5VC000527",
+            "7Z00XVHX5VC000592",
+            "7Z00XVHX6TC000730",
+            "7Z00XVHX6TC000758",
+            "7Z00XVHX6TC000825",
+            "7Z00XVHX6TC000842",
+            "7Z00XVHX6VC000133",
+            "7Z00XVHX6VC000360",
+            "7Z00XVHX6VC000388",
+            "7Z00XVHX6VC000407",
+            "7Z00XVHX6VC000410",
+            "7Z00XVHX6VC000424",
+            "7Z00XVHX6VC000438",
+            "7Z00XVHX6VC000584",
+            "7Z00XVHX7TC000722",
+            "7Z00XVHX7TC000753",
+            "7Z00XVHX7TC000767",
+            "7Z00XVHX7TC000770",
+            "7Z00XVHX7TC000817",
+            "7Z00XVHX7TC000834",
+            "7Z00XVHX7VC000156",
+            "7Z00XVHX7VC000206",
+            "7Z00XVHX7VC000285",
+            "7Z00XVHX7VC000349",
+            "7Z00XVHX7VC000433",
+            "7Z00XVHX7VC000612",
+            "7Z00XVHX7VC000626",
+            "7Z00XVHX8TC000826",
+            "7Z00XVHX8TC000860",
+            "7Z00XVHX8VC000585",
+            "7Z00XVHX9TC000799",
+            "7Z00XVHX9TC000818",
+            "7Z00XVHX9VC000157",
+            "7Z00XVHX9VC000188",
+            "7Z00XVHX9VC000207",
+            "7Z00XVHX9VC000627",
+            "7Z00XVHXXTC000746",
+            "7Z00XVHXXTC000827",
+            "7Z00XVHXXVC000331",
+            "7Z00XVHXXVC000409"
+          ],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {
+              "?": 91
+            },
+            "removed_count": 0
+          }
         }
       ]
     },
     "Kodiak Robotics": {
       "latest": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "total": 36,
         "by_model": {
           "?": 36
@@ -16608,12 +16977,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-15",
+          "total": 36,
+          "by_model": {
+            "?": 36
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Torc Robotics": {
       "latest": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "total": 32,
         "by_model": {
           "?": 32
@@ -17847,12 +18229,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-15",
+          "total": 32,
+          "by_model": {
+            "?": 32
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "May Mobility": {
       "latest": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "total": 22,
         "by_model": {
           "?": 22
@@ -19027,12 +19422,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-15",
+          "total": 22,
+          "by_model": {
+            "?": 22
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Waabi Logistics": {
       "latest": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "total": 13,
         "by_model": {
           "?": 13
@@ -20296,12 +20704,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-15",
+          "total": 13,
+          "by_model": {
+            "?": 13
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Bot Auto TX": {
       "latest": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "total": 13,
         "by_model": {
           "?": 13
@@ -21457,6 +21878,19 @@
         },
         {
           "date": "2026-12-14",
+          "total": 13,
+          "by_model": {
+            "?": 13
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
+        },
+        {
+          "date": "2026-12-15",
           "total": 13,
           "by_model": {
             "?": 13

@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T09:45:00+08:00",
+  "rows": [
+    {
+      "name": "Uber",
+      "symbol": "UBER",
+      "market": "美股",
+      "currency": "USD",
+      "session": "2026-12-14",
+      "close": 60.23,
+      "prev_close": 60.37,
+      "change_pct": -0.23,
+      "change_5d_pct": -5.68,
+      "volume_ratio": 1.2,
+      "index": "纳指",
+      "index_change_pct": -1.18,
+      "excess_pct": 0.95,
+      "new_session": true,
+      "needs_attribution": false,
+      "flags": [],
+      "attribution": null
+    },
+    {
+      "name": "Lyft",
+      "symbol": "LYFT",
+      "market": "美股",
+      "currency": "USD",
+      "session": "2026-12-14",
+      "close": 14.86,
+      "prev_close": 14.92,
+      "change_pct": -0.4,
+      "change_5d_pct": -10.21,
+      "volume_ratio": 0.81,
+      "index": "纳指",
+      "index_change_pct": -1.18,
+      "excess_pct": 0.78,
+      "new_session": true,
+      "needs_attribution": false,
+      "flags": [],
+      "attribution": null
+    },
+    {
+      "name": "小马智行",
+      "symbol": "PONY",
+      "market": "美股",
+      "currency": "USD",
+      "session": "2026-12-14",
+      "close": 3.0,
+      "prev_close": 3.06,
+      "change_pct": -1.96,
+      "change_5d_pct": 0.33,
+      "volume_ratio": 0.86,
+      "index": "中概互联网ETF(KWEB)",
+      "index_change_pct": -1.7,
+      "excess_pct": -0.26,
+      "new_session": true,
+      "needs_attribution": false,
+      "flags": [],
+      "attribution": null
+    },
+    {
+      "name": "小马智行",
+      "symbol": "2026.HK",
+      "market": "港股",
+      "currency": "HKD",
+      "session": "2026-12-14",
+      "close": 25.5,
+      "prev_close": 23.4,
+      "change_pct": 8.97,
+      "change_5d_pct": 4.34,
+      "volume_ratio": 1.56,
+      "index": "恒指",
+      "index_change_pct": 0.47,
+      "excess_pct": 8.5,
+      "new_session": true,
+      "needs_attribution": true,
+      "flags": [
+        "单日 +8.97%",
+        "跑赢大盘 +8.50 个百分点"
+      ],
+      "attribution": {
+        "summary": "12月14日港股汽车与智驾板块走强（恒指 +0.47%、恒生科技 +2.04%，同日文远知行港股 +5.76%、长城汽车涨约15%），券商点评把催化归于中央经济工作会议「优化消费品以旧换新」与特斯拉FSD（监督版）入华带动的智驾付费预期；未见小马智行当日公告或新业务消息，盘中报道仅复述其北上广深运营等背景。同日美股 PONY -1.96%，未延续。归为随板块。",
+        "category": "板块/宏观",
+        "confidence": "中",
+        "sources": [
+          {
+            "title": "财闻网：以旧换新预期企稳叠加FSD入华，智驾商业模式变革预期升温（12-14 11:33）",
+            "url": "https://www.caiwennews.com/article/1747553.shtml"
+          },
+          {
+            "title": "财闻网：小马智行-W盘中涨超5%（12-14 10:21）",
+            "url": "https://www.caiwennews.com/article/1747372.shtml"
+          },
+          {
+            "title": "同花顺：港股日成交缩量至1722亿港元",
+            "url": "http://stock.10jqka.com.cn/20261214/c682868525.shtml"
+          }
+        ],
+        "written_at": "2026-12-15"
+      }
+    },
+    {
+      "name": "文远知行",
+      "symbol": "WRD",
+      "market": "美股",
+      "currency": "USD",
+      "session": "2026-12-14",
+      "close": 3.14,
+      "prev_close": 3.18,
+      "change_pct": -1.26,
+      "change_5d_pct": -1.57,
+      "volume_ratio": 0.62,
+      "index": "中概互联网ETF(KWEB)",
+      "index_change_pct": -1.7,
+      "excess_pct": 0.44,
+      "new_session": true,
+      "needs_attribution": false,
+      "flags": [],
+      "attribution": null
+    },
+    {
+      "name": "文远知行",
+      "symbol": "0800.HK",
+      "market": "港股",
+      "currency": "HKD",
+      "session": "2026-12-14",
+      "close": 8.91,
+      "prev_close": 8.425,
+      "change_pct": 5.76,
+      "change_5d_pct": 7.87,
+      "volume_ratio": 2.03,
+      "index": "恒指",
+      "index_change_pct": 0.47,
+      "excess_pct": 5.29,
+      "new_session": true,
+      "needs_attribution": true,
+      "flags": [
+        "单日 +5.76%",
+        "跑赢大盘 +5.29 个百分点"
+      ],
+      "attribution": {
+        "summary": "随港股智驾/汽车板块上涨（恒指 +0.47%、恒生科技 +2.04%，小马智行港股同日 +8.97%）。盘中异动稿列出的个股因素为华龙证券汽车行业点评点名推荐，以及 WeRide GENESIS 2.0 世界模型——后者为 12月9日 已发布的旧消息，非当日新事件。同日美股 WRD -1.26%。",
+        "category": "板块/宏观",
+        "confidence": "中",
+        "sources": [
+          {
+            "title": "财闻网/同花顺：文远知行-W盘中涨超6%，发布世界模型2.0并获券商推荐（12-14 10:33）",
+            "url": "http://stock.10jqka.com.cn/20261214/c682836099.shtml"
+          },
+          {
+            "title": "AASTOCKS：文远知行－W(00800) 股价上升",
+            "url": "https://www.aastocks.com/sc/stocks/news/aamm-content/aar2612141646/price-risen"
+          }
+        ],
+        "written_at": "2026-12-15"
+      }
+    }
+  ],
+  "errors": []
+}
