@@ -228,6 +228,16 @@
       "as_of": "2026-12-08",
       "basis": "晚点：业内正等着看小米的 3nm 芯片能否通过审查",
       "url": "https://tech.ifeng.com/c/8ygngBLtIe2"
+    },
+    {
+      "company": "地平线",
+      "chip": "星空 S6P",
+      "node": "5nm",
+      "foundry": "未披露",
+      "status": "已确认不受 11月19日 BIS 新规影响，可正常生产和发货（原文未说明是否取得 CCATS）",
+      "as_of": "2026-12-15",
+      "basis": "余凯 12-15 发文：经与上游供应链及合规方沟通验证，12月11日确认；称可能是中国第三方独立智驾芯片公司几乎唯一正式确认可正常供货的数百 T 级已量产城区 NoA 芯片",
+      "url": "https://tech.ifeng.com/c/8ysfQpK7fuE"
     }
   ],
   "assessment": {
@@ -340,6 +350,14 @@
       "signal": "approve",
       "source": "IT之家（转述于涛发文）",
       "url": "https://www.ithome.com/1/039/502.htm",
+      "verified": "media"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "地平线余凯称 12月11日已确认 5nm 星空芯片 S6P（650 TOPS）不受 BIS 11月19日新规影响，可正常生产发货；12月18日技术生态大会公布更多细节",
+      "signal": "approve",
+      "source": "凤凰网 / IT之家（转述余凯发文）",
+      "url": "https://tech.ifeng.com/c/8ysfQpK7fuE",
       "verified": "media"
     }
   ],
@@ -821,6 +839,136 @@
       "in_daily": false,
       "first_seen": "2026-12-15",
       "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+      "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+      "source": "Federal Register · BIS",
+      "published_at": "2026-12-15",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-16",
+      "note": "量子与半导体技术出口管制新规（Federal Register 2026-25447）及解读，不涉及车规智驾芯片，不改变判断"
+    },
+    {
+      "url": "https://www.forbes.com/sites/guneyyildiz/2026/12/15/the-us-is-holding-its-chip-curbs-at-the-g20-where-ai-computing-goes-next/",
+      "title": "The US Is Holding Its Chip Curbs At The G20. Where AI Computing Goes Next",
+      "source": "forbes.com",
+      "published_at": "2026-12-15",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-16",
+      "note": "评论稿/科普/无关（CCATS 科普、利通电子、日本设备股、G20 等），不改变判断"
+    },
+    {
+      "url": "https://thenextweb.com/news/quantum-export-controls-helium-cooling-backside-power-chips",
+      "title": "US now requires export licences for four quantum and chip technologies",
+      "source": "thenextweb.com",
+      "published_at": "2026-12-15",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-16",
+      "note": "量子与半导体技术出口管制新规（Federal Register 2026-25447）及解读，不涉及车规智驾芯片，不改变判断"
+    },
+    {
+      "url": "https://www.caixin.com/2026-12-15/102515759.html",
+      "title": "中国商务部解除一德企业出口管制 涉及荷兰光刻机巨头供应链",
+      "source": "财新 最新",
+      "published_at": "2026-12-15",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-16",
+      "note": "评论稿/科普/无关（CCATS 科普、利通电子、日本设备股、G20 等），不改变判断"
+    },
+    {
+      "url": "https://www.strtrade.com/trade-news-resources/str-trade-report/december/new-export-controls-on-quantum-and-semiconductor-technologies",
+      "title": "New Export Controls on Quantum and Semiconductor Technologies",
+      "source": "strtrade.com",
+      "published_at": "2026-12-15",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-16",
+      "note": "量子与半导体技术出口管制新规（Federal Register 2026-25447）及解读，不涉及车规智驾芯片，不改变判断"
+    },
+    {
+      "url": "https://www.livemint.com/news/world/explained-why-is-us-tightening-quantum-and-semiconductor-tech-export-control-but-plans-to-exempt-india-from-curbs-11797357727532.html",
+      "title": "Explained: Why is US tightening quantum and semiconductor tech export control but plans to exempt India from curbs?",
+      "source": "livemint.com",
+      "published_at": "2026-12-15",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-16",
+      "note": "量子与半导体技术出口管制新规（Federal Register 2026-25447）及解读，不涉及车规智驾芯片，不改变判断"
+    },
+    {
+      "url": "https://tech.ifeng.com/c/8ysfQpK7fuE",
+      "title": "地平线余凯：已确认星空芯片S6P在美国BIS新规之下不受影响，可正常 ...",
+      "source": "tech.ifeng.com",
+      "published_at": "2026-12-15",
+      "signal": "approve",
+      "in_daily": true,
+      "first_seen": "2026-12-16",
+      "note": "余凯 12-15 晚发文：12月11日确认 S6P（5nm，650 TOPS）不受 11月19日 BIS 新规影响，可正常生产发货；同事件另有凤凰网、网通社、IT之家、新浪等报道"
+    },
+    {
+      "url": "https://www.etnet.com.hk/www/eng/futures/futures_news_detail.php?newsid=20261215999",
+      "title": "HKEX and HKMA launch digital payment solution for post-market trading of derivatives; Nvidia reportedly suspends shipping compliant chips to China",
+      "source": "etnet.com.hk",
+      "published_at": "2026-12-15",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-16",
+      "note": "评论稿/科普/无关（CCATS 科普、利通电子、日本设备股、G20 等），不改变判断"
+    },
+    {
+      "url": "https://cj.sina.com.cn/articles/view/4062110281/f21ee249072031w22",
+      "title": "图灵芯片提前一年申请CCATS，合规成本有多高？",
+      "source": "cj.sina.com.cn",
+      "published_at": "2026-12-15",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-16",
+      "note": "评论稿/科普/无关（CCATS 科普、利通电子、日本设备股、G20 等），不改变判断"
+    },
+    {
+      "url": "https://www.caixin.com/2026-12-15/102515816.html",
+      "title": "利通电子董事长邵树伟辞职 此前被美方指控违反芯片出口管制",
+      "source": "财新 最新",
+      "published_at": "2026-12-15",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-16",
+      "note": "评论稿/科普/无关（CCATS 科普、利通电子、日本设备股、G20 等），不改变判断"
+    },
+    {
+      "url": "https://cj.sina.com.cn/articles/view/8200419570/1e8c878f207201jbty",
+      "title": "CCATS认证到底是什么，为啥能保芯片供应不受限？",
+      "source": "cj.sina.com.cn",
+      "published_at": "2026-12-15",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-16",
+      "note": "评论稿/科普/无关（CCATS 科普、利通电子、日本设备股、G20 等），不改变判断"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/china-exposed-japan-chip-gear-stocks-at-risk-on-us-trade-curbs",
+      "title": "China-Exposed Japan Chip Gear Stocks at Risk on US Trade Curbs",
+      "source": "bloomberg.com",
+      "published_at": "2026-12-15",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-16",
+      "note": "评论稿/科普/无关（CCATS 科普、利通电子、日本设备股、G20 等），不改变判断"
+    },
+    {
+      "url": "https://www.36kr.com/newsflashes/4114170218645256",
+      "title": "国产高端算力新品密集发布，产业走向系统深层次协同",
+      "source": "36氪 快讯",
+      "published_at": "2026-12-16",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-16",
+      "note": "评论稿/科普/无关（CCATS 科普、利通电子、日本设备股、G20 等），不改变判断"
     }
   ],
   "updates": [
@@ -830,6 +978,13 @@
       "signal": "approve",
       "url": "https://www.ithome.com/1/039/502.htm",
       "judgment_changed": true
+    },
+    {
+      "date": "2026-12-16",
+      "summary": "12月15日，地平线余凯称已于12月11日确认 5nm 星空芯片 S6P 不受 BIS 11月19日新规影响、可正常生产发货（首个独立智驾芯片公司的同类确认）；判断未变，仍为「正常申报能拿到，主要是时间问题」",
+      "signal": "approve",
+      "url": "https://tech.ifeng.com/c/8ysfQpK7fuE",
+      "judgment_changed": false
     }
   ]
 }

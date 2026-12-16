@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T09:31:04+08:00",
+  "rows": [
+    {
+      "name": "Uber",
+      "symbol": "UBER",
+      "market": "美股",
+      "currency": "USD",
+      "session": "2026-12-15",
+      "close": 57.61,
+      "prev_close": 60.23,
+      "change_pct": -4.35,
+      "change_5d_pct": -7.65,
+      "volume_ratio": 1.34,
+      "index": "纳指",
+      "index_change_pct": -0.87,
+      "excess_pct": -3.48,
+      "new_session": true,
+      "needs_attribution": false,
+      "flags": [],
+      "attribution": null
+    },
+    {
+      "name": "Lyft",
+      "symbol": "LYFT",
+      "market": "美股",
+      "currency": "USD",
+      "session": "2026-12-15",
+      "close": 14.11,
+      "prev_close": 14.86,
+      "change_pct": -5.05,
+      "change_5d_pct": -8.44,
+      "volume_ratio": 1.12,
+      "index": "纳指",
+      "index_change_pct": -0.87,
+      "excess_pct": -4.18,
+      "new_session": true,
+      "needs_attribution": true,
+      "flags": [
+        "单日 -5.05%",
+        "跑输大盘 -4.18 个百分点"
+      ],
+      "attribution": {
+        "summary": "未找到 Lyft 当日个股消息。同日 Uber -4.35% 创 52 周新低，报道归因于特斯拉 Cybercab 在奥斯汀的车费远低于 Uber 加价时段报价（博主实测对比，差距近 70%）及欧盟成员国支持特斯拉辅助驾驶系统，引发对网约车定价压力的担忧（相关报道未提及 Lyft）；纳指当日 -0.87%（核心 PPI 超预期，道指 -1.62%）。此前 12 月 8 日 MoffettNathanson、12 月 11 日 Wells Fargo 已以 Robotaxi 竞争为由下调 Lyft 评级。",
+        "category": "关联事件",
+        "confidence": "低",
+        "sources": [
+          {
+            "title": "GuruFocus：Why Uber (UBER) Stock Is Down Today: Tesla Cybercab Pricing Concerns（2026-12-15）",
+            "url": "https://www.gurufocus.com/news/9257737/why-uber-uber-stock-is-down-today-tesla-cybercab-pricing-concerns"
+          },
+          {
+            "title": "Benzinga（长桥转载）：Uber Stock Hits 52-Week Low Amid Tesla Cybercab Pricing Concerns（2026-12-15）",
+            "url": "https://longbridge.com/en/news/308830962"
+          },
+          {
+            "title": "Investing.com：Wells Fargo cuts Uber, Lyft on Tesla, Waymo robotaxi threat to U.S. rideshare（2026-12-11）",
+            "url": "https://ca.investing.com/news/stock-market-news/wells-fargo-cuts-uber-lyft-on-tesla-waymo-robotaxi-threat-to-us-rideshare-5009388"
+          },
+          {
+            "title": "每日经济新闻《投资早参》：道指跌1.62%、纳指跌0.87%，纳斯达克中国金龙指数跌1.20%（2026-12-16 07:50）",
+            "url": "https://www.nbd.com.cn/articles/2026-12-16/4679332.html"
+          }
+        ],
+        "written_at": "2026-12-16"
+      }
+    },
+    {
+      "name": "小马智行",
+      "symbol": "PONY",
+      "market": "美股",
+      "currency": "USD",
+      "session": "2026-12-15",
+      "close": 2.77,
+      "prev_close": 3.0,
+      "change_pct": -7.67,
+      "change_5d_pct": -6.42,
+      "volume_ratio": 0.75,
+      "index": "中概互联网ETF(KWEB)",
+      "index_change_pct": -1.27,
+      "excess_pct": -6.4,
+      "new_session": true,
+      "needs_attribution": true,
+      "flags": [
+        "单日 -7.67%",
+        "跑输大盘 -6.40 个百分点"
+      ],
+      "attribution": {
+        "summary": "未找到小马智行当日公告或公司消息。同日港股小马智行 -6.82%、文远知行 -7.07%，港股异动稿将智驾股齐跌与「特斯拉官网 FSD 监督版开放订阅地区名单已包含中国」相关联（特斯拉中国客服称未收到相关通知）；美股当日中概股普跌，纳斯达克中国金龙指数 -1.20%、KWEB -1.27%，WRD -4.46%。小马智行跌幅明显大于板块。",
+        "category": "关联事件",
+        "confidence": "中",
+        "sources": [
+          {
+            "title": "长桥/经济通：《异动股》小马智行文远知行齐跌 7%，特斯拉官网显示中国开放订阅 FSD 监督版（2026-12-15）",
+            "url": "https://longbridge.com/zh-HK/news/308764296"
+          },
+          {
+            "title": "每日经济新闻《投资早参》：道指跌1.62%、纳指跌0.87%，纳斯达克中国金龙指数跌1.20%（2026-12-16 07:50）",
+            "url": "https://www.nbd.com.cn/articles/2026-12-16/4679332.html"
+          }
+        ],
+        "written_at": "2026-12-16"
+      }
+    },
+    {
+      "name": "小马智行",
+      "symbol": "2026.HK",
+      "market": "港股",
+      "currency": "HKD",
+      "session": "2026-12-15",
+      "close": 23.76,
+      "prev_close": 25.5,
+      "change_pct": -6.82,
+      "change_5d_pct": -0.34,
+      "volume_ratio": 1.3,
+      "index": "恒指",
+      "index_change_pct": -0.92,
+      "excess_pct": -5.9,
+      "new_session": true,
+      "needs_attribution": true,
+      "flags": [
+        "单日 -6.82%",
+        "跑输大盘 -5.90 个百分点"
+      ],
+      "attribution": {
+        "summary": "恒指 -0.92%、恒生科技 -1.00%，小马智行与文远知行同日跌约 7%，回吐 12 月 14 日的板块涨幅（+8.97%）。异动稿将智驾股齐跌与「特斯拉官网 FSD 监督版开放订阅地区名单已包含中国」相关联，称特斯拉 FSD 入华持续挑战本土智驾概念（特斯拉中国客服称未收到相关通知）；同日佑驾创新 -1.2%、地平线机器人 -1.3%。未见小马智行当日公告。",
+        "category": "关联事件",
+        "confidence": "中",
+        "sources": [
+          {
+            "title": "长桥/经济通：《异动股》小马智行文远知行齐跌 7%，特斯拉官网显示中国开放订阅 FSD 监督版（2026-12-15）",
+            "url": "https://longbridge.com/zh-HK/news/308764296"
+          },
+          {
+            "title": "21经济网：港股收评：恒生指数跌0.92%，恒生科技指数跌1.0%（2026-12-15 16:43）",
+            "url": "https://www.21jingji.com/article/20261215/herald/e8af961da60f3505191b5f5c9019cb7d.html"
+          },
+          {
+            "title": "财闻网：小马智行-W盘中跌超6%（2026-12-15 09:47）",
+            "url": "https://www.caiwennews.com/article/1749351.shtml"
+          }
+        ],
+        "written_at": "2026-12-16"
+      }
+    },
+    {
+      "name": "文远知行",
+      "symbol": "WRD",
+      "market": "美股",
+      "currency": "USD",
+      "session": "2026-12-15",
+      "close": 3.0,
+      "prev_close": 3.14,
+      "change_pct": -4.46,
+      "change_5d_pct": -5.96,
+      "volume_ratio": 0.57,
+      "index": "中概互联网ETF(KWEB)",
+      "index_change_pct": -1.27,
+      "excess_pct": -3.19,
+      "new_session": true,
+      "needs_attribution": false,
+      "flags": [],
+      "attribution": null
+    },
+    {
+      "name": "文远知行",
+      "symbol": "0800.HK",
+      "market": "港股",
+      "currency": "HKD",
+      "session": "2026-12-15",
+      "close": 8.28,
+      "prev_close": 8.91,
+      "change_pct": -7.07,
+      "change_5d_pct": -0.24,
+      "volume_ratio": 1.37,
+      "index": "恒指",
+      "index_change_pct": -0.92,
+      "excess_pct": -6.15,
+      "new_session": true,
+      "needs_attribution": true,
+      "flags": [
+        "单日 -7.07%",
+        "跑输大盘 -6.15 个百分点"
+      ],
+      "attribution": {
+        "summary": "恒指 -0.92%、恒生科技 -1.00%，文远知行与小马智行同日跌约 7%，回吐 12 月 14 日的板块涨幅（+5.76%）。异动稿将智驾股齐跌与「特斯拉官网 FSD 监督版开放订阅地区名单已包含中国」相关联，称特斯拉 FSD 入华持续挑战本土智驾概念（特斯拉中国客服称未收到相关通知）。未见文远知行当日公告。",
+        "category": "关联事件",
+        "confidence": "中",
+        "sources": [
+          {
+            "title": "长桥/经济通：《异动股》小马智行文远知行齐跌 7%，特斯拉官网显示中国开放订阅 FSD 监督版（2026-12-15）",
+            "url": "https://longbridge.com/zh-HK/news/308764296"
+          },
+          {
+            "title": "21经济网：港股收评：恒生指数跌0.92%，恒生科技指数跌1.0%（2026-12-15 16:43）",
+            "url": "https://www.21jingji.com/article/20261215/herald/e8af961da60f3505191b5f5c9019cb7d.html"
+          }
+        ],
+        "written_at": "2026-12-16"
+      }
+    }
+  ],
+  "errors": []
+}

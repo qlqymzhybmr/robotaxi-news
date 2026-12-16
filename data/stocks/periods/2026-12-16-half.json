@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-16",
+  "kind": "half",
+  "label": "半月回顾",
+  "start": "2026-12-01",
+  "end": "2026-12-15",
+  "rows": [
+    {
+      "name": "Uber",
+      "symbol": "UBER",
+      "market": "美股",
+      "first_session": "2026-12-01",
+      "last_session": "2026-12-15",
+      "sessions": 11,
+      "base_close": 65.84,
+      "end_close": 57.61,
+      "return_pct": -12.5,
+      "high": 66.13,
+      "low": 57.61,
+      "best_day": [
+        "2026-12-02",
+        0.26
+      ],
+      "worst_day": [
+        "2026-12-15",
+        -4.35
+      ],
+      "index": "纳指",
+      "index_return_pct": -5.61,
+      "excess_pct": -6.89,
+      "attributions": []
+    },
+    {
+      "name": "Lyft",
+      "symbol": "LYFT",
+      "market": "美股",
+      "first_session": "2026-12-01",
+      "last_session": "2026-12-15",
+      "sessions": 11,
+      "base_close": 17.42,
+      "end_close": 14.11,
+      "return_pct": -19.0,
+      "high": 17.42,
+      "low": 14.11,
+      "best_day": [
+        "2026-12-09",
+        2.27
+      ],
+      "worst_day": [
+        "2026-12-08",
+        -6.89
+      ],
+      "index": "纳指",
+      "index_return_pct": -5.61,
+      "excess_pct": -13.39,
+      "attributions": []
+    },
+    {
+      "name": "小马智行",
+      "symbol": "PONY",
+      "market": "美股",
+      "first_session": "2026-12-01",
+      "last_session": "2026-12-15",
+      "sessions": 11,
+      "base_close": 3.36,
+      "end_close": 2.77,
+      "return_pct": -17.56,
+      "high": 3.37,
+      "low": 2.77,
+      "best_day": [
+        "2026-12-11",
+        6.25
+      ],
+      "worst_day": [
+        "2026-12-15",
+        -7.67
+      ],
+      "index": "中概互联网ETF(KWEB)",
+      "index_return_pct": -0.46,
+      "excess_pct": -17.1,
+      "attributions": [
+        {
+          "session": "2026-12-11",
+          "change_pct": 6.25,
+          "summary": "主要随中概股板块普涨，未见公司层面消息。当日纳斯达克中国金龙指数涨超 2%、中概互联网 ETF（KWEB）涨 3.27%，市场归因于国际油价大幅回落等宏观因素；小马智行涨幅高出板块约 3 个百分点，此前港股 12 月 9 日跌至上市新低，存在超跌反弹成分。",
+          "category": "板块/宏观"
+        }
+      ]
+    },
+    {
+      "name": "小马智行",
+      "symbol": "2026.HK",
+      "market": "港股",
+      "first_session": "2026-12-01",
+      "last_session": "2026-12-15",
+      "sessions": 11,
+      "base_close": 27.48,
+      "end_close": 23.76,
+      "return_pct": -13.54,
+      "high": 26.28,
+      "low": 22.8,
+      "best_day": [
+        "2026-12-14",
+        8.97
+      ],
+      "worst_day": [
+        "2026-12-15",
+        -6.82
+      ],
+      "index": "恒指",
+      "index_return_pct": -2.49,
+      "excess_pct": -11.05,
+      "attributions": [
+        {
+          "session": "2026-12-14",
+          "change_pct": 8.97,
+          "summary": "12月14日港股汽车与智驾板块走强（恒指 +0.47%、恒生科技 +2.04%，同日文远知行港股 +5.76%、长城汽车涨约15%），券商点评把催化归于中央经济工作会议「优化消费品以旧换新」与特斯拉FSD（监督版）入华带动的智驾付费预期；未见小马智行当日公告或新业务消息，盘中报道仅复述其北上广深运营等背景。同日美股 PONY -1.96%，未延续。归为随板块。",
+          "category": "板块/宏观"
+        }
+      ]
+    },
+    {
+      "name": "文远知行",
+      "symbol": "WRD",
+      "market": "美股",
+      "first_session": "2026-12-01",
+      "last_session": "2026-12-15",
+      "sessions": 11,
+      "base_close": 3.24,
+      "end_close": 3.0,
+      "return_pct": -7.41,
+      "high": 3.38,
+      "low": 3.0,
+      "best_day": [
+        "2026-12-03",
+        3.68
+      ],
+      "worst_day": [
+        "2026-12-04",
+        -5.92
+      ],
+      "index": "中概互联网ETF(KWEB)",
+      "index_return_pct": -0.46,
+      "excess_pct": -6.95,
+      "attributions": []
+    },
+    {
+      "name": "文远知行",
+      "symbol": "0800.HK",
+      "market": "港股",
+      "first_session": "2026-12-01",
+      "last_session": "2026-12-15",
+      "sessions": 11,
+      "base_close": 8.52,
+      "end_close": 8.28,
+      "return_pct": -2.82,
+      "high": 8.91,
+      "low": 8.225,
+      "best_day": [
+        "2026-12-14",
+        5.76
+      ],
+      "worst_day": [
+        "2026-12-15",
+        -7.07
+      ],
+      "index": "恒指",
+      "index_return_pct": -2.49,
+      "excess_pct": -0.33,
+      "attributions": [
+        {
+          "session": "2026-12-14",
+          "change_pct": 5.76,
+          "summary": "随港股智驾/汽车板块上涨（恒指 +0.47%、恒生科技 +2.04%，小马智行港股同日 +8.97%）。盘中异动稿列出的个股因素为华龙证券汽车行业点评点名推荐，以及 WeRide GENESIS 2.0 世界模型——后者为 12月9日 已发布的旧消息，非当日新事件。同日美股 WRD -1.26%。",
+          "category": "板块/宏观"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "text": "12 月 1–15 日六只股票全部下跌：UBER -12.50%、LYFT -19.00%，同期纳指 -5.61%；PONY -17.56%、WRD -7.41%，同期 KWEB -0.46%；港股小马智行 -13.54%、文远知行 -2.82%，同期恒指 -2.49%。Uber、Lyft 的主要驱动是卖方以 Waymo、特斯拉 Robotaxi 竞争为由集中下调评级（12 月 8 日 MoffettNathanson 将 Lyft 降至卖出、Uber 降至中性，当日 LYFT -6.89%；12 月 11 日 Wells Fargo 同时下调两家），12 月 15 日特斯拉 Cybercab 奥斯汀车费对比报道再压 Uber 至 52 周新低。小马智行、文远知行受特斯拉 FSD 入华消息影响反复：12 月 14 日港股智驾板块大涨（+8.97% / +5.76%），12 月 15 日因特斯拉官网 FSD 监督版订阅地区名单列入中国而双双跌约 7%。相对对照指数，LYFT（超额 -13.39 个百分点）与 PONY（-17.10）最弱，港股文远知行与恒指基本持平（-0.33）。",
+    "drivers": [
+      {
+        "symbols": [
+          "UBER",
+          "LYFT"
+        ],
+        "text": "12 月 8 日 MoffettNathanson 将 Lyft 从中性降至卖出（目标价 19→13 美元）、Uber 从买入降至中性，理由为美国出行订单增速放缓与 Robotaxi 风险；当日 LYFT -6.89%、UBER -2.32%。",
+        "category": "评级调整",
+        "url": "https://gazewire.com/economy/capital-markets/lyft-shares-slide-on-dual-downgrades-and-robotaxi-threat"
+      },
+      {
+        "symbols": [
+          "UBER",
+          "LYFT"
+        ],
+        "text": "12 月 11 日 Wells Fargo 将 Uber 降至持平（目标价 87→64 美元）、Lyft 降至低配（17→14 美元），预计 Waymo 与特斯拉 2028 年占美国网约车市场 13%。",
+        "category": "评级调整",
+        "url": "https://ca.investing.com/news/stock-market-news/wells-fargo-cuts-uber-lyft-on-tesla-waymo-robotaxi-threat-to-us-rideshare-5009388"
+      },
+      {
+        "symbols": [
+          "UBER",
+          "LYFT"
+        ],
+        "text": "12 月 15 日特斯拉 Cybercab 奥斯汀车费远低于 Uber 加价时段报价的对比报道及欧盟支持特斯拉辅助驾驶，Uber -4.35% 创 52 周新低，Lyft 同日 -5.05%（未见 Lyft 个股消息）。",
+        "category": "关联事件",
+        "url": "https://www.gurufocus.com/news/9257737/why-uber-uber-stock-is-down-today-tesla-cybercab-pricing-concerns"
+      },
+      {
+        "symbols": [
+          "2026.HK",
+          "0800.HK",
+          "PONY",
+          "WRD"
+        ],
+        "text": "12 月 14 日港股智驾/汽车板块随以旧换新预期与 FSD 入华带动的智驾付费预期走强；12 月 15 日特斯拉官网 FSD 监督版订阅地区名单列入中国，港股小马智行 -6.82%、文远知行 -7.07%，美股 PONY -7.67%、WRD -4.46%。",
+        "category": "关联事件",
+        "url": "https://longbridge.com/zh-HK/news/308764296"
+      },
+      {
+        "symbols": [
+          "PONY",
+          "2026.HK"
+        ],
+        "text": "12 月 1–9 日港股小马智行连续走低，12 月 9 日跌至上市新低；12 月 11 日美股 PONY 随中概股普涨 +6.25%（金龙指数涨超 2%）。",
+        "category": "板块/宏观",
+        "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908x1bg.html"
+      },
+      {
+        "symbols": [
+          "WRD"
+        ],
+        "text": "12 月 4 日 WRD -5.92%，当日纳指 -2.37%、KWEB -1.50%，未找到个股层面原因。",
+        "category": "未找到明确原因",
+        "url": ""
+      }
+    ],
+    "confidence": "UBER/LYFT 中（评级调整有明确报道，12 月 15 日 Lyft 无个股消息）；PONY/WRD 及港股 中（FSD 关联来自异动稿表述）；WRD 12 月 4 日 低",
+    "written_at": "2026-12-16"
+  }
+}
