@@ -969,6 +969,56 @@
       "in_daily": false,
       "first_seen": "2026-12-16",
       "note": "评论稿/科普/无关（CCATS 科普、利通电子、日本设备股、G20 等），不改变判断"
+    },
+    {
+      "url": "https://www.esmchina.com/news/14947.html",
+      "title": "合规AI芯片也断供？英伟达暂停多款产品对华交付",
+      "source": "esmchina",
+      "published_at": "2026-12-16",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-17",
+      "note": "英伟达暂停对华供应 L20、RTX PRO 5000 等数据中心/显卡类非管制芯片，及评论稿；不涉车规智驾芯片，不改变判断"
+    },
+    {
+      "url": "https://seekingalpha.com/news/4683428-lutnick-insists-commerce-department-shut-down-limitless-nvidia-chip-sales-in-2025",
+      "title": "Lutnick insists Commerce Department 'shut down limitless' Nvidia chip sales in 2025",
+      "source": "Seeking Alpha",
+      "published_at": "2026-12-16",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-17",
+      "note": "英伟达暂停对华供应 L20、RTX PRO 5000 等数据中心/显卡类非管制芯片，及评论稿；不涉车规智驾芯片，不改变判断"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20261216A0CB4I00",
+      "title": "BIS新规落地，智驾迎来洗牌机会",
+      "source": "腾讯新闻",
+      "published_at": "2026-12-16",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-17",
+      "note": "英伟达暂停对华供应 L20、RTX PRO 5000 等数据中心/显卡类非管制芯片，及评论稿；不涉车规智驾芯片，不改变判断"
+    },
+    {
+      "url": "https://www.caixin.com/2026-12-16/102516220.html",
+      "title": "英伟达暂停对华供应多款非管制芯片 涉及L20、RTX PRO 5000等产品",
+      "source": "财新",
+      "published_at": "2026-12-16",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-17",
+      "note": "英伟达暂停对华供应 L20、RTX PRO 5000 等数据中心/显卡类非管制芯片，及评论稿；不涉车规智驾芯片，不改变判断"
+    },
+    {
+      "url": "https://www.caixin.com/2026-12-17/102516294.html",
+      "title": "T早报｜英伟达暂停对华供应多款非管制芯片…",
+      "source": "财新",
+      "published_at": "2026-12-16",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-17",
+      "note": "英伟达暂停对华供应 L20、RTX PRO 5000 等数据中心/显卡类非管制芯片，及评论稿；不涉车规智驾芯片，不改变判断"
     }
   ],
   "updates": [

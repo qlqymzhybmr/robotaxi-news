@@ -287,6 +287,22 @@
       "source": "Drive Tesla Canada",
       "url": "https://driveteslacanada.ca/news/nhtsa-driverless-vehicle-safety-rules-coming-soon/",
       "verified": "media"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "加州 DMV 确认收到 Tesla 无人驾驶测试许可（driverless testing permit）申请，为目前唯一在审的同类申请；获批后仍需 DMV 部署许可与 CPUC 运营许可",
+      "signal": "deploy",
+      "source": "TechCrunch（DMV 发言人确认）",
+      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california",
+      "verified": "media"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "朗德罗克一辆 Cybercab 撞上护栏端头，12-16 Tesla App 将朗德罗克、普夫卢格维尔标为 service blocked（仅 Electrek 报道，伤情未知）",
+      "signal": "incident",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+      "verified": "media"
     }
   ],
   "updates": [
@@ -295,6 +311,13 @@
       "summary": "新建专题。补录：NHTSA 署长称无人车 FMVSS 修订的最终规则「很快」出台（已提六项修订，含取消脚控制动），未给日期；今天迈阿密 Cybercab 开放公众载客",
       "signal": "rule",
       "url": "https://driveteslacanada.ca/news/nhtsa-driverless-vehicle-safety-rules-coming-soon/",
+      "judgment_changed": false
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "12月16日，加州 DMV 确认收到 Tesla 无人驾驶测试许可申请；同日 Electrek 报道朗德罗克一辆 Cybercab 12月15日撞护栏后该区被标为 service blocked，迈阿密海滩一辆无人 Cybercab 驶入海滨步道、警方要求设地理围栏；均非 NHTSA 动作，判断未变",
+      "signal": "incident",
+      "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
       "judgment_changed": false
     }
   ],
@@ -361,6 +384,51 @@
       "in_daily": false,
       "note": "迈阿密 $5 Cybercab 上线转载稿，称联邦审计（AQ26002）仍未结案；无新的监管动作，不改变判断",
       "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california",
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "published_at": "2026-12-16",
+      "signal": "deploy",
+      "in_daily": true,
+      "first_seen": "2026-12-17",
+      "note": "加州 DMV 确认收到 Tesla 无人驾驶测试许可申请（Bloomberg 首报）；州级许可，不涉 NHTSA，不改变判断"
+    },
+    {
+      "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+      "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+      "published_at": "2026-12-16",
+      "signal": "incident",
+      "in_daily": true,
+      "first_seen": "2026-12-17",
+      "note": "12-15 Cybercab 撞护栏端头，App 将朗德罗克/普夫卢格维尔标为 service blocked；仅 Electrek 报道，伤情与警方记录未证实"
+    },
+    {
+      "url": "https://www.nbcmiami.com/news/local/video-tesla-cybercab-miami-beach-beachwalk/3901439/",
+      "title": "Caught on video: Tesla Cybercab drives onto Miami Beach Beachwalk",
+      "published_at": "2026-12-16",
+      "signal": "incident",
+      "in_daily": true,
+      "first_seen": "2026-12-17",
+      "note": "无人 Cybercab 驶入海滨步道被骑行者拦停，警方要求设地理围栏；无人受伤"
+    },
+    {
+      "url": "https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkehuky1323547.shtml",
+      "title": "特斯拉 Cybercab 迈阿密刚上线三天就被撞了，警方认定对方全责",
+      "published_at": "2026-12-16",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-17",
+      "note": "12-13 迈阿密皮卡撞 Cybercab 的中文转载，早于窗口"
+    },
+    {
+      "url": "https://auto.ifeng.com/c/8yuJl46Zdyp",
+      "title": "特斯拉无人出租被撞了！刚在新城市上线三天",
+      "published_at": "2026-12-16",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-17",
+      "note": "同上，12-13 事故转载"
     }
   ]
 }

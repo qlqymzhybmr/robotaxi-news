@@ -3,10 +3,10 @@
   "companies": {
     "Waymo": {
       "latest": {
-        "date": "2026-12-16",
-        "total": 1590,
+        "date": "2026-12-17",
+        "total": 1608,
         "by_model": {
-          "?": 1590
+          "?": 1608
         },
         "vins": [
           "L6TZB1G10SU006531",
@@ -74,6 +74,7 @@
           "L6TZB1G10TU043435",
           "L6TZB1G10TU045430",
           "L6TZB1G10TU045721",
+          "L6TZB1G10TU046836",
           "L6TZB1G10TU047274",
           "L6TZB1G10TU047680",
           "L6TZB1G10TU048327",
@@ -87,6 +88,7 @@
           "L6TZB1G10TU052992",
           "L6TZB1G10TU059778",
           "L6TZB1G11TU005289",
+          "L6TZB1G11TU005292",
           "L6TZB1G11TU005311",
           "L6TZB1G11TU007303",
           "L6TZB1G11TU010363",
@@ -154,6 +156,7 @@
           "L6TZB1G11TU053617",
           "L6TZB1G11TU059529",
           "L6TZB1G12SU026893",
+          "L6TZB1G12TU005236",
           "L6TZB1G12TU005253",
           "L6TZB1G12TU005298",
           "L6TZB1G12TU006144",
@@ -276,6 +279,7 @@
           "L6TZB1G14SU031240",
           "L6TZB1G14SU031268",
           "L6TZB1G14TU005173",
+          "L6TZB1G14TU005304",
           "L6TZB1G14TU006257",
           "L6TZB1G14TU006260",
           "L6TZB1G14TU006551",
@@ -331,6 +335,7 @@
           "L6TZB1G15SU029819",
           "L6TZB1G15SU029965",
           "L6TZB1G15TU005277",
+          "L6TZB1G15TU006283",
           "L6TZB1G15TU006316",
           "L6TZB1G15TU006574",
           "L6TZB1G15TU010396",
@@ -389,6 +394,7 @@
           "L6TZB1G15TU051997",
           "L6TZB1G16SU009160",
           "L6TZB1G16SU026590",
+          "L6TZB1G16SU028291",
           "L6TZB1G16SU029814",
           "L6TZB1G16SU030459",
           "L6TZB1G16SU031921",
@@ -397,6 +403,7 @@
           "L6TZB1G16TU010777",
           "L6TZB1G16TU012612",
           "L6TZB1G16TU013274",
+          "L6TZB1G16TU014523",
           "L6TZB1G16TU014795",
           "L6TZB1G16TU015381",
           "L6TZB1G16TU016790",
@@ -569,6 +576,7 @@
           "L6TZB1G19SU030729",
           "L6TZB1G19SU031251",
           "L6TZB1G19SU031931",
+          "L6TZB1G19TU005279",
           "L6TZB1G19TU005332",
           "L6TZB1G19TU006206",
           "L6TZB1G19TU006982",
@@ -607,6 +615,7 @@
           "L6TZB1G19TU043398",
           "L6TZB1G19TU043577",
           "L6TZB1G19TU044714",
+          "L6TZB1G19TU045345",
           "L6TZB1G19TU045524",
           "L6TZB1G19TU047998",
           "L6TZB1G19TU049735",
@@ -724,6 +733,7 @@
           "SADHW2S10R1638442",
           "SADHW2S10R1638487",
           "SADHW2S10R1638909",
+          "SADHW2S10R1639106",
           "SADHW2S10R1639266",
           "SADHW2S10R1639493",
           "SADHW2S10R1639509",
@@ -977,6 +987,7 @@
           "SADHW2S13R1637303",
           "SADHW2S13R1637317",
           "SADHW2S13R1637320",
+          "SADHW2S13R1637785",
           "SADHW2S13R1637866",
           "SADHW2S13R1638189",
           "SADHW2S13R1638421",
@@ -990,6 +1001,7 @@
           "SADHW2S13R1639911",
           "SADHW2S13R1639987",
           "SADHW2S13R1640377",
+          "SADHW2S13R1640735",
           "SADHW2S13R1640783",
           "SADHW2S13R1640895",
           "SADHW2S13R1640959",
@@ -1053,6 +1065,7 @@
           "SADHW2S14R1637875",
           "SADHW2S14R1637925",
           "SADHW2S14R1638623",
+          "SADHW2S14R1638685",
           "SADHW2S14R1638752",
           "SADHW2S14R1638850",
           "SADHW2S14R1639111",
@@ -1068,6 +1081,7 @@
           "SADHW2S14R1639707",
           "SADHW2S14R1639755",
           "SADHW2S14R1639772",
+          "SADHW2S14R1640422",
           "SADHW2S14R1640484",
           "SADHW2S14R1640680",
           "SADHW2S14R1640761",
@@ -1406,6 +1420,7 @@
           "SADHW2S18R1640861",
           "SADHW2S18R1641069",
           "SADHW2S18R1641086",
+          "SADHW2S18R1641217",
           "SADHW2S18R1641296",
           "SADHW2S18R1641346",
           "SADHW2S18R1641377",
@@ -1514,6 +1529,7 @@
           "SADHW2S19R1642067",
           "SADHW2S19R1642148",
           "SADHW2S19R1642389",
+          "SADHW2S19R1642487",
           "SADHW2S19R1642523",
           "SADHW2S19R1642540",
           "SADHW2S19R1642571",
@@ -1597,7 +1613,9 @@
           "SADHW2S1XR1642305",
           "SADHW2S1XR1642434",
           "SADHW2S1XR1642515",
+          "SADHW2S1XR1642546",
           "SADHW2S1XR1642563",
+          "SADHW2S1XR1642627",
           "SADHW2S1XR1642675"
         ]
       },
@@ -3513,12 +3531,46 @@
             },
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-17",
+          "total": 1608,
+          "by_model": {
+            "?": 1608
+          },
+          "added_vins": [
+            "L6TZB1G10TU046836",
+            "L6TZB1G11TU005292",
+            "L6TZB1G12TU005236",
+            "L6TZB1G14TU005304",
+            "L6TZB1G15TU006283",
+            "L6TZB1G16SU028291",
+            "L6TZB1G16TU014523",
+            "L6TZB1G19TU005279",
+            "L6TZB1G19TU045345",
+            "SADHW2S10R1639106",
+            "SADHW2S13R1637785",
+            "SADHW2S13R1640735",
+            "SADHW2S14R1638685",
+            "SADHW2S14R1640422",
+            "SADHW2S18R1641217",
+            "SADHW2S19R1642487",
+            "SADHW2S1XR1642546",
+            "SADHW2S1XR1642627"
+          ],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {
+              "?": 18
+            },
+            "removed_count": 0
+          }
         }
       ]
     },
     "Tesla Robotaxi": {
       "latest": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "total": 2295,
         "by_model": {
           "?": 2295
@@ -8782,12 +8834,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-17",
+          "total": 2295,
+          "by_model": {
+            "?": 2295
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Avride": {
       "latest": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "total": 344,
         "by_model": {
           "?": 344
@@ -10310,12 +10375,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-17",
+          "total": 344,
+          "by_model": {
+            "?": 344
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Aurora": {
       "latest": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "total": 91,
         "by_model": {
           "?": 91
@@ -11683,12 +11761,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-17",
+          "total": 91,
+          "by_model": {
+            "?": 91
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Gatik AI": {
       "latest": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "total": 64,
         "by_model": {
           "?": 64
@@ -12980,12 +13071,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-17",
+          "total": 64,
+          "by_model": {
+            "?": 64
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Nuro": {
       "latest": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "total": 47,
         "by_model": {
           "?": 47
@@ -14260,12 +14364,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-17",
+          "total": 47,
+          "by_model": {
+            "?": 47
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Zoox": {
       "latest": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "total": 176,
         "by_model": {
           "?": 176
@@ -15822,12 +15939,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-17",
+          "total": 176,
+          "by_model": {
+            "?": 176
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Kodiak Robotics": {
       "latest": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "total": 36,
         "by_model": {
           "?": 36
@@ -17117,12 +17247,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-17",
+          "total": 36,
+          "by_model": {
+            "?": 36
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Torc Robotics": {
       "latest": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "total": 32,
         "by_model": {
           "?": 32
@@ -18382,12 +18525,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-17",
+          "total": 32,
+          "by_model": {
+            "?": 32
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "May Mobility": {
       "latest": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "total": 22,
         "by_model": {
           "?": 22
@@ -19588,12 +19744,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-17",
+          "total": 22,
+          "by_model": {
+            "?": 22
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Waabi Logistics": {
       "latest": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "total": 13,
         "by_model": {
           "?": 13
@@ -20883,12 +21052,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-17",
+          "total": 13,
+          "by_model": {
+            "?": 13
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Bot Auto TX": {
       "latest": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "total": 14,
         "by_model": {
           "?": 14
@@ -22083,6 +22265,19 @@
             "added_by_model": {
               "?": 1
             },
+            "removed_count": 0
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "total": 14,
+          "by_model": {
+            "?": 14
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
             "removed_count": 0
           }
         }

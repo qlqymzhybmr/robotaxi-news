@@ -1032,6 +1032,31 @@
       "city": "Tampa FL",
       "site": "abcactionnews.com",
       "name": "WFTS ABC Action Tampa"
+    },
+    {
+      "city": "Orlando FL",
+      "site": "orlandosentinel.com",
+      "name": "Orlando Sentinel"
+    },
+    {
+      "city": "Orlando FL",
+      "site": "clickorlando.com",
+      "name": "News 6 WKMG"
+    },
+    {
+      "city": "Orlando FL",
+      "site": "wftv.com",
+      "name": "WFTV 9"
+    },
+    {
+      "city": "Orlando FL",
+      "site": "wesh.com",
+      "name": "WESH 2"
+    },
+    {
+      "city": "Orlando FL",
+      "site": "bizjournals.com",
+      "name": "Orlando Business Journal"
     }
   ],
   "Aurora Innovation": [

@@ -1,6 +1,162 @@
 {
   "days": [
     {
+      "date": "2026-12-17",
+      "generated_at": "2026-12-17T09:30:27+08:00",
+      "rows": [
+        {
+          "name": "Uber",
+          "symbol": "UBER",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-16",
+          "close": 58.3,
+          "prev_close": 57.61,
+          "change_pct": 1.2,
+          "change_5d_pct": -5.31,
+          "volume_ratio": 1.89,
+          "index": "纳指",
+          "index_change_pct": 1.48,
+          "excess_pct": -0.28,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        },
+        {
+          "name": "Lyft",
+          "symbol": "LYFT",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-16",
+          "close": 14.48,
+          "prev_close": 14.11,
+          "change_pct": 2.62,
+          "change_5d_pct": -8.12,
+          "volume_ratio": 0.98,
+          "index": "纳指",
+          "index_change_pct": 1.48,
+          "excess_pct": 1.14,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        },
+        {
+          "name": "小马智行",
+          "symbol": "PONY",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-16",
+          "close": 2.71,
+          "prev_close": 2.77,
+          "change_pct": -2.17,
+          "change_5d_pct": -10.26,
+          "volume_ratio": 0.85,
+          "index": "中概互联网ETF(KWEB)",
+          "index_change_pct": -0.37,
+          "excess_pct": -1.8,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        },
+        {
+          "name": "小马智行",
+          "symbol": "2026.HK",
+          "market": "港股",
+          "currency": "HKD",
+          "session": "2026-12-16",
+          "close": 22.46,
+          "prev_close": 23.76,
+          "change_pct": -5.47,
+          "change_5d_pct": -1.49,
+          "volume_ratio": 1.27,
+          "index": "恒指",
+          "index_change_pct": -0.77,
+          "excess_pct": -4.7,
+          "new_session": true,
+          "needs_attribution": true,
+          "flags": [
+            "单日 -5.47%"
+          ],
+          "attribution": {
+            "summary": "随板块与跨市场联动：前一晚（12-15）美股PONY跌7.67%，12-16港股开盘即跌超5%（9:46报22.44港元）；当日港股受美国核心PPI偏热、美联储偏鹰表态拖累，恒指跌0.77%收21,956.81点、失守22,000点。未找到公司层面公告或评级调整；华泰12-15刊发以小马为正股的权证补充上市文件属常规发行，未见与下跌相关的报道。",
+            "category": "板块/宏观",
+            "confidence": "中",
+            "sources": [
+              {
+                "title": "富途 - 港股收盘(12.16)",
+                "url": "https://news.futunn.com/post/1007516937/hong-kong-stock-market-close-dec-16-hang-seng-index"
+              },
+              {
+                "title": "财闻网 - 小马智行-W盘中跌超5%",
+                "url": "https://www.caiwennews.com/article/1751291.shtml"
+              },
+              {
+                "title": "明报 - 港股曾跌逾300點 力守二萬二關",
+                "url": "https://finance.mingpao.com/fin/daily/20261216/1797357217131/%E6%B8%AF%E8%82%A1%E6%9B%BE%E8%B7%8C%E9%80%BE300%E9%BB%9E-%E5%8A%9B%E5%AE%88%E4%BA%8C%E8%90%AC%E4%BA%8C%E9%97%9C"
+              }
+            ],
+            "written_at": "2026-12-17"
+          }
+        },
+        {
+          "name": "文远知行",
+          "symbol": "WRD",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-16",
+          "close": 2.71,
+          "prev_close": 3.0,
+          "change_pct": -9.67,
+          "change_5d_pct": -12.01,
+          "volume_ratio": 0.97,
+          "index": "中概互联网ETF(KWEB)",
+          "index_change_pct": -0.37,
+          "excess_pct": -9.3,
+          "new_session": true,
+          "needs_attribution": true,
+          "flags": [
+            "单日 -9.67%",
+            "跑输大盘 -9.30 个百分点"
+          ],
+          "attribution": {
+            "summary": "未找到明确原因：12-16（美东）WRD跌9.67%收2.71美元，KWEB仅跌0.37%、同类PONY跌2.17%，纳指涨1.48%；当日未检索到文远知行公告、评级调整或负面新闻。股价已连续走弱（5日-12.01%，MarketBeat称50日均价3.90美元、200日均价5.87美元），港股0800.HK同日仅跌2.60%。",
+            "category": "未找到明确原因",
+            "confidence": "低",
+            "sources": [
+              {
+                "title": "MarketBeat - WeRide (NASDAQ:WRD) Shares Down 5.2% (2026-12-16)",
+                "url": "https://www.marketbeat.com/instant-alerts/price-weride-nasdaq-wrd-shares-down-52-heres-why-2026-12-16/"
+              }
+            ],
+            "written_at": "2026-12-17"
+          }
+        },
+        {
+          "name": "文远知行",
+          "symbol": "0800.HK",
+          "market": "港股",
+          "currency": "HKD",
+          "session": "2026-12-16",
+          "close": 8.065,
+          "prev_close": 8.28,
+          "change_pct": -2.6,
+          "change_5d_pct": -2.06,
+          "volume_ratio": 0.47,
+          "index": "恒指",
+          "index_change_pct": -0.77,
+          "excess_pct": -1.83,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        }
+      ],
+      "errors": []
+    },
+    {
       "date": "2026-12-16",
       "generated_at": "2026-12-16T09:31:04+08:00",
       "rows": [

@@ -281,6 +281,56 @@
           "note": "评论稿/科普/无关（CCATS 科普、利通电子、日本设备股、G20 等），不改变判断"
         },
         {
+          "url": "https://www.esmchina.com/news/14947.html",
+          "title": "合规AI芯片也断供？英伟达暂停多款产品对华交付",
+          "source": "esmchina",
+          "published_at": "2026-12-16",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-17",
+          "note": "英伟达暂停对华供应 L20、RTX PRO 5000 等数据中心/显卡类非管制芯片，及评论稿；不涉车规智驾芯片，不改变判断"
+        },
+        {
+          "url": "https://seekingalpha.com/news/4683428-lutnick-insists-commerce-department-shut-down-limitless-nvidia-chip-sales-in-2025",
+          "title": "Lutnick insists Commerce Department 'shut down limitless' Nvidia chip sales in 2025",
+          "source": "Seeking Alpha",
+          "published_at": "2026-12-16",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-17",
+          "note": "英伟达暂停对华供应 L20、RTX PRO 5000 等数据中心/显卡类非管制芯片，及评论稿；不涉车规智驾芯片，不改变判断"
+        },
+        {
+          "url": "https://news.qq.com/rain/a/20261216A0CB4I00",
+          "title": "BIS新规落地，智驾迎来洗牌机会",
+          "source": "腾讯新闻",
+          "published_at": "2026-12-16",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-17",
+          "note": "英伟达暂停对华供应 L20、RTX PRO 5000 等数据中心/显卡类非管制芯片，及评论稿；不涉车规智驾芯片，不改变判断"
+        },
+        {
+          "url": "https://www.caixin.com/2026-12-16/102516220.html",
+          "title": "英伟达暂停对华供应多款非管制芯片 涉及L20、RTX PRO 5000等产品",
+          "source": "财新",
+          "published_at": "2026-12-16",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-17",
+          "note": "英伟达暂停对华供应 L20、RTX PRO 5000 等数据中心/显卡类非管制芯片，及评论稿；不涉车规智驾芯片，不改变判断"
+        },
+        {
+          "url": "https://www.caixin.com/2026-12-17/102516294.html",
+          "title": "T早报｜英伟达暂停对华供应多款非管制芯片…",
+          "source": "财新",
+          "published_at": "2026-12-16",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-17",
+          "note": "英伟达暂停对华供应 L20、RTX PRO 5000 等数据中心/显卡类非管制芯片，及评论稿；不涉车规智驾芯片，不改变判断"
+        },
+        {
           "url": "https://www.tmtpost.com/8240252.html",
           "title": "Edge AI Daily 早报（12月15日）",
           "source": "钛媒体 最新",
@@ -517,53 +567,6 @@
           "in_daily": false,
           "first_seen": "2026-12-15",
           "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
-        },
-        {
-          "url": "https://www.sohu.com/a/1114661097_362225",
-          "title": "好上好回应台积电三星暂停出售：车用芯片供应商以国产为主",
-          "source": "sohu.com",
-          "published_at": "2026-12-14",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-15",
-          "note": "好上好12月14日互动平台称汽车电子（功率半导体、MCU、ADAS芯片）供应商以国产为主、影响不大；分销商表态"
-        },
-        {
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008892746",
-          "title": "Ahead of US-China Summit, China Protests US Export Controls on Semiconductor Technology",
-          "source": "news.sbs.co.kr",
-          "published_at": "2026-12-14",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-15",
-          "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
-        },
-        {
-          "url": "https://www.sohu.com/a/1114159760_122656839",
-          "title": "美国这招够狠，对中国车用智驾芯片一刀切，猜猜只有哪家没事？",
-          "published_at": "2026-12-13",
-          "signal": "context",
-          "in_daily": false,
-          "note": "评论：搜狐自媒体稿，复述 12-08 晚点 / CnEVPost 代工暂停报道，无新信源，不改变判断",
-          "first_seen": "2026-12-14"
-        },
-        {
-          "url": "https://www.aboluowang.com/2026/1213/2469903.html",
-          "title": "静悄悄战争：中国家电龙头 开始屯芯片",
-          "published_at": "2026-12-13",
-          "signal": "context",
-          "in_daily": false,
-          "note": "无关：家电企业囤芯片，非车规 / 智驾芯片，召回误报",
-          "first_seen": "2026-12-14"
-        },
-        {
-          "url": "https://cj.sina.com.cn/articles/view/9123214541/21fc934cd07201rh48",
-          "title": "美国禁中国车15年，国内车载芯片的出口会不会受影响？",
-          "published_at": "2026-12-13",
-          "signal": "context",
-          "in_daily": false,
-          "note": "评论：新浪财经自媒体稿，讨论中国车载芯片出口而非进口代工，不改变判断",
-          "first_seen": "2026-12-14"
         }
       ]
     },
@@ -1167,6 +1170,22 @@
       ],
       "timeline": [
         {
+          "date": "2026-12-16",
+          "event": "加州 DMV 确认收到 Tesla 无人驾驶测试许可（driverless testing permit）申请，为目前唯一在审的同类申请；获批后仍需 DMV 部署许可与 CPUC 运营许可",
+          "signal": "deploy",
+          "source": "TechCrunch（DMV 发言人确认）",
+          "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california",
+          "verified": "media"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "朗德罗克一辆 Cybercab 撞上护栏端头，12-16 Tesla App 将朗德罗克、普夫卢格维尔标为 service blocked（仅 Electrek 报道，伤情未知）",
+          "signal": "incident",
+          "source": "Electrek",
+          "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+          "verified": "media"
+        },
+        {
           "date": "2026-12-10",
           "event": "Cybercab 在迈阿密开放公众载客，德州以外首个 Cybercab 城市（官方 12月1日宣布）",
           "signal": "deploy",
@@ -1264,6 +1283,51 @@
         }
       ],
       "recent": [
+        {
+          "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california",
+          "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+          "published_at": "2026-12-16",
+          "signal": "deploy",
+          "in_daily": true,
+          "first_seen": "2026-12-17",
+          "note": "加州 DMV 确认收到 Tesla 无人驾驶测试许可申请（Bloomberg 首报）；州级许可，不涉 NHTSA，不改变判断"
+        },
+        {
+          "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+          "published_at": "2026-12-16",
+          "signal": "incident",
+          "in_daily": true,
+          "first_seen": "2026-12-17",
+          "note": "12-15 Cybercab 撞护栏端头，App 将朗德罗克/普夫卢格维尔标为 service blocked；仅 Electrek 报道，伤情与警方记录未证实"
+        },
+        {
+          "url": "https://www.nbcmiami.com/news/local/video-tesla-cybercab-miami-beach-beachwalk/3901439/",
+          "title": "Caught on video: Tesla Cybercab drives onto Miami Beach Beachwalk",
+          "published_at": "2026-12-16",
+          "signal": "incident",
+          "in_daily": true,
+          "first_seen": "2026-12-17",
+          "note": "无人 Cybercab 驶入海滨步道被骑行者拦停，警方要求设地理围栏；无人受伤"
+        },
+        {
+          "url": "https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkehuky1323547.shtml",
+          "title": "特斯拉 Cybercab 迈阿密刚上线三天就被撞了，警方认定对方全责",
+          "published_at": "2026-12-16",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-17",
+          "note": "12-13 迈阿密皮卡撞 Cybercab 的中文转载，早于窗口"
+        },
+        {
+          "url": "https://auto.ifeng.com/c/8yuJl46Zdyp",
+          "title": "特斯拉无人出租被撞了！刚在新城市上线三天",
+          "published_at": "2026-12-16",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-17",
+          "note": "同上，12-13 事故转载"
+        },
         {
           "url": "https://www.yahoo.com/news/us/articles/tesla-starts-5-cybercab-rides-114500144.html",
           "title": "Tesla Starts $5 Cybercab Rides in Miami With No Steering Wheel or Pedals as a Federal Audit Stays Open — Now Miami-Dade Wants a Say",
@@ -1388,6 +1452,16 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-17",
+      "summary": "12月16日，加州 DMV 确认收到 Tesla 无人驾驶测试许可申请；同日 Electrek 报道朗德罗克一辆 Cybercab 12月15日撞护栏后该区被标为 service blocked，迈阿密海滩一辆无人 Cybercab 驶入海滨步道、警方要求设地理围栏；均非 NHTSA 动作，判断未变",
+      "signal": "incident",
+      "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+      "judgment_changed": false,
+      "topic_id": "cybercab-nhtsa",
+      "topic_title": "Cybercab 合规与 NHTSA 审查",
+      "signal_label": "事故"
+    },
     {
       "date": "2026-12-16",
       "summary": "12月15日，地平线余凯称已于12月11日确认 5nm 星空芯片 S6P 不受 BIS 11月19日新规影响、可正常生产发货（首个独立智驾芯片公司的同类确认）；判断未变，仍为「正常申报能拿到，主要是时间问题」",
