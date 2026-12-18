@@ -445,7 +445,7 @@ Phase 3 完成后**立即执行**，无需用户手动触发。用于用户指�
 | `assessment` | 对核心问题的当前判断（倾向、置信度、依据、接下来盯什么） | **出现新信号才改**，改前把旧判断追加进 `assessment.history` |
 | `seen` | 去重台账，按 url | **每天追加** |
 | `updates` | **网页「每日精选」当天顶部的「🔎 专题追踪」提示**：`{date（日报日期）, summary, signal, url, judgment_changed}` | **只在当天有新进展时追加一条**，没有进展不写（网页就不显示） |
-| `kind` / `freshness_days` | `question`（有核心问题和判断）或 `monitor`（只收录，如访谈）；只提醒距今多少天内发布的 | 建专题时写好 |
+| `kind` / `freshness_days` | `question`（有核心问题和判断）、`monitor`（只收录，如访谈）或 `event`（跟踪单一事件的后续报道：`watchlist` 是待解答问题清单，有答案就把 `status` 改为 `answered`；全部回答或到 `review_by` 日期后把 `active` 改为 false）；只提醒距今多少天内发布的 | 建专题时写好 |
 
 当前专题（新增专题照这个表登记）：
 
@@ -454,6 +454,8 @@ Phase 3 完成后**立即执行**，无需用户手动触发。用于用户指�
 | `uber-ceo-interviews` | Uber CEO 访谈（monitor） | Dara Khosrowshahi 最近的访谈里对自动驾驶 / Robotaxi 说了什么 | 2026-08（原 Phase 4，12-10 迁入） |
 | `bolt-av` | Bolt 自动驾驶：L4 技术由谁提供 | Bolt 欧洲合作的 L4 技术由谁提供，小马智行与 NVIDIA 路线哪条占上风 | 2026-09（原 Phase 4b，12-10 迁入） |
 | `cybercab-nhtsa` | Cybercab 合规与 NHTSA 审查 | 无方向盘、无踏板的 Cybercab 能否不走 Part 555 豁免就合规规模化，NHTSA 审查怎么收场 | 2026-12-10 |
+| `event-cybercab-roundrock` | 事件跟踪：Cybercab 朗德罗克撞护栏（kind=event） | 事故原因、责任、服务恢复、NHTSA 与上高速计划的影响 | 2026-12-18 |
+| `event-deleon-springs` | 事件跟踪：佛州 De Leon Springs 致 12 岁男孩死亡事故（kind=event） | Autopilot 还是 FSD、系统撞前行为、FHP 结论、诉讼 | 2026-12-18 |
 | `bis-auto-chips` | BIS 芯片管制 × 智驾芯片供给 | 台积电/三星代工的先进制程智驾芯片，是正常申报就能拿到（时间问题），还是很难拿到 | 2026-12-10 |
 
 每个专题有自己的检索、核实和判定细则，写在本节末尾的「专题细则」里；通用步骤对所有专题都适用。

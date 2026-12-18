@@ -1,0 +1,529 @@
+{
+  "_comment": "事件跟踪专题（kind=event）：盯一起具体事件的后续报道，问题都有答案或到 review_by 日期后把 active 改为 false。通用字段说明见 workflows/daily-fetch.md Phase 4「专题追踪」。写入一律用 Python json.load/json.dump。",
+  "_schema": {
+    "watchlist[]": "待解答的问题：{question, answer（目前已知，未知写「未知」）, status: open/answered, as_of, basis, url}",
+    "updates[]": "每日精选提示：{date（日报日期）, summary, signal, url, judgment_changed}"
+  },
+  "id": "event-cybercab-roundrock",
+  "title": "事件跟踪：Cybercab 朗德罗克撞护栏",
+  "active": true,
+  "created": "2026-12-18",
+  "kind": "event",
+  "review_by": "2027-03-31",
+  "origin": "2026-12-18 用户要求专项跟踪后续报道。原始报道：Electrek 2026-12-16",
+  "core_question": "12月15日一辆 Cybercab 在得州朗德罗克 FM 620 分岔处撞上护栏端头、随后当地 Robotaxi 服务被暂停：事故原因、责任和对 Tesla 扩张（上高速）的影响",
+  "freshness_days": 7,
+  "signals": {
+    "official": "官方：警方事故记录、NHTSA SGO 报告、Tesla 声明",
+    "service": "服务：朗德罗克 / 普夫卢格维尔服务暂停或恢复、路线调整、高速路限制",
+    "detail": "细节：车速、驾驶模式、车内人员、伤情、照片视频",
+    "impact": "影响：监管问询、上高速计划推迟、其他城市连带措施",
+    "context": "背景：评论、转载"
+  },
+  "recall": {
+    "google_news": {
+      "en": [
+        "Cybercab Round Rock",
+        "Tesla Robotaxi Round Rock crash",
+        "Cybercab guardrail crash",
+        "Round Rock Tesla robotaxi FM 620"
+      ]
+    },
+    "feeds": [
+      {
+        "name": "X 搜索 · Cybercab Round Rock",
+        "url": "http://127.0.0.1:1200/twitter/keyword/Cybercab%20Round%20Rock",
+        "match_groups": [
+          [
+            "round rock",
+            "pflugerville",
+            "620",
+            "guardrail",
+            "barrier"
+          ]
+        ]
+      },
+      {
+        "name": "X 搜索 · Robotaxi Round Rock",
+        "url": "http://127.0.0.1:1200/twitter/keyword/Robotaxi%20Round%20Rock",
+        "match_groups": [
+          [
+            "round rock",
+            "pflugerville"
+          ]
+        ]
+      }
+    ],
+    "scan_media_feeds": true,
+    "match_groups": [
+      [
+        "cybercab",
+        "robotaxi",
+        "tesla"
+      ],
+      [
+        "round rock",
+        "pflugerville",
+        "fm 620",
+        "620",
+        "guardrail",
+        "护栏",
+        "朗德罗克"
+      ]
+    ],
+    "max_per_query": 15
+  },
+  "watchlist_columns": [
+    {
+      "key": "question",
+      "label": "待解答问题"
+    },
+    {
+      "key": "answer",
+      "label": "目前已知"
+    },
+    {
+      "key": "status",
+      "label": "状态"
+    }
+  ],
+  "watchlist": [
+    {
+      "question": "当时是自动驾驶还是远程操控？",
+      "answer": "Round Rock 警方初步说明：车辆「采取了规避动作以避免可能的碰撞」（took evasive action to avoid a potential collision），未说明避让对象，也未说明是自动驾驶还是远程操控",
+      "status": "open",
+      "as_of": "2026-12-17",
+      "basis": "Round Rock 警方（KXAN、KVUE）",
+      "url": "https://www.yahoo.com/news/articles/cybercab-paused-round-rock-pflugerville-232158297.html"
+    },
+    {
+      "question": "车内有没有乘客？有没有人受伤？",
+      "answer": "车内无人（警方称）；无人受伤",
+      "status": "answered",
+      "as_of": "2026-12-17",
+      "basis": "Round Rock 警方（KVUE、Statesman）",
+      "url": "https://www.kvue.com/article/news/local/round-rock-texas-police-investigating-tesla-cybercab-crash/269-de27fdc8-5aab-4409-9163-3c7882262d5c"
+    },
+    {
+      "question": "警方怎么说？",
+      "answer": "RM 620 西行；车辆规避时撞上护栏；未开罚单；仍在调查；已向 Tesla 调取视频；Tesla 人员到场",
+      "status": "open",
+      "as_of": "2026-12-17",
+      "basis": "Round Rock 警方（KXAN、KVUE）",
+      "url": "https://www.yahoo.com/news/articles/cybercab-paused-round-rock-pflugerville-232158297.html"
+    },
+    {
+      "question": "Tesla 有没有回应？",
+      "answer": "截至 12-17 晚仍未公开声明，也未说明何时恢复",
+      "status": "open",
+      "as_of": "2026-12-17",
+      "basis": "KXAN",
+      "url": "https://www.yahoo.com/news/articles/cybercab-paused-round-rock-pflugerville-232158297.html"
+    },
+    {
+      "question": "服务什么时候恢复？",
+      "answer": "KXAN：截至 12-17 晚 App 仍显示朗德罗克、普夫卢格维尔 \"service blocked\"；网友称 12-16 晚起部分市区短途可约、车辆避开限速 45 mph 及以上道路（未证实）",
+      "status": "open",
+      "as_of": "2026-12-17",
+      "basis": "KXAN；X @nocontextmode25、@jinstone_",
+      "url": "https://www.yahoo.com/news/articles/cybercab-paused-round-rock-pflugerville-232158297.html"
+    },
+    {
+      "question": "NHTSA SGO 报告怎么写（模式、车速、伤情）？",
+      "answer": "多家媒体（引 TechCrunch）称 NHTSA 已知悉并与 Tesla 联系，未立案；SGO 报告预计 2027 年 2 月左右公布",
+      "status": "open",
+      "as_of": "2026-12-17",
+      "basis": "TechCrunch 转述（未读原文）",
+      "url": "https://www.statesman.com/business/article/tesla-cybercab-crash-round-rock-22586695.php"
+    },
+    {
+      "question": "Musk 说的「高速运营即将开始」会不会推迟？",
+      "answer": "事故后 Tesla 限制了奥斯汀部分高速度道路（范围说法不一）；未宣布调整计划",
+      "status": "open",
+      "as_of": "2026-12-16",
+      "basis": "Electrek",
+      "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "event": "Tesla 奥斯汀 Robotaxi 服务区扩大至约 690 平方英里，纳入朗德罗克、普夫卢格维尔、Cedar Park、Leander",
+      "signal": "context",
+      "source": "X @robotaxi / Robotaxi Tracker",
+      "url": "https://x.com/robotaxi/status/2128238271448973561",
+      "verified": "official"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "一辆金色 Cybercab（得州车牌 YTS-8194）在朗德罗克 FM 620 / Round Rock Ave 一处限速 45 mph 道路分岔进入高架处撞上护栏端头防撞缓冲装置，车头受损；现场有消防人员",
+      "signal": "detail",
+      "source": "Electrek（照片 Steve Salinas）；X 网友补充路名",
+      "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+      "verified": "media"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "Tesla App 将朗德罗克、普夫卢格维尔标为 \"service blocked\"，奥斯汀部分高速度道路受限；Electrek 当日报道",
+      "signal": "service",
+      "source": "Electrek；X @ethanmckanna 截图",
+      "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+      "verified": "media"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "网友称朗德罗克当晚重新开放，路线绕开 FM 620",
+      "signal": "service",
+      "source": "X @nocontextmode25（单一来源）",
+      "url": "https://x.com/nocontextmode25/status/2133403176594280770",
+      "verified": "secondhand"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Round Rock 警方初步说明：Cybercab 在 RM 620 西行时为避免可能的碰撞采取规避动作，撞上护栏；车内无人、无人受伤、未开罚单，调查中，已向 Tesla 调取视频",
+      "signal": "official",
+      "source": "KXAN、KVUE",
+      "url": "https://www.yahoo.com/news/articles/cybercab-paused-round-rock-pflugerville-232158297.html",
+      "verified": "media"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "据报道 NHTSA 已知悉并与 Tesla 联系，尚未立案；KXAN 称截至当晚服务仍被封锁",
+      "signal": "impact",
+      "source": "TechCrunch 转述；KXAN",
+      "url": "https://www.statesman.com/business/article/tesla-cybercab-crash-round-rock-22586695.php",
+      "verified": "secondhand"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-18",
+      "summary": "新建事件跟踪。警方首次说明：车内无人、无人受伤，车辆为避免可能的碰撞采取规避动作后撞护栏（RM 620 西行），未开罚单、已向 Tesla 调取视频；据报道 NHTSA 已与 Tesla 联系、未立案；KXAN 称截至 12-17 晚服务仍被封锁，网友称部分市区短途已可约（未证实）",
+      "signal": "official",
+      "url": "https://www.yahoo.com/news/articles/cybercab-paused-round-rock-pflugerville-232158297.html",
+      "judgment_changed": false
+    }
+  ],
+  "seen": [
+    {
+      "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+      "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+      "published_at": "2026-12-16",
+      "first_seen": "2026-12-18",
+      "signal": "detail",
+      "in_daily": true
+    },
+    {
+      "url": "https://www.yahoo.com/news/articles/cybercab-paused-round-rock-pflugerville-232158297.html",
+      "title": "Cybercab service paused in Round Rock, Pflugerville after crash（KXAN）",
+      "published_at": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "signal": "official",
+      "in_daily": false
+    },
+    {
+      "url": "https://www.kvue.com/article/news/local/round-rock-texas-police-investigating-tesla-cybercab-crash/269-de27fdc8-5aab-4409-9163-3c7882262d5c",
+      "title": "Round Rock police investigating crash involving Tesla Cybercab（KVUE）",
+      "published_at": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "signal": "official",
+      "in_daily": false
+    },
+    {
+      "url": "https://www.statesman.com/business/article/tesla-cybercab-crash-round-rock-22586695.php",
+      "title": "Tesla's robotaxi app is blocking some trips after a Round Rock crash（Statesman）",
+      "published_at": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "signal": "service",
+      "in_daily": false
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20suspends%20Robotaxi%20in%20Round%20Rock%2C%20TX%20after%20crash%2C%20just%202%20weeks%20into%20service%22%20site%3Aelectrek.co&hl=en",
+      "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service - Electrek",
+      "published_at": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20suspends%20Robotaxi%20service%20in%20Texas%20suburbs%20after%20Cybercab%20hits%20guardrail%22%20site%3Aevsandbeyond.co.nz&hl=en",
+      "title": "Tesla suspends Robotaxi service in Texas suburbs after Cybercab hits guardrail - EVs & Beyond",
+      "published_at": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20reportedly%20pauses%20Round%20Rock%20robotaxis%20after%20a%20Cybercab%20crash%22%20site%3Amlq.ai&hl=en",
+      "title": "Tesla reportedly pauses Round Rock robotaxis after a Cybercab crash - MLQ.ai",
+      "published_at": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20Halts%20Round%20Rock%20Robotaxi%202%20Weeks%20After%20Expansion%22%20site%3Ashattered.io&hl=en",
+      "title": "Tesla Halts Round Rock Robotaxi 2 Weeks After Expansion - shattered.io",
+      "published_at": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20suspends%20Robotaxi%20in%20Round%20Rock%2C%20TX%20after%20collision%22%20site%3Asecnews.gr&hl=en",
+      "title": "Tesla suspends Robotaxi in Round Rock, TX after collision - SecNews.gr",
+      "published_at": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20Suspends%20Robotaxi%20Service%20in%20Round%20Rock%2C%20Texas%2C%20Just%20Two%20Weeks%20After%20Expansion%20Following%22%20site%3Aautos.yahoo.com&hl=en",
+      "title": "Tesla Suspends Robotaxi Service in Round Rock, Texas, Just Two Weeks After Expansion Following Cybercab Crash - Yahoo Autos",
+      "published_at": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20Suspends%20Robotaxi%20Service%20in%20Round%20Rock%2C%20Texas%2C%20Just%20Two%20Weeks%20After%20Expansion%20Following%22%20site%3Anewsbreak.com&hl=en",
+      "title": "Tesla Suspends Robotaxi Service in Round Rock, Texas, Just Two Weeks After Expansion Following Cybercab Crash - NewsBreak: Local News & Alerts",
+      "published_at": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20Robotaxi%20Riders%20Saw%20Round%20Rock%20Blocked%20After%20a%20Cybercab%20Crash%22%20site%3Aevxl.co&hl=en",
+      "title": "Tesla Robotaxi Riders Saw Round Rock Blocked After a Cybercab Crash - EVXL.co",
+      "published_at": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22A%20Round%20Rock%20Cybercab%20Hit%20a%20Crash%20Cushion%20Two%20Weeks%20After%20Tesla%20Arrived.%20Texas%20Can%20Only%20Step%20In%20if%22%20site%3Ayahoo.com&hl=en",
+      "title": "A Round Rock Cybercab Hit a Crash Cushion Two Weeks After Tesla Arrived. Texas Can Only Step In if Someone Could Get Badly Hurt - Yahoo",
+      "published_at": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20faces%20Robotaxi%20setback%20with%20crash%20in%20Round%20Rock%2C%20Texas%22%20site%3Afinance.yahoo.com&hl=en",
+      "title": "Tesla faces Robotaxi setback with crash in Round Rock, Texas - Yahoo Finance",
+      "published_at": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20Blocks%20Robotaxi%20Service%20in%20Texas%20After%20Cybercab%20Crashes%20Into%20Guardrail%22%20site%3Ayahoo.com&hl=en",
+      "title": "Tesla Blocks Robotaxi Service in Texas After Cybercab Crashes Into Guardrail - Yahoo",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20Blocks%20Robotaxi%20Service%20in%20Texas%20After%20Cybercab%20Crashes%20Into%20Guardrail%22%20site%3Agadgetreview.com&hl=en",
+      "title": "Tesla Blocks Robotaxi Service in Texas After Cybercab Crashes Into Guardrail - Gadget Review",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20Restricts%20Robotaxi%20Roads%20After%20Round%20Rock%20Cybercab%20Crash%22%20site%3Aperadaban.id&hl=en",
+      "title": "Tesla Restricts Robotaxi Roads After Round Rock Cybercab Crash - Peradaban.id",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20Scrambling%20After%20a%20Cybercab%20Smashed%20Into%20a%20Guardrail%20Just%20Two%20Weeks%20After%20Expanding%20Operations%22%20site%3Afuturism.com&hl=en",
+      "title": "Tesla Scrambling After a Cybercab Smashed Into a Guardrail Just Two Weeks After Expanding Operations - Futurism",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20Restricts%20Austin%20Robotaxi%20Service%20After%20Cybercab%20Hits%20Texas%20Guardrail%22%20site%3Agadget.qoo10.co.id&hl=en",
+      "title": "Tesla Restricts Austin Robotaxi Service After Cybercab Hits Texas Guardrail - gadget.qoo10.co.id",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20Halts%20Texas%20Robotaxi%20Service%20After%20Cybercab%20Strikes%20Guardrail%22%20site%3Afinance.biggo.com&hl=en",
+      "title": "Tesla Halts Texas Robotaxi Service After Cybercab Strikes Guardrail - BigGo Finance",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://x.com/jan_dekkers/status/2133685934042550443",
+      "title": "$tsla #tesla banned in Round Rock Texas https://finance.yahoo.com/markets/stocks/article/tesla-faces-robotaxi-setback-with-crash-in-round-rock-texas-1...",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20Cybercab%20Crashes%20in%20Round%20Rock%20After%20Robotaxi%20Area%20Expands%22%20site%3Atokenpost.com&hl=en",
+      "title": "Tesla Cybercab Crashes in Round Rock After Robotaxi Area Expands - www.tokenpost.com",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://x.com/mikelinder32/status/2133699907857031562",
+      "title": "Tesla applied for a permit to test cars in California with nobody behind the wheel. The DMV's reviewing it now. Meanwhile in Texas, Robotaxi got pulle...",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://x.com/shiparena/status/2133700756788383822",
+      "title": "BREAKING: Tesla Cybercab just crashed into a Texas barrier. A driverless Tesla Cybercab with no passengers hit a barrier on RM 620 in Round Rock north...",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://x.com/dailytechonx/status/2133701225438679326",
+      "title": "A Tesla Cybercab crashed north of Austin while avoiding a potential collision—no passengers hurt, but the incident hits amid robotaxi expansion. Regu...",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://x.com/FrontierSigHQ/status/2133703207104942580",
+      "title": "A Tesla Cybercab hit a guardrail end cap in Round Rock, Texas, on Dec. 15, with no injuries reported. Tesla blocked Round Rock and Pflugerville robota...",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Cybercab%20service%20paused%20in%20Round%20Rock%2C%20Pflugerville%20after%20crash%22%20site%3Akxan.com&hl=en",
+      "title": "Cybercab service paused in Round Rock, Pflugerville after crash - KXAN Austin",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Musk%3A%20%E2%80%9CTesla%20Has%20Superhuman%20Vision.%E2%80%9D%20A%20Robotaxi%20Crash%20in%20Round%20Rock%20Gives%20Tesla%20Bears%20an%20Opening%22%20site%3Atikr.com&hl=en",
+      "title": "Musk: “Tesla Has Superhuman Vision.” A Robotaxi Crash in Round Rock Gives Tesla Bears an Opening - TIKR.com",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://x.com/jinstone_/status/2133713412014420375",
+      "title": "Round Rock robotaxi rides are partly back - Local street trips bookable again since Dec 16 evening - Cars now avoid roads posted at 45 mph or higher -...",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Round%20Rock%20police%20investigating%20crash%20involving%20Tesla%20Cybercab%22%20site%3Akvue.com&hl=en",
+      "title": "Round Rock police investigating crash involving Tesla Cybercab - KVUE",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://x.com/DHo1969/status/2133720367055179900",
+      "title": "$TSLA suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service https://share.google/przFU8lUOoEmRil8i",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Is%20Tesla%20robotaxi%20service%20paused%20in%20Round%20Rock%3F%20What%20we%20know%20about%20the%20Cybercab%20guardrail%20crash%22%20site%3Anacionale.com&hl=en",
+      "title": "Is Tesla robotaxi service paused in Round Rock? What we know about the Cybercab guardrail crash - Nacionale",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://x.com/WorldlyReviewer/status/2133721476323053751",
+      "title": "I’m pretty sure this is the exact thing that caused the Cybercab collision in Round Rock TX. People really want to believe that the Cybercab was hero...",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20Cybercab%20Crash%20in%20Round%20Rock%3A%200%20Injuries%2C%201%20Barrier%22%20site%3Ashattered.io&hl=en",
+      "title": "Tesla Cybercab Crash in Round Rock: 0 Injuries, 1 Barrier - shattered.io",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://x.com/PeterOfNY/status/2133724077307068629",
+      "title": "NHTSA is now pressing Tesla for details after an empty Cybercab slammed into a road barrier near Austin and rides vanished from Round Rock just two we...",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    },
+    {
+      "url": "https://x.com/XMANLIVE/status/2133727531530678587",
+      "title": "No passengers. No injuries. Still a problem. Round Rock police say a driverless @Tesla Cybercab took evasive action and hit a barrier Tuesday on RM 62...",
+      "published_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看"
+    }
+  ]
+}

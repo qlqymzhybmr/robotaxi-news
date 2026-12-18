@@ -1,0 +1,276 @@
+{
+  "_comment": "事件跟踪专题（kind=event）：盯一起具体事件的后续报道，问题都有答案或到 review_by 日期后把 active 改为 false。通用字段说明见 workflows/daily-fetch.md Phase 4「专题追踪」。写入一律用 Python json.load/json.dump。",
+  "_schema": {
+    "watchlist[]": "待解答的问题：{question, answer（目前已知，未知写「未知」）, status: open/answered, as_of, basis, url}",
+    "updates[]": "每日精选提示：{date（日报日期）, summary, signal, url, judgment_changed}"
+  },
+  "id": "event-deleon-springs",
+  "title": "事件跟踪：佛州 De Leon Springs 致 12 岁男孩死亡事故",
+  "active": true,
+  "created": "2026-12-18",
+  "kind": "event",
+  "review_by": "2027-06-30",
+  "origin": "2026-12-18 用户要求专项跟踪后续报道。原始报道：Electrek 2026-12-15（基于 Tesla 向 NHTSA 提交的 SGO 报告 13781-17612）",
+  "core_question": "10月31日佛州一辆开着 Autopilot / FSD 的 2024 款 Model Y 越线与皮卡相撞、车上 12 岁男孩死亡：到底是哪套系统、系统在撞前做了什么、警方与监管结论、是否诉讼",
+  "freshness_days": 14,
+  "signals": {
+    "official": "官方：FHP 事故报告、检方结论、NHTSA 调查或公开 SGO 叙述",
+    "legal": "法律：家属起诉、律师声明、和解",
+    "detail": "细节：Autopilot 还是 FSD、车速、驾驶员状态、EDR 数据",
+    "tesla": "Tesla：公开回应、撤销保密",
+    "context": "背景：评论、转载"
+  },
+  "recall": {
+    "google_news": {
+      "en": [
+        "De Leon Springs Tesla crash",
+        "Tesla crash 12-year-old Volusia",
+        "State Road 40 crash Tesla Model Y",
+        "Tesla Autopilot FSD fatal crash Florida 12-year-old",
+        "Ormond Beach boy killed crash Tesla"
+      ]
+    },
+    "feeds": [
+      {
+        "name": "X 搜索 · De Leon Springs Tesla",
+        "url": "http://127.0.0.1:1200/twitter/keyword/De%20Leon%20Springs%20Tesla",
+        "match_groups": [
+          [
+            "de leon",
+            "volusia",
+            "12-year-old",
+            "state road 40"
+          ]
+        ]
+      }
+    ],
+    "scan_media_feeds": true,
+    "match_groups": [
+      [
+        "tesla",
+        "model y",
+        "autopilot",
+        "fsd"
+      ],
+      [
+        "de leon",
+        "volusia",
+        "state road 40",
+        "sr 40",
+        "ormond",
+        "12-year-old",
+        "12岁"
+      ]
+    ],
+    "max_per_query": 15
+  },
+  "watchlist_columns": [
+    {
+      "key": "question",
+      "label": "待解答问题"
+    },
+    {
+      "key": "answer",
+      "label": "目前已知"
+    },
+    {
+      "key": "status",
+      "label": "状态"
+    }
+  ],
+  "watchlist": [
+    {
+      "question": "开着的是 Autopilot 还是 FSD（监督版）？",
+      "answer": "未知；Tesla 的 SGO 报告只写 \"Verified Engaged\"，叙述和软件版本以商业机密为由打码",
+      "status": "open",
+      "as_of": "2026-12-15",
+      "basis": "Electrek 引 SGO 13781-17612",
+      "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    {
+      "question": "系统在偏离车道前是否在控制转向？驾驶员是在系统退出后才猛打方向吗？",
+      "answer": "未知；FHP 称车先向右偏出路面，驾驶员回正时打方向过猛、越过中线与皮卡相撞；碰撞前车速 40 mph（Tesla 报告）；Tesla 称有 EDR 数据",
+      "status": "open",
+      "as_of": "2026-12-15",
+      "basis": "FHP（经 ClickOrlando、WFTV）；SGO",
+      "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    {
+      "question": "驾驶员是否被指控？FHP 调查结论？",
+      "answer": "FHP 称仍在调查；未见指控；驾驶员年龄未公开",
+      "status": "open",
+      "as_of": "2026-12-15",
+      "basis": "Electrek",
+      "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+    },
+    {
+      "question": "家属是否起诉 Tesla？",
+      "answer": "未见",
+      "status": "open",
+      "as_of": "2026-12-18",
+      "basis": "检索",
+      "url": ""
+    },
+    {
+      "question": "Tesla 是否公开回应、NHTSA 是否调查？",
+      "answer": "Tesla 未公开回应；NHTSA 未见针对此事的调查",
+      "status": "open",
+      "as_of": "2026-12-18",
+      "basis": "检索",
+      "url": ""
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-10-31",
+      "event": "约 14:13，佛州 Volusia 县 De Leon Springs SR 40 西行（Still Road 以西），2024 款 Model Y 向右偏出路面后回正过猛、越过中线，与 2025 款雪佛兰 Silverado 正面偏置相撞；车上 6 人（2 名成人、4 名 4–12 岁儿童），一名来自 Ormond Beach 的 12 岁男孩在医院死亡，另 3 名儿童和 1 名成人重伤；两名司机未受伤",
+      "signal": "official",
+      "source": "FHP（经 ClickOrlando、WFTV）",
+      "url": "https://www.clickorlando.com/news/local/2026/11/01/12-year-old-killed-4-others-seriously-injured-in-state-road-40-crash-fhp-says/",
+      "verified": "media"
+    },
+    {
+      "date": "2026-11",
+      "event": "Tesla 向 NHTSA 提交 SGO 报告 13781-17612：辅助驾驶 \"Verified Engaged\"，碰撞前车速 40 mph，叙述与软件版本打码",
+      "signal": "official",
+      "source": "NHTSA SGO（Electrek 解读）",
+      "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
+      "verified": "media"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "Electrek 报道 Tesla 自己的报告显示 Autopilot / FSD 处于开启状态；FHP 与当地媒体此前均未提辅助驾驶",
+      "signal": "context",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
+      "verified": "media"
+    }
+  ],
+  "updates": [],
+  "seen": [
+    {
+      "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
+      "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
+      "published_at": "2026-12-15",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": true
+    },
+    {
+      "url": "https://evxl.co/2026/12/16/tesla-fsd-autopilot-engaged-de-leon-springs-crash-12-year-old-n",
+      "title": "Tesla Filing Puts Autopilot or FSD On Before Crash That Killed Boy, 12（EVXL 转述）",
+      "published_at": "2026-12-16",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20says%20Autopilot/FSD%20was%20engaged%20in%20crash%20that%20killed%20a%2012-year-old%22%20site%3Aelectrek.co&hl=en",
+      "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old - Electrek",
+      "published_at": "2026-12-15",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看：转载或评论，无新事实"
+    },
+    {
+      "url": "https://x.com/ElectrekCo/status/2132855856370725227",
+      "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de...",
+      "published_at": "2026-12-15",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看：转载或评论，无新事实"
+    },
+    {
+      "url": "https://x.com/NorrabPmurt/status/2132861479179493413",
+      "title": "Oct 2026 now has 284 Tesla driver-assist crashes, the most of any month on record. That beats Sept's 264, which had already beaten July’s 236. So far...",
+      "published_at": "2026-12-15",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看：转载或评论，无新事实"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%27s%20Own%20Report%20Says%20Autopilot%20Or%20FSD%20Was%20Engaged%20In%20Crash%20That%20Killed%20A%2012-Year-Old%20-%20And%20Not%22%20site%3Aautospies.com&hl=en",
+      "title": "Tesla's Own Report Says Autopilot Or FSD Was Engaged In Crash That Killed A 12-Year-Old - And Not One Local Story Mentioned It - AutoSpies Auto News - AutoSpies",
+      "published_at": "2026-12-16",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看：转载或评论，无新事实"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Tesla%20Admits%20Autopilot%20or%20FSD%20Active%20in%20Accident%20that%20Killed%20a%2012-Year-Old%20Child%22%20site%3Avoi.id&hl=en",
+      "title": "Tesla Admits Autopilot or FSD Active in Accident that Killed a 12-Year-Old Child - VOI.ID",
+      "published_at": "2026-12-16",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看：转载或评论，无新事实"
+    },
+    {
+      "url": "https://x.com/AlastairGrayson/status/2132978087637954836",
+      "title": "Re @matazombis56097 @Chug2024 Guess again. https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
+      "published_at": "2026-12-16",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看：转载或评论，无新事实"
+    },
+    {
+      "url": "https://x.com/DrLeoLam/status/2133093512841396289",
+      "title": "Tesla confirms Autopilot/FSD Supervised engagement in fatal Florida crash. According to federal documents, at the time of the fatal crash involving a ...",
+      "published_at": "2026-12-16",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看：转载或评论，无新事实"
+    },
+    {
+      "url": "https://x.com/_Bruno1899/status/2133219351763300673",
+      "title": "Re @MVDabandonado @Gera__UY https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/ una falla del fsd puede induc...",
+      "published_at": "2026-12-16",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看：转载或评论，无新事实"
+    },
+    {
+      "url": "https://x.com/miradu/status/2133264400555614298",
+      "title": "Telsa has done themselves no favors by hiding details on their 71 autopilot/fsd related deaths https://electrek.co/2026/12/15/tesla-autopilot-fsd-cras...",
+      "published_at": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看：转载或评论，无新事实"
+    },
+    {
+      "url": "https://x.com/cairongguo/status/2133361229049856379",
+      "title": "佛州特斯拉车祸，12岁男孩不幸离世，特斯拉报告撞前辅助驾驶开启 令人心痛的消息。万圣节那天，一名12岁的男孩，在一场车祸中永远离开了。 愿孩子安息，也愿受伤...",
+      "published_at": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看：转载或评论，无新事实"
+    },
+    {
+      "url": "https://x.com/JSKeo6i/status/2133420891543310620",
+      "title": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/ @grok how many each year ? Any current such sue or class ...",
+      "published_at": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看：转载或评论，无新事实"
+    },
+    {
+      "url": "https://x.com/meikuio/status/2133475241058029805",
+      "title": "Tesla told NHTSA that driver assist was \"Verified Engaged\" in an October 31 crash in De Leon Springs, Florida, that killed a 12-year-old boy. Local re...",
+      "published_at": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "note": "建档回看：转载或评论，无新事实"
+    }
+  ]
+}
