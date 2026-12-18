@@ -271,6 +271,146 @@
       ],
       "recent": [
         {
+          "url": "https://www.tmtpost.com/8245130.html",
+          "title": "Edge AI Daily 早报（12月18日）",
+          "source": "钛媒体 最新",
+          "published_at": "2026-12-18",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-18",
+          "note": "评论/早报汇总稿，无新事实"
+        },
+        {
+          "url": "https://cryptobriefing.com/taiwan-weighs-broader-chip-export-controls/",
+          "title": "Taiwan weighs broader export controls on high-end chips and servers",
+          "source": "cryptobriefing.com",
+          "published_at": "2026-12-17",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-18",
+          "note": "台湾考虑扩大高端芯片与服务器出口管制，未涉车规芯片，不改变判断"
+        },
+        {
+          "url": "https://www.businessinsider.com/howard-lutnick-senate-testimony-opening-remarks-defend-chip-smuggling-rules-2026-12",
+          "title": "Howard Lutnick to defend his handling of Nvidia chip exports in a much-anticipated Senate hearing",
+          "source": "businessinsider.com",
+          "published_at": "2026-12-17",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-18",
+          "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/news/senate/4837532/lutnick-congress-enhanced-chip-export-controls/",
+          "title": "Lutnick tells Congress that Commerce Department ‘enhanced’ chip export controls",
+          "source": "washingtonexaminer.com",
+          "published_at": "2026-12-17",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-18",
+          "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html",
+          "title": "Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different?",
+          "source": "nytimes.com",
+          "published_at": "2026-12-17",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-18",
+          "note": "评论稿"
+        },
+        {
+          "url": "https://thehill.com/policy/technology/6287267-lutnick-chip-export-controls-senate-banking/",
+          "title": "Lutnick in opening remarks: Commerce ‘augmented and enhanced’ chip export rules",
+          "source": "thehill.com",
+          "published_at": "2026-12-17",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-18",
+          "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+        },
+        {
+          "url": "https://www.unite.ai/lutnick-defends-ai-chip-export-controls-as-senators-demand-enforcement/",
+          "title": "Lutnick Defends AI Chip Export Controls as Senators Demand Enforcement",
+          "source": "unite.ai",
+          "published_at": "2026-12-17",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-18",
+          "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+        },
+        {
+          "url": "https://www.briefs.co/news/lutnick-says-alice-huang-indictment-is-coming-very-soon-as-s/",
+          "title": "Lutnick Says Alice Huang Indictment Is Coming 'Very Soon' as Senators Grill Him over Nvidia Chips",
+          "source": "briefs.co",
+          "published_at": "2026-12-17",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-18",
+          "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+        },
+        {
+          "url": "https://www.freepressjournal.in/world/nvidia-china-chip-probe-us-commerce-secretary-says-chinese-businesswoman-alice-huang-to-be-indicted",
+          "title": "Nvidia-China Chip Probe: US Commerce Secretary Says Chinese Businesswoman Alice Huang To Be Indicted",
+          "source": "freepressjournal.in",
+          "published_at": "2026-12-17",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-18",
+          "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+        },
+        {
+          "url": "https://cryptobriefing.com/us-export-controls-tsmc-a16-chip-design-software/",
+          "title": "US tightens export controls on chip design software tied to TSMC’s A16 node",
+          "source": "cryptobriefing.com",
+          "published_at": "2026-12-17",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-18",
+          "note": "BIS BSPDN 背面供电 EDA 软件与工艺全球许可管制（ECCN 3D007/3E005，12-15 生效），不直接针对车规芯片，不改变判断"
+        },
+        {
+          "url": "https://www.wsj.com/livecoverage/howard-lutnick-senate-hearing-nvidia-testimony/card/lutnick-defends-export-control-record-touts-u-s-chip-investments-tWrV2py6k19CfnRuPAcd",
+          "title": "Lutnick Defends Export-Control Record, Touts U.S. Chip Investments",
+          "source": "wsj.com",
+          "published_at": "2026-12-17",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-18",
+          "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+        },
+        {
+          "url": "https://www.nextgov.com/policy/2026/12/lutnick-defends-commerces-chip-export-controls-senators-question-nvidia-oversight/417872/",
+          "title": "Lutnick defends Commerce’s chip export controls as senators question Nvidia oversight",
+          "source": "nextgov.com",
+          "published_at": "2026-12-17",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-18",
+          "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+        },
+        {
+          "url": "https://www.sohu.com/a/1116264549_166680",
+          "title": "BIS新规与中国智驾芯片：从算力竞赛到“资格赛”",
+          "source": "sohu.com",
+          "published_at": "2026-12-17",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-18",
+          "note": "评论/早报汇总稿，无新事实"
+        },
+        {
+          "url": "https://www.newsweek.com/five-potential-bombshells-from-howard-lutnick-senate-grilling-12824550",
+          "title": "Howard Lutnick Senate Hearing: Nvidia Chips, China and Key Takeaways",
+          "source": "newsweek.com",
+          "published_at": "2026-12-17",
+          "signal": "context",
+          "in_daily": false,
+          "first_seen": "2026-12-18",
+          "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+        },
+        {
           "url": "https://www.36kr.com/newsflashes/4114170218645256",
           "title": "国产高端算力新品密集发布，产业走向系统深层次协同",
           "source": "36氪 快讯",
@@ -429,144 +569,6 @@
           "in_daily": false,
           "first_seen": "2026-12-16",
           "note": "评论稿/科普/无关（CCATS 科普、利通电子、日本设备股、G20 等），不改变判断"
-        },
-        {
-          "url": "https://www.caixin.com/2026-12-15/102515816.html",
-          "title": "利通电子董事长邵树伟辞职 此前被美方指控违反芯片出口管制",
-          "source": "财新 最新",
-          "published_at": "2026-12-15",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-16",
-          "note": "评论稿/科普/无关（CCATS 科普、利通电子、日本设备股、G20 等），不改变判断"
-        },
-        {
-          "url": "https://cj.sina.com.cn/articles/view/8200419570/1e8c878f207201jbty",
-          "title": "CCATS认证到底是什么，为啥能保芯片供应不受限？",
-          "source": "cj.sina.com.cn",
-          "published_at": "2026-12-15",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-16",
-          "note": "评论稿/科普/无关（CCATS 科普、利通电子、日本设备股、G20 等），不改变判断"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-15/china-exposed-japan-chip-gear-stocks-at-risk-on-us-trade-curbs",
-          "title": "China-Exposed Japan Chip Gear Stocks at Risk on US Trade Curbs",
-          "source": "bloomberg.com",
-          "published_at": "2026-12-15",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-16",
-          "note": "评论稿/科普/无关（CCATS 科普、利通电子、日本设备股、G20 等），不改变判断"
-        },
-        {
-          "url": "https://biz.chosun.com/en/en-international/2026/12/14/HD3XQDWE7JCQZNEEVTLKJWD6XU/",
-          "title": "U.S.-China AI dialogue stalls amid semiconductor restrictions",
-          "published_at": "2026-12-14",
-          "signal": "context",
-          "in_daily": false,
-          "note": "背景：中美 AI 对话停滞，泛半导体管制，不涉及车规芯片",
-          "first_seen": "2026-12-14"
-        },
-        {
-          "url": "https://www.huxiu.com/moment/1304910.html",
-          "title": "厄尔尼诺冲击东南亚数据中心",
-          "published_at": "2026-12-14",
-          "signal": "context",
-          "in_daily": false,
-          "note": "无关：数据中心供水供电，召回误报",
-          "first_seen": "2026-12-14"
-        },
-        {
-          "url": "https://news.qq.com/rain/a/20261214A01HMO00",
-          "title": "美国调整对华车用智驾芯片管制规则，相关企业推进供应链应对",
-          "source": "news.qq.com",
-          "published_at": "2026-12-14",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-15",
-          "note": "腾讯号「追寻地理」个人观点综述：复述11月19日规则关闭核验通道、台积电三星暂停部分项目（匿名供应链人士）、蔚来神玑/黑芝麻A2000获CCATS、地平线审批近收尾；无新规则或新审批"
-        },
-        {
-          "url": "https://www.eet-china.com/newsexpress/75981.html",
-          "title": "先进封装的窗口与缺口：承接受限之后，国产化为什么等不起",
-          "source": "eet-china.com",
-          "published_at": "2026-12-14",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-15",
-          "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
-        },
-        {
-          "url": "https://ee.ofweek.com/2026-12/ART-8480-2801-30716407.html",
-          "title": "突发！美对华AI全面封锁，从拦芯片到掐网线，补上最后缺口",
-          "source": "ee.ofweek.com",
-          "published_at": "2026-12-14",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-15",
-          "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
-        },
-        {
-          "url": "https://www.corporatecomplianceinsights.com/2026-year-export-controls-became-bargaining-chip/",
-          "title": "2026: The Year Export Controls Became a Bargaining Chip",
-          "source": "corporatecomplianceinsights.com",
-          "published_at": "2026-12-14",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-15",
-          "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
-        },
-        {
-          "url": "https://www.techtimes.com/articles/332544/20261214/us-imposes-quantum-export-controls-worldwide-helium-refrigerators-chip-software-need-licenses.htm",
-          "title": "US Imposes Quantum Export Controls Worldwide: Helium Refrigerators, Chip Software Need Licenses",
-          "source": "techtimes.com",
-          "published_at": "2026-12-14",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-15",
-          "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
-        },
-        {
-          "url": "https://cryptobriefing.com/bis-global-licensing-quantum-chip-technology/",
-          "title": "BIS imposes worldwide licensing rules on quantum and advanced chip technology",
-          "source": "cryptobriefing.com",
-          "published_at": "2026-12-14",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-15",
-          "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
-        },
-        {
-          "url": "https://mx.ibtimes.com/us-quantum-export-controls-5306",
-          "title": "US Imposes Worldwide Quantum Export Controls on Refrigeration and Chip Software",
-          "source": "mx.ibtimes.com",
-          "published_at": "2026-12-14",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-15",
-          "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
-        },
-        {
-          "url": "https://www.msn.com/en-ca/technology/tech-companies/chinese-automaker-li-auto-doubles-down-on-its-own-self-driving-chips-as-us-export-restrictions-intensify/ar-AA2jwwFp",
-          "title": "Chinese automaker Li Auto doubles down on its own self-driving chips as US export restrictions intensify",
-          "source": "msn.com",
-          "published_at": "2026-12-14",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-15",
-          "note": "理想加码自研智驾芯片（M100/M200）应对美国管制；原文404未核实发布时间"
-        },
-        {
-          "url": "https://wap.cj.sina.cn/pc/7x24/5278170",
-          "title": "好上好：公司功率半导体、MCU及ADAS芯片等汽车电子领域供应商以国产 ...",
-          "source": "wap.cj.sina.cn",
-          "published_at": "2026-12-14",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-15",
-          "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
         }
       ]
     },
@@ -1170,6 +1172,14 @@
       ],
       "timeline": [
         {
+          "date": "2026-12-17",
+          "event": "朗德罗克警方初步调查称 12-15 撞护栏的 Cybercab 为空车、因规避潜在碰撞而撞上，无人受伤；NHTSA 向 TechCrunch 表示已知悉并与 Tesla 联系，未开启正式调查；Tesla Robotaxi 停用奥斯汀地区 45 mph 以上道路",
+          "signal": "incident",
+          "source": "TechCrunch / WSJ / Not a Tesla App",
+          "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+          "verified": "media"
+        },
+        {
           "date": "2026-12-16",
           "event": "加州 DMV 确认收到 Tesla 无人驾驶测试许可（driverless testing permit）申请，为目前唯一在审的同类申请；获批后仍需 DMV 部署许可与 CPUC 运营许可",
           "signal": "deploy",
@@ -1283,6 +1293,36 @@
         }
       ],
       "recent": [
+        {
+          "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+          "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+          "source": "TechCrunch",
+          "published_at": "2026-12-17",
+          "signal": "incident",
+          "in_daily": true,
+          "first_seen": "2026-12-18",
+          "note": "朗德罗克警方初步调查：空车、规避动作、无人受伤、未开罚单；NHTSA 称已知悉并与 Tesla 联系，未开启正式调查。WSJ 同日同口径"
+        },
+        {
+          "url": "https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas",
+          "title": "Tesla Pulls Robotaxis From 45+ MPH Roads After Cybercab Crash, Dividing Service Areas",
+          "source": "Not a Tesla App",
+          "published_at": "2026-12-17",
+          "signal": "incident",
+          "in_daily": true,
+          "first_seen": "2026-12-18",
+          "note": "事故后停用 45 mph 以上道路，奥斯汀服务区被分成两块"
+        },
+        {
+          "url": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
+          "title": "Tesla claims zero Robotaxi injuries, but Waymo's rules would count two",
+          "source": "Electrek",
+          "published_at": "2026-12-17",
+          "signal": "context",
+          "in_daily": true,
+          "first_seen": "2026-12-18",
+          "note": "媒体基于 SGO 数据的二次统计；NHTSA 另有 10–11 月 15 起未列入 Tesla 安全页"
+        },
         {
           "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california",
           "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
@@ -1452,6 +1492,16 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-18",
+      "summary": "12月17日，朗德罗克警方初步调查称撞护栏的 Cybercab 为空车、因规避潜在碰撞而撞上，无人受伤；NHTSA 向 TechCrunch 表示已与 Tesla 联系、未开启正式调查；Tesla 停用奥斯汀地区 45 mph 以上道路。NHTSA 尚无新的正式程序，判断未变",
+      "signal": "incident",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "judgment_changed": false,
+      "topic_id": "cybercab-nhtsa",
+      "topic_title": "Cybercab 合规与 NHTSA 审查",
+      "signal_label": "事故"
+    },
     {
       "date": "2026-12-17",
       "summary": "12月16日，加州 DMV 确认收到 Tesla 无人驾驶测试许可申请；同日 Electrek 报道朗德罗克一辆 Cybercab 12月15日撞护栏后该区被标为 service blocked，迈阿密海滩一辆无人 Cybercab 驶入海滨步道、警方要求设地理围栏；均非 NHTSA 动作，判断未变",

@@ -740,6 +740,31 @@
       "city": "Charlotte NC",
       "site": "wcnc.com",
       "name": "WCNC"
+    },
+    {
+      "city": "Philadelphia PA",
+      "site": "inquirer.com",
+      "name": "Philadelphia Inquirer"
+    },
+    {
+      "city": "Philadelphia PA",
+      "site": "6abc.com",
+      "name": "6abc WPVI"
+    },
+    {
+      "city": "Philadelphia PA",
+      "site": "nbcphiladelphia.com",
+      "name": "NBC10 Philadelphia"
+    },
+    {
+      "city": "Philadelphia PA",
+      "site": "fox29.com",
+      "name": "FOX 29 Philadelphia"
+    },
+    {
+      "city": "Philadelphia PA",
+      "site": "phillyvoice.com",
+      "name": "PhillyVoice"
     }
   ],
   "Tesla": [

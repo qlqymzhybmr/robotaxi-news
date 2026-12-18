@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:30:28+08:00",
+  "rows": [
+    {
+      "name": "Uber",
+      "symbol": "UBER",
+      "market": "美股",
+      "currency": "USD",
+      "session": "2026-12-17",
+      "close": 58.93,
+      "prev_close": 58.3,
+      "change_pct": 1.08,
+      "change_5d_pct": -2.68,
+      "volume_ratio": 1.17,
+      "index": "纳指",
+      "index_change_pct": 4.14,
+      "excess_pct": -3.06,
+      "new_session": true,
+      "needs_attribution": false,
+      "flags": [],
+      "attribution": null
+    },
+    {
+      "name": "Lyft",
+      "symbol": "LYFT",
+      "market": "美股",
+      "currency": "USD",
+      "session": "2026-12-17",
+      "close": 14.565,
+      "prev_close": 14.48,
+      "change_pct": 0.59,
+      "change_5d_pct": -4.3,
+      "volume_ratio": 0.7,
+      "index": "纳指",
+      "index_change_pct": 4.14,
+      "excess_pct": -3.55,
+      "new_session": true,
+      "needs_attribution": false,
+      "flags": [],
+      "attribution": null
+    },
+    {
+      "name": "小马智行",
+      "symbol": "PONY",
+      "market": "美股",
+      "currency": "USD",
+      "session": "2026-12-17",
+      "close": 2.84,
+      "prev_close": 2.71,
+      "change_pct": 4.8,
+      "change_5d_pct": -1.39,
+      "volume_ratio": 1.0,
+      "index": "中概互联网ETF(KWEB)",
+      "index_change_pct": 0.65,
+      "excess_pct": 4.15,
+      "new_session": true,
+      "needs_attribution": true,
+      "flags": [
+        "跑赢大盘 +4.15 个百分点"
+      ],
+      "attribution": {
+        "summary": "随美股科技股普涨：12月17日纳指 +4.14%（NVIDIA +11.9% 带动芯片股反弹），WRD 同日 +5.9%；KWEB 仅 +0.65%，故相对中概 ETF 超额。未见小马智行个股新消息。",
+        "category": "板块/宏观",
+        "confidence": "中",
+        "sources": [
+          {
+            "title": "Business Upturn - What drove Nasdaq nearly 4% higher today? Nvidia's 11.9% surge leads semiconductor rally",
+            "url": "https://businessupturn.com/usa/money/us-markets/what-drove-nasdaq-nearly-4-higher-today-nvidias-11-9-surge-leads-semiconductor-rally/"
+          },
+          {
+            "title": "Seeking Alpha - Nasdaq ends +4% as U.S. stocks sustain a tech-led rally",
+            "url": "https://seekingalpha.com/news/4684081-nasdaq-ends-4-as-us-stocks-sustain-a-tech-led-rally"
+          }
+        ],
+        "written_at": "2026-12-18"
+      }
+    },
+    {
+      "name": "小马智行",
+      "symbol": "2026.HK",
+      "market": "港股",
+      "currency": "HKD",
+      "session": "2026-12-17",
+      "close": 21.78,
+      "prev_close": 22.46,
+      "change_pct": -3.03,
+      "change_5d_pct": -7.87,
+      "volume_ratio": 1.53,
+      "index": "恒指",
+      "index_change_pct": -0.38,
+      "excess_pct": -2.65,
+      "new_session": true,
+      "needs_attribution": false,
+      "flags": [],
+      "attribution": null
+    },
+    {
+      "name": "文远知行",
+      "symbol": "WRD",
+      "market": "美股",
+      "currency": "USD",
+      "session": "2026-12-17",
+      "close": 2.87,
+      "prev_close": 2.71,
+      "change_pct": 5.9,
+      "change_5d_pct": -6.82,
+      "volume_ratio": 0.95,
+      "index": "中概互联网ETF(KWEB)",
+      "index_change_pct": 0.65,
+      "excess_pct": 5.25,
+      "new_session": true,
+      "needs_attribution": true,
+      "flags": [
+        "单日 +5.90%",
+        "跑赢大盘 +5.25 个百分点"
+      ],
+      "attribution": {
+        "summary": "随美股科技股普涨：12月17日纳指 +4.14%（NVIDIA +11.9% 带动芯片股反弹），PONY 同日 +4.8%；前一日 WRD 跌 9.67% 后反弹。未见文远知行个股新消息。",
+        "category": "板块/宏观",
+        "confidence": "中",
+        "sources": [
+          {
+            "title": "Business Upturn - What drove Nasdaq nearly 4% higher today? Nvidia's 11.9% surge leads semiconductor rally",
+            "url": "https://businessupturn.com/usa/money/us-markets/what-drove-nasdaq-nearly-4-higher-today-nvidias-11-9-surge-leads-semiconductor-rally/"
+          },
+          {
+            "title": "Seeking Alpha - Nasdaq ends +4% as U.S. stocks sustain a tech-led rally",
+            "url": "https://seekingalpha.com/news/4684081-nasdaq-ends-4-as-us-stocks-sustain-a-tech-led-rally"
+          }
+        ],
+        "written_at": "2026-12-18"
+      }
+    },
+    {
+      "name": "文远知行",
+      "symbol": "0800.HK",
+      "market": "港股",
+      "currency": "HKD",
+      "session": "2026-12-17",
+      "close": 7.56,
+      "prev_close": 8.065,
+      "change_pct": -6.26,
+      "change_5d_pct": -8.09,
+      "volume_ratio": 1.67,
+      "index": "恒指",
+      "index_change_pct": -0.38,
+      "excess_pct": -5.88,
+      "new_session": true,
+      "needs_attribution": true,
+      "flags": [
+        "单日 -6.26%",
+        "跑输大盘 -5.88 个百分点"
+      ],
+      "attribution": {
+        "summary": "随港股汽车股走弱：12月17日恒指 -0.38%，汽车、科网股下挫；同类小马智行港股 -3.03%、收 21.78 港元创上市新低。港股收盘早于当晚美股反弹。未找到文远知行个股消息。",
+        "category": "板块/宏观",
+        "confidence": "低",
+        "sources": [
+          {
+            "title": "FX168 - 港股收评：恒指跌0.38%、科指跌0.08%，科网股、汽车股下挫",
+            "url": "https://www.fx168news.com/article/1127403"
+          },
+          {
+            "title": "moomoo - 港股收盤(12.17)",
+            "url": "https://www.moomoo.com/hant/news/post/1007882688/hong-kong-stock-market-close-dec-17-hang-seng-index"
+          }
+        ],
+        "written_at": "2026-12-18"
+      }
+    }
+  ],
+  "errors": []
+}

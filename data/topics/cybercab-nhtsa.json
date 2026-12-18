@@ -303,6 +303,14 @@
       "source": "Electrek",
       "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
       "verified": "media"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "朗德罗克警方初步调查称 12-15 撞护栏的 Cybercab 为空车、因规避潜在碰撞而撞上，无人受伤；NHTSA 向 TechCrunch 表示已知悉并与 Tesla 联系，未开启正式调查；Tesla Robotaxi 停用奥斯汀地区 45 mph 以上道路",
+      "signal": "incident",
+      "source": "TechCrunch / WSJ / Not a Tesla App",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "verified": "media"
     }
   ],
   "updates": [
@@ -318,6 +326,13 @@
       "summary": "12月16日，加州 DMV 确认收到 Tesla 无人驾驶测试许可申请；同日 Electrek 报道朗德罗克一辆 Cybercab 12月15日撞护栏后该区被标为 service blocked，迈阿密海滩一辆无人 Cybercab 驶入海滨步道、警方要求设地理围栏；均非 NHTSA 动作，判断未变",
       "signal": "incident",
       "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+      "judgment_changed": false
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "12月17日，朗德罗克警方初步调查称撞护栏的 Cybercab 为空车、因规避潜在碰撞而撞上，无人受伤；NHTSA 向 TechCrunch 表示已与 Tesla 联系、未开启正式调查；Tesla 停用奥斯汀地区 45 mph 以上道路。NHTSA 尚无新的正式程序，判断未变",
+      "signal": "incident",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
       "judgment_changed": false
     }
   ],
@@ -429,6 +444,36 @@
       "in_daily": false,
       "first_seen": "2026-12-17",
       "note": "同上，12-13 事故转载"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "source": "TechCrunch",
+      "published_at": "2026-12-17",
+      "signal": "incident",
+      "in_daily": true,
+      "first_seen": "2026-12-18",
+      "note": "朗德罗克警方初步调查：空车、规避动作、无人受伤、未开罚单；NHTSA 称已知悉并与 Tesla 联系，未开启正式调查。WSJ 同日同口径"
+    },
+    {
+      "url": "https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas",
+      "title": "Tesla Pulls Robotaxis From 45+ MPH Roads After Cybercab Crash, Dividing Service Areas",
+      "source": "Not a Tesla App",
+      "published_at": "2026-12-17",
+      "signal": "incident",
+      "in_daily": true,
+      "first_seen": "2026-12-18",
+      "note": "事故后停用 45 mph 以上道路，奥斯汀服务区被分成两块"
+    },
+    {
+      "url": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
+      "title": "Tesla claims zero Robotaxi injuries, but Waymo's rules would count two",
+      "source": "Electrek",
+      "published_at": "2026-12-17",
+      "signal": "context",
+      "in_daily": true,
+      "first_seen": "2026-12-18",
+      "note": "媒体基于 SGO 数据的二次统计；NHTSA 另有 10–11 月 15 起未列入 Tesla 安全页"
     }
   ]
 }

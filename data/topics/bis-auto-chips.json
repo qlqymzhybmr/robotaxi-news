@@ -1019,6 +1019,146 @@
       "in_daily": false,
       "first_seen": "2026-12-17",
       "note": "英伟达暂停对华供应 L20、RTX PRO 5000 等数据中心/显卡类非管制芯片，及评论稿；不涉车规智驾芯片，不改变判断"
+    },
+    {
+      "url": "https://cryptobriefing.com/taiwan-weighs-broader-chip-export-controls/",
+      "title": "Taiwan weighs broader export controls on high-end chips and servers",
+      "source": "cryptobriefing.com",
+      "published_at": "2026-12-17",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-18",
+      "note": "台湾考虑扩大高端芯片与服务器出口管制，未涉车规芯片，不改变判断"
+    },
+    {
+      "url": "https://www.businessinsider.com/howard-lutnick-senate-testimony-opening-remarks-defend-chip-smuggling-rules-2026-12",
+      "title": "Howard Lutnick to defend his handling of Nvidia chip exports in a much-anticipated Senate hearing",
+      "source": "businessinsider.com",
+      "published_at": "2026-12-17",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-18",
+      "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+    },
+    {
+      "url": "https://www.washingtonexaminer.com/news/senate/4837532/lutnick-congress-enhanced-chip-export-controls/",
+      "title": "Lutnick tells Congress that Commerce Department ‘enhanced’ chip export controls",
+      "source": "washingtonexaminer.com",
+      "published_at": "2026-12-17",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-18",
+      "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html",
+      "title": "Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different?",
+      "source": "nytimes.com",
+      "published_at": "2026-12-17",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-18",
+      "note": "评论稿"
+    },
+    {
+      "url": "https://thehill.com/policy/technology/6287267-lutnick-chip-export-controls-senate-banking/",
+      "title": "Lutnick in opening remarks: Commerce ‘augmented and enhanced’ chip export rules",
+      "source": "thehill.com",
+      "published_at": "2026-12-17",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-18",
+      "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+    },
+    {
+      "url": "https://www.unite.ai/lutnick-defends-ai-chip-export-controls-as-senators-demand-enforcement/",
+      "title": "Lutnick Defends AI Chip Export Controls as Senators Demand Enforcement",
+      "source": "unite.ai",
+      "published_at": "2026-12-17",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-18",
+      "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+    },
+    {
+      "url": "https://www.briefs.co/news/lutnick-says-alice-huang-indictment-is-coming-very-soon-as-s/",
+      "title": "Lutnick Says Alice Huang Indictment Is Coming 'Very Soon' as Senators Grill Him over Nvidia Chips",
+      "source": "briefs.co",
+      "published_at": "2026-12-17",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-18",
+      "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+    },
+    {
+      "url": "https://www.freepressjournal.in/world/nvidia-china-chip-probe-us-commerce-secretary-says-chinese-businesswoman-alice-huang-to-be-indicted",
+      "title": "Nvidia-China Chip Probe: US Commerce Secretary Says Chinese Businesswoman Alice Huang To Be Indicted",
+      "source": "freepressjournal.in",
+      "published_at": "2026-12-17",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-18",
+      "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+    },
+    {
+      "url": "https://cryptobriefing.com/us-export-controls-tsmc-a16-chip-design-software/",
+      "title": "US tightens export controls on chip design software tied to TSMC’s A16 node",
+      "source": "cryptobriefing.com",
+      "published_at": "2026-12-17",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-18",
+      "note": "BIS BSPDN 背面供电 EDA 软件与工艺全球许可管制（ECCN 3D007/3E005，12-15 生效），不直接针对车规芯片，不改变判断"
+    },
+    {
+      "url": "https://www.wsj.com/livecoverage/howard-lutnick-senate-hearing-nvidia-testimony/card/lutnick-defends-export-control-record-touts-u-s-chip-investments-tWrV2py6k19CfnRuPAcd",
+      "title": "Lutnick Defends Export-Control Record, Touts U.S. Chip Investments",
+      "source": "wsj.com",
+      "published_at": "2026-12-17",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-18",
+      "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+    },
+    {
+      "url": "https://www.nextgov.com/policy/2026/12/lutnick-defends-commerces-chip-export-controls-senators-question-nvidia-oversight/417872/",
+      "title": "Lutnick defends Commerce’s chip export controls as senators question Nvidia oversight",
+      "source": "nextgov.com",
+      "published_at": "2026-12-17",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-18",
+      "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+    },
+    {
+      "url": "https://www.sohu.com/a/1116264549_166680",
+      "title": "BIS新规与中国智驾芯片：从算力竞赛到“资格赛”",
+      "source": "sohu.com",
+      "published_at": "2026-12-17",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-18",
+      "note": "评论/早报汇总稿，无新事实"
+    },
+    {
+      "url": "https://www.newsweek.com/five-potential-bombshells-from-howard-lutnick-senate-grilling-12824550",
+      "title": "Howard Lutnick Senate Hearing: Nvidia Chips, China and Key Takeaways",
+      "source": "newsweek.com",
+      "published_at": "2026-12-17",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-18",
+      "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+    },
+    {
+      "url": "https://www.tmtpost.com/8245130.html",
+      "title": "Edge AI Daily 早报（12月18日）",
+      "source": "钛媒体 最新",
+      "published_at": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-18",
+      "note": "评论/早报汇总稿，无新事实"
     }
   ],
   "updates": [
