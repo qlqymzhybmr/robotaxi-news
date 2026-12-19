@@ -1,6 +1,145 @@
 {
   "days": [
     {
+      "date": "2026-12-19",
+      "generated_at": "2026-12-19T09:30:41+08:00",
+      "rows": [
+        {
+          "name": "Uber",
+          "symbol": "UBER",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-18",
+          "close": 59.83,
+          "prev_close": 58.93,
+          "change_pct": 1.53,
+          "change_5d_pct": -0.89,
+          "volume_ratio": 1.23,
+          "index": "纳指",
+          "index_change_pct": 1.92,
+          "excess_pct": -0.39,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        },
+        {
+          "name": "Lyft",
+          "symbol": "LYFT",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-18",
+          "close": 14.92,
+          "prev_close": 14.565,
+          "change_pct": 2.44,
+          "change_5d_pct": -0.0,
+          "volume_ratio": 1.25,
+          "index": "纳指",
+          "index_change_pct": 1.92,
+          "excess_pct": 0.52,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        },
+        {
+          "name": "小马智行",
+          "symbol": "PONY",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-18",
+          "close": 2.87,
+          "prev_close": 2.84,
+          "change_pct": 1.06,
+          "change_5d_pct": -6.21,
+          "volume_ratio": 1.7,
+          "index": "中概互联网ETF(KWEB)",
+          "index_change_pct": 0.14,
+          "excess_pct": 0.92,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        },
+        {
+          "name": "小马智行",
+          "symbol": "2026.HK",
+          "market": "港股",
+          "currency": "HKD",
+          "session": "2026-12-18",
+          "close": 22.0,
+          "prev_close": 21.78,
+          "change_pct": 1.01,
+          "change_5d_pct": -5.98,
+          "volume_ratio": 1.29,
+          "index": "恒指",
+          "index_change_pct": 0.61,
+          "excess_pct": 0.4,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        },
+        {
+          "name": "文远知行",
+          "symbol": "WRD",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-18",
+          "close": 3.08,
+          "prev_close": 2.87,
+          "change_pct": 7.32,
+          "change_5d_pct": -3.14,
+          "volume_ratio": 1.65,
+          "index": "中概互联网ETF(KWEB)",
+          "index_change_pct": 0.14,
+          "excess_pct": 7.18,
+          "new_session": true,
+          "needs_attribution": true,
+          "flags": [
+            "单日 +7.32%",
+            "跑赢大盘 +7.18 个百分点"
+          ],
+          "attribution": {
+            "summary": "12月18日（周五）美股收涨 7.32% 至 3.08 美元，跑赢 KWEB（+0.14%）约 7 个百分点；纳指同日 +1.92%，小马智行 PONY 仅 +1.06%，非板块同涨。公司层面消息：北京时间 12月18日上午（首批转载 09:57），文远知行发布新闻稿称首款前装量产右舵 Robotaxi GXR 下线，首批投放新加坡、香港，预计 2027 年右舵车队 200–300 辆。全天成交量为 20 日均量的 1.65 倍；计入当日后 5 日涨跌仍为 -3.14%。",
+            "category": "公司消息",
+            "confidence": "中",
+            "sources": [
+              {
+                "title": "StockTitan（GlobeNewswire 转载）- WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi",
+                "url": "https://www.stocktitan.net/news/WRD/we-ride-unveils-the-world-s-first-mass-produced-right-hand-drive-qs1hc6zjs0uj.html"
+              },
+              {
+                "title": "MarketBeat - WeRide (NASDAQ:WRD) Shares Climb 7.5% - Still a Buy?",
+                "url": "https://www.marketbeat.com/instant-alerts/price-weride-nasdaq-wrd-shares-climb-75-still-a-buy-2026-12-18/"
+              }
+            ],
+            "written_at": "2026-12-19"
+          }
+        },
+        {
+          "name": "文远知行",
+          "symbol": "0800.HK",
+          "market": "港股",
+          "currency": "HKD",
+          "session": "2026-12-18",
+          "close": 7.535,
+          "prev_close": 7.56,
+          "change_pct": -0.33,
+          "change_5d_pct": -10.56,
+          "volume_ratio": 1.75,
+          "index": "恒指",
+          "index_change_pct": 0.61,
+          "excess_pct": -0.94,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        }
+      ],
+      "errors": []
+    },
+    {
       "date": "2026-12-18",
       "generated_at": "2026-12-18T09:30:28+08:00",
       "rows": [

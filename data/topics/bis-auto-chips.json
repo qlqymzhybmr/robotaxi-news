@@ -1159,6 +1159,86 @@
       "in_daily": false,
       "first_seen": "2026-12-18",
       "note": "评论/早报汇总稿，无新事实"
+    },
+    {
+      "url": "https://www.sohu.com/a/1116475666_120505449",
+      "title": "美国芯片管制收紧，中国车企还要自研芯片吗？",
+      "source": "sohu.com",
+      "published_at": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-19",
+      "note": "背景稿（Lutnick 听证、实体清单 AI 芯片转运、NVIDIA 云服务合规等），无智驾芯片新进展；小鹏图灵芯片拆分见日报"
+    },
+    {
+      "url": "https://www.sohu.com/a/1116485800_122014422",
+      "title": "美国芯片管制收紧中国车企还要自研芯片吗",
+      "source": "sohu.com",
+      "published_at": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-19",
+      "note": "背景稿（Lutnick 听证、实体清单 AI 芯片转运、NVIDIA 云服务合规等），无智驾芯片新进展；小鹏图灵芯片拆分见日报"
+    },
+    {
+      "url": "https://news.jkn.co.kr/editions/english/post/1175872",
+      "title": "NVIDIA stock jumps 11.9% as market keeps watch on China export control controversy",
+      "source": "news.jkn.co.kr",
+      "published_at": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-19",
+      "note": "背景稿（Lutnick 听证、实体清单 AI 芯片转运、NVIDIA 云服务合规等），无智驾芯片新进展；小鹏图灵芯片拆分见日报"
+    },
+    {
+      "url": "https://www.eet-china.com/news/202612185086.html",
+      "title": "美商务部长卢特尼克听证会展望芯片追踪新规：软件内置GPS式定位 ...",
+      "source": "eet-china.com",
+      "published_at": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-19",
+      "note": "背景稿（Lutnick 听证、实体清单 AI 芯片转运、NVIDIA 云服务合规等），无智驾芯片新进展；小鹏图灵芯片拆分见日报"
+    },
+    {
+      "url": "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/",
+      "title": "Lutnick Misleads on Chip Export Controls in Senate Hearing",
+      "source": "factcheck.org",
+      "published_at": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-19",
+      "note": "背景稿（Lutnick 听证、实体清单 AI 芯片转运、NVIDIA 云服务合规等），无智驾芯片新进展；小鹏图灵芯片拆分见日报"
+    },
+    {
+      "url": "https://www.stocktitan.net/articles/entity-list-47-additions-ai-chip-diversion-december-2026",
+      "title": "US Adds 47 Companies and People to the Entity List, Most Over AI Chip Diversion",
+      "source": "stocktitan.net",
+      "published_at": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-19",
+      "note": "背景稿（Lutnick 听证、实体清单 AI 芯片转运、NVIDIA 云服务合规等），无智驾芯片新进展；小鹏图灵芯片拆分见日报"
+    },
+    {
+      "url": "https://cj.sina.com.cn/articles/view/9100016833/21e673cc107201pkuz?from=tech",
+      "title": "小鹏图灵芯片有CCATS认证，独立后供应链还能稳定吗？",
+      "source": "cj.sina.com.cn",
+      "published_at": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-19",
+      "note": "背景稿（Lutnick 听证、实体清单 AI 芯片转运、NVIDIA 云服务合规等），无智驾芯片新进展；小鹏图灵芯片拆分见日报"
+    },
+    {
+      "url": "https://www.briefs.co/news/nvidia-asks-ai-cloud-providers-to-police-their-customers-aft/",
+      "title": "Nvidia Asks AI Cloud Providers to Police Their Customers After U.S. Export Curbs",
+      "source": "briefs.co",
+      "published_at": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-19",
+      "note": "背景稿（Lutnick 听证、实体清单 AI 芯片转运、NVIDIA 云服务合规等），无智驾芯片新进展；小鹏图灵芯片拆分见日报"
     }
   ],
   "updates": [

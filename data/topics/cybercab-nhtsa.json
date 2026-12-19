@@ -474,6 +474,26 @@
       "in_daily": true,
       "first_seen": "2026-12-18",
       "note": "媒体基于 SGO 数据的二次统计；NHTSA 另有 10–11 月 15 起未列入 Tesla 安全页"
+    },
+    {
+      "url": "https://www.sohu.com/a/1116496508_122014422",
+      "title": "特斯拉Cybercab在得州发生撞车事故",
+      "source": "sohu.com",
+      "published_at": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-19",
+      "note": "中文转载 12-17 朗德罗克事故报道，无新事实"
+    },
+    {
+      "url": "https://3g.china.com/act/news/10000169/20261218/50058929.html",
+      "title": "特斯拉Cybercab在得州发生撞车事故 自动驾驶业务受关注",
+      "source": "3g.china.com",
+      "published_at": "2026-12-18",
+      "signal": "context",
+      "in_daily": false,
+      "first_seen": "2026-12-19",
+      "note": "中文转载 12-17 朗德罗克事故报道，无新事实"
     }
   ]
 }

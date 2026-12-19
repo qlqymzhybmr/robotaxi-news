@@ -2027,6 +2027,36 @@
       "city": "Peninsula / South Bay CA",
       "site": "ktvu.com",
       "name": "KTVU FOX 2"
+    },
+    {
+      "city": "Las Vegas NV",
+      "site": "reviewjournal.com",
+      "name": "Las Vegas Review-Journal"
+    },
+    {
+      "city": "Las Vegas NV",
+      "site": "lasvegassun.com",
+      "name": "Las Vegas Sun"
+    },
+    {
+      "city": "Las Vegas NV",
+      "site": "8newsnow.com",
+      "name": "KLAS 8NewsNow"
+    },
+    {
+      "city": "Las Vegas NV",
+      "site": "ktnv.com",
+      "name": "KTNV ABC13 LV"
+    },
+    {
+      "city": "Las Vegas NV",
+      "site": "news3lv.com",
+      "name": "KSNV News3LV NBC"
+    },
+    {
+      "city": "Las Vegas NV",
+      "site": "fox5vegas.com",
+      "name": "KVVU Fox5 Las Vegas"
     }
   ],
   "Momenta": [
