@@ -1,5 +1,55 @@
 [
   {
+    "date": "2026-12-20",
+    "items": [
+      {
+        "id": "2026-12-20-001",
+        "date": "2026-12-20",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月18日晚（美国中部时间），CBS Austin称朗德罗克、普夫卢格维尔仍显示暂停服务，警方预计下周更新调查；12月19日网友称两地已恢复（未证实）",
+        "summary_html": "<p>据 CBS Austin <b>12月18日 21:40</b> 报道，Tesla Robotaxi App 对 <b>朗德罗克（Round Rock）</b>、<b>普夫卢格维尔（Pflugerville）</b> 仍显示 <b>\"service blocked\"</b>；Tesla <b>\"has not publicly said whether the app change is connected to the crash or when service in the suburbs may resume\"</b>。Round Rock 警方发言人称 <b>\"police expect to have an update next week\"</b>；<b>NHTSA</b> 已知悉并与 Tesla 联系，未开启正式调查。事故为 <b>12月15日</b> 一辆空载 Cybercab 在 <b>RM 620</b> 西行时撞上护栏，无人受伤。</p><p>北京时间 <b>12月20日 01:09</b>，X 网友 @yellon73 称两地服务 <b>\"had been restored as of 12/19\"</b>，另一网友贴出朗德罗克 Cybercab 订单截图称 <b>\"back to normal\"</b>，Tesla 未确认（来自X上网友）。同日北京时间 <b>04:17</b>，@RobotaxiRadar 称有乘客看到 <b>迈阿密—迈阿密海滩</b> 跨 Biscayne Bay 行程显示 \"Service blocked\"，推测与车辆避开 <b>45 mph</b> 及以上道路有关（MacArthur、Julia Tuttle 两条堤道均在此列），单一来源，未证实。</p>",
+        "source_name": "CBS Austin 2026-12-18",
+        "source_url": "https://cbsaustin.com/news/local/tesla-robotaxi-app-blocks-rides-in-round-rock-and-pflugerville-after-cybercab-crash",
+        "published_at": "2026-12-18",
+        "rating": 1,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-20-002",
+        "date": "2026-12-20",
+        "company": "地平线",
+        "company_slug": "horizon",
+        "group": "国内",
+        "sub_group": "国内智驾方案商",
+        "title": "地平线：12月19日，台积电（中国）总经理罗镇球在地平线技术生态大会称将持续为地平线等设计伙伴提供车规级先进工艺和产能支持",
+        "summary_html": "<p><b>12月19日上午</b>，<b>台积电（中国）总经理罗镇球</b> 在 <b>2026 地平线技术生态大会</b> 致辞，称过去一年 <b>地平线车规芯片出货量达500万套</b>，其中 <b>中高阶智驾芯片出货量同比增长5倍</b>；今年整体汽车市场有销量压力，但高阶芯片出货 <b>逆势增长</b>。他表示台积电将持续为 <b>中国车企以及地平线等芯片设计伙伴</b> 提供 <b>\"稳定可靠的车规级先进工艺和产能支持\"</b>，助力客户产品顺利量产交付，并称 <b>\"Physical AI 的首个规模化落地场景，就是汽车\"</b>。</p><p>致辞未提及出口管制、具体芯片型号或制程节点。<b>此前12月15日</b>，余凯称 5nm 星空芯片 <b>S6P</b> 已确认不受 BIS <b>11月19日</b> 新规影响、可正常生产发货；<b>12月18日</b> 地平线在同一大会发布 <b>征程 7P</b>。</p>",
+        "source_name": "新浪财经 2026-12-19",
+        "source_url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0282882.shtml",
+        "published_at": "2026-12-19",
+        "rating": 2,
+        "lang": "zh"
+      },
+      {
+        "id": "2026-12-20-003",
+        "date": "2026-12-20",
+        "company": "行业",
+        "company_slug": "industry",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "德州 DMV：12家共登记4,898辆，较12月19日数量与VIN集合均无变化",
+        "summary_html": "<p><b>12月20日09:30前后（北京时间）</b>，逐家抓取德州 TxMCCS 官方登记快照，<b>12家请求全部成功</b>，快照日期均为当日。对比 <b>12月19日</b> 快照，12 家新增、移除 VIN 均为 <b>0</b>，数量与 VIN 集合均无变化。</p><p><b>Tesla Robotaxi 2,446辆</b>（Cybercab <b>1,712</b> / Model Y <b>734</b>，沿用此前按 VIN 前缀推断的分布）、<b>Waymo 1,608辆</b>（I-PACE 934 / RT 674，按 VIN 前缀推断）、Avride 344、Zoox 173、Aurora 91、Gatik AI 64、Nuro 47、Kodiak Robotics 36、Torc Robotics 32、May Mobility 22、Waabi Logistics 21、Bot Auto TX 14。合计 <b>4,898辆</b>，对比9月3日基线（2,111辆）净增 <b>2,787辆</b>。这是12家已追踪玩家的合计，不是全州企业普查；<b>登记车辆不等于实际运营车队</b>，官方接口不返回车型字段；登记变更发生时间无法从快照推定。</p>",
+        "source_name": "Automated Motor Vehicles：德州 DMV TxMCCS 登记接口",
+        "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies?searchValue=Tesla&searchType=company_name",
+        "published_at": "2026-12-20",
+        "rating": 1,
+        "lang": "en"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "items": [
       {

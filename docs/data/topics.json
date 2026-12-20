@@ -181,6 +181,14 @@
       ],
       "timeline": [
         {
+          "date": "2026-12-19",
+          "event": "台积电（中国）总经理罗镇球在地平线技术生态大会称将持续为中国车企及地平线等设计伙伴提供「稳定可靠的车规级先进工艺和产能支持」，并称地平线过去一年车规芯片出货 500 万套、中高阶同比增长 5 倍；未提出口管制、具体型号与制程",
+          "signal": "approve",
+          "source": "新浪科技（转述致辞）",
+          "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0282882.shtml",
+          "verified": "media"
+        },
+        {
           "date": "2026-12-15",
           "event": "地平线余凯称 12月11日已确认 5nm 星空芯片 S6P（650 TOPS）不受 BIS 11月19日新规影响，可正常生产发货；12月18日技术生态大会公布更多细节",
           "signal": "approve",
@@ -270,6 +278,67 @@
         }
       ],
       "recent": [
+        {
+          "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0282882.shtml",
+          "title": "台积电罗镇球：全力支持先进车规级芯片先进工艺及产能，助力地平线产品顺利量产交付",
+          "source": "新浪科技",
+          "published_at": "2026-12-19",
+          "signal": "approve",
+          "in_daily": true,
+          "verified": "media",
+          "note": "12月19日上午地平线技术生态大会致辞；未提出口管制、型号与制程",
+          "first_seen": "2026-12-20"
+        },
+        {
+          "url": "https://www.caixin.com/2026-12-19/102517118.html",
+          "title": "美国将中日韩、新马泰、印尼等国47家公司纳入出口管制“实体清单”",
+          "source": "财新",
+          "published_at": "2026-12-19",
+          "signal": "context",
+          "in_daily": false,
+          "note": "BIS 当地时间12月18日公告，理由为违规转运先进AI芯片，对象为云、数据中心、物流、芯片转卖公司，无智驾/车规芯片公司；Business Standard 报 51 家（403 未读）",
+          "first_seen": "2026-12-20"
+        },
+        {
+          "url": "https://www.business-standard.com/world-news/us-blacklists-51-entities-linked-to-semiconductor-cloud-computing",
+          "title": "US blacklists 51 entities linked to semiconductor, cloud computing sectors",
+          "source": "Business Standard",
+          "published_at": "2026-12-19",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一实体清单批次，原文 403",
+          "first_seen": "2026-12-20"
+        },
+        {
+          "url": "https://startupfortune.com/taiwan-opens-probe-of-firms-the-us-blacklisted-over-ai-chip-diversion/",
+          "title": "Taiwan opens probe of firms the US blacklisted over AI chip diversion",
+          "source": "startupfortune.com",
+          "published_at": "2026-12-19",
+          "signal": "context",
+          "in_daily": false,
+          "note": "AI 芯片转运，与智驾芯片无关",
+          "first_seen": "2026-12-20"
+        },
+        {
+          "url": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/",
+          "title": "Senate makes last-ditch effort to pass chip bills",
+          "source": "The Hill",
+          "published_at": "2026-12-19",
+          "signal": "context",
+          "in_daily": false,
+          "note": "国会芯片出口法案，未涉车规芯片",
+          "first_seen": "2026-12-20"
+        },
+        {
+          "url": "https://finance.eastmoney.com/a/202612193959738975.html",
+          "title": "地平线想给芯片生意多留几条路",
+          "source": "界面新闻（东方财富转载）",
+          "published_at": "2026-12-19",
+          "signal": "substitute",
+          "in_daily": false,
+          "note": "评论稿：地平线 IP 授权方可用各自供应链选择不同晶圆代工厂；其余为已记录信息",
+          "first_seen": "2026-12-20"
+        },
         {
           "url": "https://www.tmtpost.com/8245130.html",
           "title": "Edge AI Daily 早报（12月18日）",
@@ -509,66 +578,6 @@
           "in_daily": false,
           "first_seen": "2026-12-17",
           "note": "英伟达暂停对华供应 L20、RTX PRO 5000 等数据中心/显卡类非管制芯片，及评论稿；不涉车规智驾芯片，不改变判断"
-        },
-        {
-          "url": "https://seekingalpha.com/news/4683428-lutnick-insists-commerce-department-shut-down-limitless-nvidia-chip-sales-in-2025",
-          "title": "Lutnick insists Commerce Department 'shut down limitless' Nvidia chip sales in 2025",
-          "source": "Seeking Alpha",
-          "published_at": "2026-12-16",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-17",
-          "note": "英伟达暂停对华供应 L20、RTX PRO 5000 等数据中心/显卡类非管制芯片，及评论稿；不涉车规智驾芯片，不改变判断"
-        },
-        {
-          "url": "https://news.qq.com/rain/a/20261216A0CB4I00",
-          "title": "BIS新规落地，智驾迎来洗牌机会",
-          "source": "腾讯新闻",
-          "published_at": "2026-12-16",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-17",
-          "note": "英伟达暂停对华供应 L20、RTX PRO 5000 等数据中心/显卡类非管制芯片，及评论稿；不涉车规智驾芯片，不改变判断"
-        },
-        {
-          "url": "https://www.caixin.com/2026-12-16/102516220.html",
-          "title": "英伟达暂停对华供应多款非管制芯片 涉及L20、RTX PRO 5000等产品",
-          "source": "财新",
-          "published_at": "2026-12-16",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-17",
-          "note": "英伟达暂停对华供应 L20、RTX PRO 5000 等数据中心/显卡类非管制芯片，及评论稿；不涉车规智驾芯片，不改变判断"
-        },
-        {
-          "url": "https://www.caixin.com/2026-12-17/102516294.html",
-          "title": "T早报｜英伟达暂停对华供应多款非管制芯片…",
-          "source": "财新",
-          "published_at": "2026-12-16",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-17",
-          "note": "英伟达暂停对华供应 L20、RTX PRO 5000 等数据中心/显卡类非管制芯片，及评论稿；不涉车规智驾芯片，不改变判断"
-        },
-        {
-          "url": "https://www.tmtpost.com/8240252.html",
-          "title": "Edge AI Daily 早报（12月15日）",
-          "source": "钛媒体 最新",
-          "published_at": "2026-12-15",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-15",
-          "note": "评论稿/无关（量子出口管制、AI封锁综述、先进封装国产化等），不改变判断"
-        },
-        {
-          "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
-          "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
-          "source": "Federal Register · BIS",
-          "published_at": "2026-12-15",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-16",
-          "note": "量子与半导体技术出口管制新规（Federal Register 2026-25447）及解读，不涉及车规智驾芯片，不改变判断"
         }
       ]
     },
@@ -913,6 +922,16 @@
           "note": "建档时已知",
           "signal": "context",
           "in_daily": false
+        },
+        {
+          "url": "https://russpain.com/news/spain-s-autonomous-car-trials-need-shared-safety-evidence-134908/",
+          "title": "Spain's autonomous-car trials need shared safety evidence",
+          "source": "russpain.com",
+          "published_at": "2026-12-19",
+          "signal": "context",
+          "in_daily": false,
+          "note": "西班牙自动驾驶测试评论，未涉 Bolt",
+          "first_seen": "2026-12-20"
         },
         {
           "url": "https://cnevpost.com/2026/12/03/pony-ai-partners-bolt-robotaxis-spain/",
@@ -1294,6 +1313,26 @@
       ],
       "recent": [
         {
+          "url": "https://thetechhacker.com/news/tesla-robotaxi-round-rock-paused-cybercab-crash/",
+          "title": "Tesla Robotaxi Blocks Round Rock and Pflugerville After Cybercab Barrier Crash",
+          "source": "thetechhacker.com",
+          "published_at": "2026-12-19",
+          "signal": "context",
+          "in_daily": false,
+          "note": "天津万象城静态巡展（自媒体）/ 朗德罗克事故转载，无 NHTSA 新动作",
+          "first_seen": "2026-12-20"
+        },
+        {
+          "url": "https://feng.ifeng.com/c/8yzXxSb5IdG",
+          "title": "特斯拉新车亮相天津：没有方向盘、没有脚踏板",
+          "source": "feng.ifeng.com",
+          "published_at": "2026-12-19",
+          "signal": "context",
+          "in_daily": false,
+          "note": "天津万象城静态巡展（自媒体）/ 朗德罗克事故转载，无 NHTSA 新动作",
+          "first_seen": "2026-12-20"
+        },
+        {
           "url": "https://www.sohu.com/a/1116496508_122014422",
           "title": "特斯拉Cybercab在得州发生撞车事故",
           "source": "sohu.com",
@@ -1502,27 +1541,27 @@
         },
         {
           "question": "警方怎么说？",
-          "answer": "RM 620 西行；车辆规避时撞上护栏；未开罚单；仍在调查；已向 Tesla 调取视频；Tesla 人员到场",
+          "answer": "RM 620 西行；车辆规避时撞上护栏；未开罚单；仍在调查；已向 Tesla 调取视频；Tesla 人员到场。12-18 警方发言人对 CBS Austin 称 \"expect to have an update next week\"",
           "status": "open",
-          "as_of": "2026-12-17",
-          "basis": "Round Rock 警方（KXAN、KVUE）",
-          "url": "https://www.yahoo.com/news/articles/cybercab-paused-round-rock-pflugerville-232158297.html"
+          "as_of": "2026-12-18",
+          "basis": "Round Rock 警方（KXAN、KVUE、CBS Austin）",
+          "url": "https://cbsaustin.com/news/local/tesla-robotaxi-app-blocks-rides-in-round-rock-and-pflugerville-after-cybercab-crash"
         },
         {
           "question": "Tesla 有没有回应？",
-          "answer": "截至 12-17 晚仍未公开声明，也未说明何时恢复",
+          "answer": "截至 12-18 晚仍未公开声明，也未说明 App 封锁与事故是否有关、何时恢复",
           "status": "open",
-          "as_of": "2026-12-17",
-          "basis": "KXAN",
-          "url": "https://www.yahoo.com/news/articles/cybercab-paused-round-rock-pflugerville-232158297.html"
+          "as_of": "2026-12-18",
+          "basis": "CBS Austin",
+          "url": "https://cbsaustin.com/news/local/tesla-robotaxi-app-blocks-rides-in-round-rock-and-pflugerville-after-cybercab-crash"
         },
         {
           "question": "服务什么时候恢复？",
-          "answer": "KXAN：截至 12-17 晚 App 仍显示朗德罗克、普夫卢格维尔 \"service blocked\"；网友称 12-16 晚起部分市区短途可约、车辆避开限速 45 mph 及以上道路（未证实）",
+          "answer": "CBS Austin 12-18 21:40 CST：App 仍显示朗德罗克、普夫卢格维尔 \"service blocked\"，Tesla 未说明何时恢复；X 网友称 \"restored as of 12/19\"、朗德罗克 Cybercab 订单 \"back to normal\"（未证实）；另有网友称迈阿密—迈阿密海滩跨海湾行程被封锁，疑与避开 45 mph 以上道路有关",
           "status": "open",
-          "as_of": "2026-12-17",
-          "basis": "KXAN；X @nocontextmode25、@jinstone_",
-          "url": "https://www.yahoo.com/news/articles/cybercab-paused-round-rock-pflugerville-232158297.html"
+          "as_of": "2026-12-19",
+          "basis": "CBS Austin；X @yellon73、@XinZhang6068、@RobotaxiRadar",
+          "url": "https://cbsaustin.com/news/local/tesla-robotaxi-app-blocks-rides-in-round-rock-and-pflugerville-after-cybercab-crash"
         },
         {
           "question": "NHTSA SGO 报告怎么写（模式、车速、伤情）？",
@@ -1542,6 +1581,22 @@
         }
       ],
       "timeline": [
+        {
+          "date": "2026-12-19",
+          "event": "X 网友称朗德罗克、普夫卢格维尔服务已恢复；另有网友称迈阿密—迈阿密海滩跨海湾行程显示 service blocked",
+          "signal": "service",
+          "source": "X @yellon73、@RobotaxiRadar（网友说法）",
+          "url": "https://x.com/yellon73/status/2134335409702265041",
+          "verified": "secondhand"
+        },
+        {
+          "date": "2026-12-18",
+          "event": "CBS Austin：App 仍显示朗德罗克、普夫卢格维尔 service blocked；警方预计下周公布调查进展；NHTSA 仍在问询、未立案；Tesla 未声明",
+          "signal": "service",
+          "source": "CBS Austin",
+          "url": "https://cbsaustin.com/news/local/tesla-robotaxi-app-blocks-rides-in-round-rock-and-pflugerville-after-cybercab-crash",
+          "verified": "media"
+        },
         {
           "date": "2026-12-17",
           "event": "Round Rock 警方初步说明：Cybercab 在 RM 620 西行时为避免可能的碰撞采取规避动作，撞上护栏；车内无人、无人受伤、未开罚单，调查中，已向 Tesla 调取视频",
@@ -1592,6 +1647,66 @@
         }
       ],
       "recent": [
+        {
+          "url": "https://daxstreet.com/news/457816/tesla-cybercab-crashes-into-road-barrier-in-texas-as-robotaxi-safety-faces-scrutiny/",
+          "title": "Tesla Cybercab Crashes Into Road Barrier in Texas as Robotaxi Safety Faces Scrutiny",
+          "source": "daxstreet.com",
+          "published_at": "2026-12-20",
+          "signal": "context",
+          "in_daily": false,
+          "note": "转载与评论，无新答案",
+          "first_seen": "2026-12-20"
+        },
+        {
+          "url": "https://x.com/LLinkston/status/2134339981044777117",
+          "title": "An unoccupied Tesla Cybercab hit a roadside barrier in Round Rock, Texas, while making an evasive maneuver, police said. Tesla paused driverless rides...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-20",
+          "signal": "context",
+          "in_daily": false,
+          "note": "转载与评论，无新答案",
+          "first_seen": "2026-12-20"
+        },
+        {
+          "url": "https://x.com/BUFFatCA/status/2134341585865166859",
+          "title": "德州警方刚更新 Cybercab 撞护栏初查：空载无伤、未开罚单，是避让碰撞撞的。 12 月 15 日这起 Round Rock 事故后，不少视频都在说「纯视觉大白天直撞护栏」。但...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-20",
+          "signal": "context",
+          "in_daily": false,
+          "note": "转载与评论，无新答案",
+          "first_seen": "2026-12-20"
+        },
+        {
+          "url": "https://x.com/Samboomer1/status/2134351613657506218",
+          "title": "Re https://cbsaustin.com/news/local/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-20",
+          "signal": "context",
+          "in_daily": false,
+          "note": "转载与评论，无新答案",
+          "first_seen": "2026-12-20"
+        },
+        {
+          "url": "https://x.com/CalvinSellsATX/status/2134379535995121953",
+          "title": "Re @gbrulte @robotaxi Same in round rock tx",
+          "source": "X 搜索 · Robotaxi Round Rock",
+          "published_at": "2026-12-20",
+          "signal": "context",
+          "in_daily": false,
+          "note": "转载与评论，无新答案",
+          "first_seen": "2026-12-20"
+        },
+        {
+          "url": "https://x.com/AzizMarkets/status/2134404668155466070",
+          "title": "اصطدمت سيارة Cybercab ذاتية القيادة من Tesla بحاجز طريق في مدينة Round Rock قرب Austin يوم 15 ديسم...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-20",
+          "signal": "context",
+          "in_daily": false,
+          "note": "转载与评论，无新答案",
+          "first_seen": "2026-12-20"
+        },
         {
           "url": "https://x.com/VIN_786/status/2133960808514105469",
           "title": "NHTSA is contacting $TSLA for details after an empty driverless Cybercab hit a barrier in Round Rock, Texas. No one was hurt; police say the car took ",
@@ -1831,62 +1946,6 @@
           "in_daily": false,
           "first_seen": "2026-12-19",
           "note": "转载与评论，无新答案（警方初步说明、NHTSA 未立案、朗德罗克/普夫卢格维尔停服均已记录）"
-        },
-        {
-          "url": "https://x.com/blockchainfatty/status/2134085230357053848",
-          "title": "Re @rivianledger Round Rock Police already determined that the cybercab made an evasive maneuver to avoid a collision from another person. Services ar",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-19",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-19",
-          "note": "转载与评论，无新答案（警方初步说明、NHTSA 未立案、朗德罗克/普夫卢格维尔停服均已记录）"
-        },
-        {
-          "url": "https://x.com/NYKChannel/status/2134090897255973375",
-          "title": "🚨 BREAKING: Tesla paused robotaxi service in Round Rock and Pflugerville while investigating a crash. Riders in the area could not request rides.",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-19",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-19",
-          "note": "转载与评论，无新答案（警方初步说明、NHTSA 未立案、朗德罗克/普夫卢格维尔停服均已记录）"
-        },
-        {
-          "url": "https://www.google.com/search?q=%22Tesla%20Blocks%20Robotaxi%20Service%20in%20Texas%20After%20Cybercab%20Crashes%20Into%20Guardrail%22%20site%3Ayahoo.com&hl=en",
-          "title": "Tesla Blocks Robotaxi Service in Texas After Cybercab Crashes Into Guardrail - Yahoo",
-          "published_at": "2026-12-18",
-          "first_seen": "2026-12-18",
-          "signal": "context",
-          "in_daily": false,
-          "note": "建档回看"
-        },
-        {
-          "url": "https://www.google.com/search?q=%22Tesla%20Blocks%20Robotaxi%20Service%20in%20Texas%20After%20Cybercab%20Crashes%20Into%20Guardrail%22%20site%3Agadgetreview.com&hl=en",
-          "title": "Tesla Blocks Robotaxi Service in Texas After Cybercab Crashes Into Guardrail - Gadget Review",
-          "published_at": "2026-12-18",
-          "first_seen": "2026-12-18",
-          "signal": "context",
-          "in_daily": false,
-          "note": "建档回看"
-        },
-        {
-          "url": "https://www.google.com/search?q=%22Tesla%20Restricts%20Robotaxi%20Roads%20After%20Round%20Rock%20Cybercab%20Crash%22%20site%3Aperadaban.id&hl=en",
-          "title": "Tesla Restricts Robotaxi Roads After Round Rock Cybercab Crash - Peradaban.id",
-          "published_at": "2026-12-18",
-          "first_seen": "2026-12-18",
-          "signal": "context",
-          "in_daily": false,
-          "note": "建档回看"
-        },
-        {
-          "url": "https://www.google.com/search?q=%22Tesla%20Scrambling%20After%20a%20Cybercab%20Smashed%20Into%20a%20Guardrail%20Just%20Two%20Weeks%20After%20Expanding%20Operations%22%20site%3Afuturism.com&hl=en",
-          "title": "Tesla Scrambling After a Cybercab Smashed Into a Guardrail Just Two Weeks After Expanding Operations - Futurism",
-          "published_at": "2026-12-18",
-          "first_seen": "2026-12-18",
-          "signal": "context",
-          "in_daily": false,
-          "note": "建档回看"
         }
       ]
     },
@@ -2174,6 +2233,25 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-20",
+      "summary": "12月18日晚，CBS Austin称App仍封锁朗德罗克、普夫卢格维尔，警方预计下周公布调查进展、Tesla仍未声明；12月19日X网友称两地已恢复、迈阿密跨海湾行程被封锁（均未证实）",
+      "signal": "service",
+      "url": "https://cbsaustin.com/news/local/tesla-robotaxi-app-blocks-rides-in-round-rock-and-pflugerville-after-cybercab-crash",
+      "topic_id": "event-cybercab-roundrock",
+      "topic_title": "事件跟踪：Cybercab 朗德罗克撞护栏",
+      "signal_label": "服务"
+    },
+    {
+      "date": "2026-12-20",
+      "summary": "12月19日，台积电（中国）总经理罗镇球在地平线技术生态大会称将持续为地平线等设计伙伴提供车规级先进工艺和产能支持（首个代工厂方面的公开表态，未提出口管制与具体制程）；同日 BIS 新增实体清单为 AI 芯片转运企业，不涉智驾芯片；判断未变，仍为「正常申报能拿到，主要是时间问题」",
+      "signal": "approve",
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0282882.shtml",
+      "judgment_changed": false,
+      "topic_id": "bis-auto-chips",
+      "topic_title": "BIS 芯片管制 × 智驾芯片供给",
+      "signal_label": "放行"
+    },
     {
       "date": "2026-12-18",
       "summary": "新建事件跟踪。警方首次说明：车内无人、无人受伤，车辆为避免可能的碰撞采取规避动作后撞护栏（RM 620 西行），未开罚单、已向 Tesla 调取视频；据报道 NHTSA 已与 Tesla 联系、未立案；KXAN 称截至 12-17 晚服务仍被封锁，网友称部分市区短途已可约（未证实）",

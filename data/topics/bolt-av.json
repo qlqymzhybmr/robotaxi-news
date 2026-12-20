@@ -559,6 +559,16 @@
       "note": "CnEVPost 北京时间 12-03 13:05，称 announced on Thursday；motor.es 12-03 09:00（CET）；智通/部分中文稿称 12月2日宣布，但未找到早于 12-03 09:00 北京的原始稿。已收录进 12-04 daily（国内 L4 小马智行条目）",
       "signal": "context",
       "in_daily": false
+    },
+    {
+      "url": "https://russpain.com/news/spain-s-autonomous-car-trials-need-shared-safety-evidence-134908/",
+      "title": "Spain's autonomous-car trials need shared safety evidence",
+      "source": "russpain.com",
+      "published_at": "2026-12-19",
+      "signal": "context",
+      "in_daily": false,
+      "note": "西班牙自动驾驶测试评论，未涉 Bolt",
+      "first_seen": "2026-12-20"
     }
   ],
   "updates": []

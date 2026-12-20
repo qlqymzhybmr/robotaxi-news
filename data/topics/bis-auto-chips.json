@@ -359,6 +359,14 @@
       "source": "凤凰网 / IT之家（转述余凯发文）",
       "url": "https://tech.ifeng.com/c/8ysfQpK7fuE",
       "verified": "media"
+    },
+    {
+      "date": "2026-12-19",
+      "event": "台积电（中国）总经理罗镇球在地平线技术生态大会称将持续为中国车企及地平线等设计伙伴提供「稳定可靠的车规级先进工艺和产能支持」，并称地平线过去一年车规芯片出货 500 万套、中高阶同比增长 5 倍；未提出口管制、具体型号与制程",
+      "signal": "approve",
+      "source": "新浪科技（转述致辞）",
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0282882.shtml",
+      "verified": "media"
     }
   ],
   "seen": [
@@ -1239,6 +1247,67 @@
       "in_daily": false,
       "first_seen": "2026-12-19",
       "note": "背景稿（Lutnick 听证、实体清单 AI 芯片转运、NVIDIA 云服务合规等），无智驾芯片新进展；小鹏图灵芯片拆分见日报"
+    },
+    {
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0282882.shtml",
+      "title": "台积电罗镇球：全力支持先进车规级芯片先进工艺及产能，助力地平线产品顺利量产交付",
+      "source": "新浪科技",
+      "published_at": "2026-12-19",
+      "signal": "approve",
+      "in_daily": true,
+      "verified": "media",
+      "note": "12月19日上午地平线技术生态大会致辞；未提出口管制、型号与制程",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "url": "https://www.caixin.com/2026-12-19/102517118.html",
+      "title": "美国将中日韩、新马泰、印尼等国47家公司纳入出口管制“实体清单”",
+      "source": "财新",
+      "published_at": "2026-12-19",
+      "signal": "context",
+      "in_daily": false,
+      "note": "BIS 当地时间12月18日公告，理由为违规转运先进AI芯片，对象为云、数据中心、物流、芯片转卖公司，无智驾/车规芯片公司；Business Standard 报 51 家（403 未读）",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "url": "https://www.business-standard.com/world-news/us-blacklists-51-entities-linked-to-semiconductor-cloud-computing",
+      "title": "US blacklists 51 entities linked to semiconductor, cloud computing sectors",
+      "source": "Business Standard",
+      "published_at": "2026-12-19",
+      "signal": "context",
+      "in_daily": false,
+      "note": "同一实体清单批次，原文 403",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "url": "https://startupfortune.com/taiwan-opens-probe-of-firms-the-us-blacklisted-over-ai-chip-diversion/",
+      "title": "Taiwan opens probe of firms the US blacklisted over AI chip diversion",
+      "source": "startupfortune.com",
+      "published_at": "2026-12-19",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片转运，与智驾芯片无关",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "url": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/",
+      "title": "Senate makes last-ditch effort to pass chip bills",
+      "source": "The Hill",
+      "published_at": "2026-12-19",
+      "signal": "context",
+      "in_daily": false,
+      "note": "国会芯片出口法案，未涉车规芯片",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "url": "https://finance.eastmoney.com/a/202612193959738975.html",
+      "title": "地平线想给芯片生意多留几条路",
+      "source": "界面新闻（东方财富转载）",
+      "published_at": "2026-12-19",
+      "signal": "substitute",
+      "in_daily": false,
+      "note": "评论稿：地平线 IP 授权方可用各自供应链选择不同晶圆代工厂；其余为已记录信息",
+      "first_seen": "2026-12-20"
     }
   ],
   "updates": [
@@ -1254,6 +1323,13 @@
       "summary": "12月15日，地平线余凯称已于12月11日确认 5nm 星空芯片 S6P 不受 BIS 11月19日新规影响、可正常生产发货（首个独立智驾芯片公司的同类确认）；判断未变，仍为「正常申报能拿到，主要是时间问题」",
       "signal": "approve",
       "url": "https://tech.ifeng.com/c/8ysfQpK7fuE",
+      "judgment_changed": false
+    },
+    {
+      "date": "2026-12-20",
+      "summary": "12月19日，台积电（中国）总经理罗镇球在地平线技术生态大会称将持续为地平线等设计伙伴提供车规级先进工艺和产能支持（首个代工厂方面的公开表态，未提出口管制与具体制程）；同日 BIS 新增实体清单为 AI 芯片转运企业，不涉智驾芯片；判断未变，仍为「正常申报能拿到，主要是时间问题」",
+      "signal": "approve",
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0282882.shtml",
       "judgment_changed": false
     }
   ]

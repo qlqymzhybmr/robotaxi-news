@@ -494,6 +494,26 @@
       "in_daily": false,
       "first_seen": "2026-12-19",
       "note": "中文转载 12-17 朗德罗克事故报道，无新事实"
+    },
+    {
+      "url": "https://thetechhacker.com/news/tesla-robotaxi-round-rock-paused-cybercab-crash/",
+      "title": "Tesla Robotaxi Blocks Round Rock and Pflugerville After Cybercab Barrier Crash",
+      "source": "thetechhacker.com",
+      "published_at": "2026-12-19",
+      "signal": "context",
+      "in_daily": false,
+      "note": "天津万象城静态巡展（自媒体）/ 朗德罗克事故转载，无 NHTSA 新动作",
+      "first_seen": "2026-12-20"
+    },
+    {
+      "url": "https://feng.ifeng.com/c/8yzXxSb5IdG",
+      "title": "特斯拉新车亮相天津：没有方向盘、没有脚踏板",
+      "source": "feng.ifeng.com",
+      "published_at": "2026-12-19",
+      "signal": "context",
+      "in_daily": false,
+      "note": "天津万象城静态巡展（自媒体）/ 朗德罗克事故转载，无 NHTSA 新动作",
+      "first_seen": "2026-12-20"
     }
   ]
 }
