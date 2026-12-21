@@ -11,7 +11,7 @@
           {
             "company": "Tesla",
             "company_slug": "tesla",
-            "headline_html": "<b>Tesla：FSD（监督版）获欧盟成员国表决通过，预计1月正式授权；Cybercab在朗德罗克避让时撞上护栏，当地服务一度暂停；向加州DMV申请无人驾驶测试许可；Cybercab在迈阿密驶入海滨行人步道；媒体称Tesla获批亚利桑那无人驾驶测试许可</b>",
+            "headline_html": "<b>Tesla：FSD（监督版）获欧盟成员国表决通过，预计1月正式授权；Cybercab在朗德罗克撞上护栏；向加州DMV申请无人驾驶测试许可；Cybercab在迈阿密驶入海滨行人步道；媒体称Tesla获批亚利桑那无人驾驶测试许可</b>",
             "sub_items": [
               {
                 "label": "a",
@@ -22,7 +22,7 @@
               },
               {
                 "label": "b",
-                "content_html": "<b>12月15日</b>，一辆<b>Cybercab在得州朗德罗克RM 620撞上护栏端头</b>。朗德罗克警方称车内无人、无人受伤，车辆<b>为避免可能的碰撞采取了规避动作</b>，未开罚单，已向Tesla调取视频；NHTSA称已与Tesla联系，未立案。事故后Tesla App将朗德罗克、普夫卢格维尔标为「service blocked」，奥斯汀地区行程避开限速45 mph及以上道路；<b>12月19日起朗德罗克服务部分恢复</b>。Tesla未公开回应。此前12月2日，奥斯汀服务区扩大至689平方英里，纳入朗德罗克。",
+                "content_html": "<b>12月15日</b>，<b>得州朗德罗克</b>一辆无人<b>Cybercab撞上护栏端头</b>，无人受伤，初步判断原因为车辆<b>避免碰撞采取规避动作。</b>事故后Tesla暂停朗德罗克、普夫卢格维尔服务，奥斯汀地区行程避开限速45 mph及以上道路，12月19日起朗德罗克服务部分恢复。此前12月2日，朗德罗克刚被纳入奥斯汀服务区。<div><table class=\"img-grid-block\" style=\"width: 100%; border-collapse: collapse; margin: 12px 0px; table-layout: fixed;\"><tbody><tr><td style=\"width:100%;padding:6px;text-align:center;vertical-align:top;border:none\"><figure style=\"margin:0;text-align:center\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/robotaxi-cybercab-crash-round-rock-texas.jpg?quality=82&amp;amp;strip=all&amp;amp;w=1600\" title=\"点击调整大小\" style=\"width: 50%; height: auto; display: block; border-radius: 4px; cursor: pointer; margin: 8px auto;\"><figcaption style=\"font-size:12px;color:#6b7280;margin-top:6px;text-align:center\">事故现场图片</figcaption></figure></td></tr></tbody></table><br></div>",
                 "daily_ids": [
                   "2026-12-17-002",
                   "2026-12-18-001",
@@ -31,16 +31,13 @@
               },
               {
                 "label": "c",
-                "content_html": "<b>12月16日</b>，加州DMV和媒体确认收到Tesla的<b>无人驾驶测试许可申请</b>，目前Tesla在加州只持有带安全员测试许可；无人收费载客还需DMV部署许可和CPUC运营许可。",
-                "daily_ids": [
-                  "2026-12-17-001"
-                ]
+                "content_html": "<b>12月16日</b>，迈阿密海滩一辆<b>无人Cybercab误驶入禁止机动车通行的海滨步道（Beachwalk）</b>，后被一名骑行者拦停，无人受伤，当地警方要求Tesla对全市行人专用区域设置地理围栏，禁止车辆驶入。"
               },
               {
                 "label": "d",
-                "content_html": "<b>12月16日</b>，迈阿密海滩一辆<b>无人Cybercab误驶入禁止机动车通行的海滨步道（Beachwalk）</b>，后被一名骑行者拦停，无人受伤，当地警方要求Tesla对全市行人专用区域设置地理围栏，禁止车辆驶入。",
+                "content_html": "<b>12月16日</b>，加州DMV和媒体确认收到Tesla的<b>无人驾驶测试许可申请</b>，目前Tesla在加州只持有带安全员测试许可；无人收费载客还需DMV部署许可和CPUC运营许可。",
                 "daily_ids": [
-                  "2026-12-17-003"
+                  "2026-12-17-001"
                 ]
               },
               {
@@ -76,7 +73,7 @@
           {
             "company": "Verne/小马智行",
             "company_slug": "verne",
-            "headline_html": "<b>Verne/小马智行：萨格勒布全无人载客试运营扩至市中心100多公里道路；欧委会拟暂扣克罗地亚6,656万欧元复苏基金</b>",
+            "headline_html": "<b>Verne/小马智行：萨格勒布全无人载客试运营扩至市中心100多公里道路；Verne自研Robotaxi项目未达标，欧委会暂扣6,656万欧元补贴</b>",
             "sub_items": [
               {
                 "label": "a",
@@ -87,7 +84,7 @@
               },
               {
                 "label": "b",
-                "content_html": "<b>12月14日</b>，欧委会因Verne Robotaxi项目5项目标只完成2项、8月31日前未取得整车型式认证，<b>拟从克罗地亚复苏基金暂扣66,561,518欧元</b>；克罗地亚可在2个月内补充材料。此前Verne获得欧盟自研Robotaxi项目补贴，23年获约8,975万欧元预付款。",
+                "content_html": "<b>12月14日</b>，欧委会因Verne自研Robotaxi项目5项目标仅完成2项，且未在8月31日前取得整车型式认证，<b>拟从克罗地亚复苏基金暂扣6,656万欧元</b>。此前Verne获得欧盟自研Robotaxi项目补贴，23年获约8,975万欧元预付款。 -- 这条是Verne自研Robotaxi，和小马无关，建议可以删除？",
                 "daily_ids": [
                   "2026-12-16-010"
                 ]
@@ -221,7 +218,7 @@
         ]
       }
     ],
-    "edited_at": "2026-12-21T03:58:11.290Z"
+    "edited_at": "2026-12-21T05:13:32.301Z"
   },
   {
     "week_id": "2026-W50",
