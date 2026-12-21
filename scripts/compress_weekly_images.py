@@ -10,6 +10,9 @@
 因为粘贴路径没变，新贴的图仍是 PNG，所以这个脚本设计成**可重复运行**：
 每次跑只压缩尚未压缩的图，已经是 WebP 的跳过。
 
+2026-12-21：文件涨到 20MB，网页每次保存都要整体上传，非常慢。增加长边上限 1400px、质量 85，
+已有 WebP 但尺寸超标的也会重压。建议每次周报定稿后跑一次（daily 定时任务也可顺带跑）。
+
 用法：
     python scripts/compress_weekly_images.py            # 预览，不写入
     python scripts/compress_weekly_images.py --apply    # 实际写入
@@ -25,7 +28,9 @@ from pathlib import Path
 from PIL import Image
 
 TARGET = Path("docs/data/weekly_overrides.json")
-QUALITY = 90  # 实测 q90 文字边缘无可见伪影；再低会开始糊
+QUALITY = 85  # 2026-12-21 由 90 调到 85：配合限制长边，肉眼看不出差别，体积再降约 35%
+# 周报正文最宽 760px，长边 1400px 在 2 倍屏上仍清晰；更大的图只是白占体积
+MAX_SIDE = 1400
 DATA_URI = re.compile(r"data:image/(\w+);base64,([A-Za-z0-9+/=]+)")
 
 
@@ -33,6 +38,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="压缩 weekly_overrides.json 内联图片")
     ap.add_argument("--apply", action="store_true", help="实际写入（默认只预览）")
     ap.add_argument("--quality", type=int, default=QUALITY)
+    ap.add_argument("--max-side", type=int, default=MAX_SIDE, help="长边超过此像素就等比缩小")
     ap.add_argument("--target", default=str(TARGET))
     args = ap.parse_args()
 
@@ -54,14 +60,19 @@ def main() -> int:
 
     def convert(m: re.Match) -> str:
         fmt, payload = m.group(1).lower(), m.group(2)
-        if fmt == "webp":
-            stats["skipped"] += 1
-            return m.group(0)
         try:
             raw = base64.b64decode(payload)
             im = Image.open(io.BytesIO(raw))
+            # 已经是 WebP 且尺寸合规的跳过（反复重编码会累积损失）
+            if fmt == "webp" and max(im.size) <= args.max_side:
+                stats["skipped"] += 1
+                return m.group(0)
+            im = im.convert("RGB")
+            if max(im.size) > args.max_side:
+                sc = args.max_side / max(im.size)
+                im = im.resize((round(im.width * sc), round(im.height * sc)), Image.LANCZOS)
             buf = io.BytesIO()
-            im.convert("RGB").save(buf, format="WEBP", quality=args.quality)
+            im.save(buf, format="WEBP", quality=args.quality)
             new_payload = base64.b64encode(buf.getvalue()).decode("ascii")
         except Exception as exc:  # 坏图不应该毁掉整个文件
             print(f"  ! 第 {stats['converted']+stats['failed']+1} 张转换失败，保持原样：{exc}")
