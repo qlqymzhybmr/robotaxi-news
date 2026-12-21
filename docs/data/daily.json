@@ -1,5 +1,70 @@
 [
   {
+    "date": "2026-12-21",
+    "items": [
+      {
+        "id": "2026-12-21-001",
+        "date": "2026-12-21",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月20日，朗德罗克Robotaxi服务部分恢复、Cybercab与Model Y均可预约，部分区域仍不可达；网友称奥斯汀仍避开45 mph以上道路、圣安东尼奥行程绕开主干道",
+        "summary_html": "<p>据 Drive Tesla Canada <b>12月20日 10:41（美国东部时间）</b> 报道，根据 <b>12月19日（周六）</b> 网友在 X 上发布的叫车截图，Tesla 已 <b>部分恢复朗德罗克（Round Rock）的 Robotaxi 服务</b>，<b>Cybercab 和 Model Y</b> 均可再次预约，但 <b>\"some areas remain inaccessible\"</b>，文章未列出具体开放与封锁范围。Tesla 仍未就 <b>12月15日</b> Cybercab 撞护栏事故及服务封锁公开表态；Round Rock 警方此前称 <b>下周</b> 公布调查进展，<b>NHTSA</b> 已与 Tesla 联系、未开启正式调查。</p><p>北京时间 <b>12月21日 05:14、05:28</b>，X 账号 @RobotaxiRadar 汇总乘客反馈：<b>奥斯汀</b> 的行程仍 <b>避开全部 45 mph 及以上道路</b>，一名住在 25 mph 街道的乘客上车点被改到 <b>步行约8分钟</b> 外；<b>圣安东尼奥</b> 多个原本可达的地点变为不可达或需大幅绕行，行程 <b>\"avoiding major roads, regardless of speed limit\"</b>，Tesla 未作说明（来自X上网友）。</p>",
+        "source_name": "Drive Tesla Canada 2026-12-20",
+        "source_url": "https://driveteslacanada.ca/news/tesla-robotaxi-round-rock-cybercab-crash/",
+        "published_at": "2026-12-20",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-21-002",
+        "date": "2026-12-21",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月19日晚（美国中部时间），Tesla App 4.64.0更新加入Cybercab车主功能，含自动泊车、召唤接驾与远程充电",
+        "summary_html": "<p>北京时间 <b>12月20日 11:49</b>，Sawyer Merritt 发帖称 Tesla 发布新版 App，更新说明含 <b>\"Cybercab support\"</b>。据 Not a Tesla App <b>12月20日</b> 报道，<b>Tesla App 4.64.0</b> 加入 <b>Cybercab 3D 车型</b> 与整套车主控制：下车后可选 <b>\"Find parking\" / \"Go home\" / \"Circle nearby\" / \"Stay parked\"</b>；通过 UWB 的 <b>\"Pick Me Up\"</b> 召唤接驾、行程中 <b>\"Drop Off Early?\"</b>；仅限车内使用的蓝牙 <b>\"Manual Controls\"</b>；可关闭自动驾驶的 <b>Hold 模式</b>，以及自助与远程充电。Cybercab 暂不支持车辆共享。</p><p>Cybercab 个人订单于 <b>11月13日</b> 开放，售价 <b>$29,990</b>，须订阅 <b>$299/月</b> 自动驾驶服务，首批交付限 <b>奥斯汀、达拉斯、休斯敦、圣安东尼奥、沃斯堡</b> 5 城。Not a Tesla App 称交付 <b>\"expected to begin this month\"</b>，Tesla 尚未公布交付日期；<b>12月12日</b> 已有受邀买家在 App 中看到 Cybercab。</p>",
+        "source_name": "Not a Tesla App 2026-12-20",
+        "source_url": "https://www.notateslaapp.com/news/5224/tesla-app-update-adds-cybercab-support-ahead-of-deliveries",
+        "published_at": "2026-12-20",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-21-003",
+        "date": "2026-12-21",
+        "company": "Zoox",
+        "company_slug": "zoox",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Zoox：12月20日，奥斯汀一辆Zoox测试车转入警方封锁的东区死亡事件现场、触碰警戒线，Zoox称已知悉并调查",
+        "summary_html": "<p>据 KXAN <b>12月20日（周日）</b> 报道，视频显示一辆 <b>Zoox</b> 自动驾驶车在奥斯汀东区 <b>East Cesar Chavez Street 与 San Marcos Street</b> 路口附近 <b>转入警方正在处置的现场</b>，车辆 <b>触碰封锁现场的警戒线</b>，一名警员站在车前。现场为一名无家可归者死亡事件，<b>奥斯汀警察局（APD）</b> 称属 <b>\"non-suspicious death\"</b>。</p><p>Zoox 回应称 <b>已知悉并正在调查</b>。Zoox 目前在奥斯汀处于测试阶段，<b>未向公众开放</b>；报道未说明车型、车内是否有安全员或乘客。</p>",
+        "source_name": "KXAN 2026-12-20",
+        "source_url": "https://www.kxan.com/news/local/austin/video-zoox-av-appears-to-drive-into-east-austin-police-scene/",
+        "published_at": "2026-12-20",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-21-004",
+        "date": "2026-12-21",
+        "company": "行业",
+        "company_slug": "industry",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "德州 DMV：12家共登记4,902辆，Waymo较12月20日+4辆（按VIN前缀推断RT 3辆、I-PACE 1辆），其余11家无变化",
+        "summary_html": "<p><b>12月21日09:30前后（北京时间）</b>，逐家抓取德州 TxMCCS 官方登记快照，<b>12家请求全部成功</b>，快照日期均为当日。对比 <b>12月20日</b> 快照，<b>Waymo 新增4个VIN、移除0个</b>，其中 <b>3辆</b> 为 L6T 前缀（按此前口径归为 <b>RT</b>）、<b>1辆</b> 为 SAD 前缀（<b>I-PACE</b>）；其余 11 家新增、移除 VIN 均为 0。</p><p><b>Tesla Robotaxi 2,446辆</b>（Cybercab <b>1,712</b> / Model Y <b>734</b>，沿用此前按 VIN 前缀推断的分布）、<b>Waymo 1,612辆</b>（I-PACE 935 / RT 677，按 VIN 前缀推断）、Avride 344、Zoox 173、Aurora 91、Gatik AI 64、Nuro 47、Kodiak Robotics 36、Torc Robotics 32、May Mobility 22、Waabi Logistics 21、Bot Auto TX 14。合计 <b>4,902辆</b>，对比9月3日基线（2,111辆）净增 <b>2,791辆</b>。这是12家已追踪玩家的合计，不是全州企业普查；<b>登记车辆不等于实际运营车队</b>，官方接口不返回车型字段；登记变更发生时间无法从快照推定。</p>",
+        "source_name": "Automated Motor Vehicles：德州 DMV TxMCCS 登记接口",
+        "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies?searchValue=Waymo&searchType=company_name",
+        "published_at": "2026-12-21",
+        "rating": 2,
+        "lang": "en"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "items": [
       {

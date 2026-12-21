@@ -1336,6 +1336,26 @@
       "city": "Atlanta GA",
       "site": "atlantanewsfirst.com",
       "name": "Atlanta News First WANF"
+    },
+    {
+      "city": "Austin TX",
+      "site": "statesman.com",
+      "name": "Austin American-Statesman"
+    },
+    {
+      "city": "Austin TX",
+      "site": "kxan.com",
+      "name": "KXAN NBC Austin"
+    },
+    {
+      "city": "Austin TX",
+      "site": "kvue.com",
+      "name": "KVUE ABC Austin"
+    },
+    {
+      "city": "Austin TX",
+      "site": "cbsaustin.com",
+      "name": "CBS Austin (KEYE)"
     }
   ],
   "Motional": [

@@ -367,6 +367,14 @@
       "source": "新浪科技（转述致辞）",
       "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0282882.shtml",
       "verified": "media"
+    },
+    {
+      "date": "2026-12-20",
+      "event": "美参议院以一致同意通过出口管制法案包（Export Controls Modernization Act，含 AI Overwatch Act、Chip Security Act、MATCH Act 等），针对先进 AI 芯片对华出口、芯片位置追踪及制造设备，提高违规罚款；待众议院表决。不涉车规智驾芯片",
+      "signal": "context",
+      "source": "TechCrunch / Bloomberg / Washington Post",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "verified": "media"
     }
   ],
   "seen": [
@@ -1308,6 +1316,136 @@
       "in_daily": false,
       "note": "评论稿：地平线 IP 授权方可用各自供应链选择不同晶圆代工厂；其余为已记录信息",
       "first_seen": "2026-12-20"
+    },
+    {
+      "url": "https://www.tmtpost.com/8246828.html",
+      "title": "Edge AI Daily 早报（12月20日）",
+      "source": "钛媒体 最新",
+      "published_at": "2026-12-20",
+      "signal": "context",
+      "in_daily": false,
+      "note": "转载与评论，无新答案",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "url": "https://www.sohu.com/a/1117321228_121487107",
+      "title": "不断供！台积电中国大陆车芯明年上3nm",
+      "source": "sohu.com",
+      "published_at": "2026-12-20",
+      "signal": "approve",
+      "in_daily": false,
+      "note": "自媒体称台积电大陆车芯明年上 3nm，未找到原话，暂不采信",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "url": "https://seekingalpha.com/news/4684857-senate-passes-tougher-ai-chip-export-controls-raising-risks-for-nvidia",
+      "title": "Senate passes tougher AI chip export controls, raising risks for Nvidia",
+      "source": "seekingalpha.com",
+      "published_at": "2026-12-20",
+      "signal": "context",
+      "in_daily": false,
+      "note": "转载与评论，无新答案",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "url": "https://www.msn.com/en-xl/news/other/us-adds-korean-semiconductor-distributor-to-export-control-list/ar-AA2k0g3I",
+      "title": "US adds Korean semiconductor distributor to export control list",
+      "source": "msn.com",
+      "published_at": "2026-12-20",
+      "signal": "context",
+      "in_daily": false,
+      "note": "转载与评论，无新答案",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
+      "title": "Senate passes bipartisan AI chip export controls targeting China, sends package to House",
+      "source": "foxbusiness.com",
+      "published_at": "2026-12-20",
+      "signal": "context",
+      "in_daily": false,
+      "note": "转载与评论，无新答案",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "url": "https://www.sohu.com/a/1117413599_458015",
+      "title": "美国芯片管制收紧，台积电表态：会持续保持对中国大陆车规级芯片 ...",
+      "source": "sohu.com",
+      "published_at": "2026-12-20",
+      "signal": "context",
+      "in_daily": false,
+      "note": "转载与评论，无新答案",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
+      "title": "AI Chip Export Controls Pass US Senate in Measure Aimed at China",
+      "source": "bloomberg.com",
+      "published_at": "2026-12-20",
+      "signal": "context",
+      "in_daily": false,
+      "note": "转载与评论，无新答案",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "url": "https://www.securities.io/ai-chip-and-equipment-export-control-bills-clear-the-senate/",
+      "title": "AI Chip and Equipment Export Control Bills Clear the Senate",
+      "source": "securities.io",
+      "published_at": "2026-12-20",
+      "signal": "context",
+      "in_daily": false,
+      "note": "转载与评论，无新答案",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "url": "https://www.eet-china.com/news/202612212825.html",
+      "title": "美参议院通过出口管制新法案，拟进一步收紧先进AI芯片对华出口",
+      "source": "eet-china.com",
+      "published_at": "2026-12-20",
+      "signal": "context",
+      "in_daily": false,
+      "note": "转载与评论，无新答案",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
+      "title": "Senate passes chip export control legislation, sends package to House",
+      "source": "finance.yahoo.com",
+      "published_at": "2026-12-20",
+      "signal": "context",
+      "in_daily": false,
+      "note": "转载与评论，无新答案",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "url": "https://www.newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240",
+      "title": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next",
+      "source": "newsweek.com",
+      "published_at": "2026-12-20",
+      "signal": "context",
+      "in_daily": false,
+      "note": "转载与评论，无新答案",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "title": "US Senate passes new chip export controls",
+      "source": "techcrunch.com",
+      "published_at": "2026-12-20",
+      "signal": "context",
+      "in_daily": false,
+      "note": "参议院通过出口管制法案包，不涉车规芯片",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "url": "https://www.tmtpost.com/8247253.html",
+      "title": "Edge AI Daily 早报（12月21日）",
+      "source": "钛媒体 最新",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "转载与评论，无新答案",
+      "first_seen": "2026-12-21"
     }
   ],
   "updates": [
@@ -1330,6 +1468,13 @@
       "summary": "12月19日，台积电（中国）总经理罗镇球在地平线技术生态大会称将持续为地平线等设计伙伴提供车规级先进工艺和产能支持（首个代工厂方面的公开表态，未提出口管制与具体制程）；同日 BIS 新增实体清单为 AI 芯片转运企业，不涉智驾芯片；判断未变，仍为「正常申报能拿到，主要是时间问题」",
       "signal": "approve",
       "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0282882.shtml",
+      "judgment_changed": false
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "12月20日，美参议院一致通过 AI 芯片与芯片制造设备出口管制法案包（含 AI Overwatch、Chip Security、MATCH 法案），待众议院表决；针对先进 AI 芯片，不涉车规智驾芯片；判断未变，仍为「正常申报能拿到，主要是时间问题」",
+      "signal": "context",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
       "judgment_changed": false
     }
   ]

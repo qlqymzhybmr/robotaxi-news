@@ -514,6 +514,26 @@
       "in_daily": false,
       "note": "天津万象城静态巡展（自媒体）/ 朗德罗克事故转载，无 NHTSA 新动作",
       "first_seen": "2026-12-20"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20261220A0A00X00",
+      "title": "特斯拉申请加州无人驾驶测试许可，但落地收费Robotaxi仍隔着多道关",
+      "source": "news.qq.com",
+      "published_at": "2026-12-20",
+      "signal": "context",
+      "in_daily": false,
+      "note": "评论稿（加州无人测试许可、合规成本解读），无 NHTSA 新动作",
+      "first_seen": "2026-12-21"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20261220A0CFJ700",
+      "title": "删掉方向盘容易，想让监管点头难！Cybercab要交多少“安全学费”？",
+      "source": "news.qq.com",
+      "published_at": "2026-12-20",
+      "signal": "context",
+      "in_daily": false,
+      "note": "评论稿（加州无人测试许可、合规成本解读），无 NHTSA 新动作",
+      "first_seen": "2026-12-21"
     }
   ]
 }
