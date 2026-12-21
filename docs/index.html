@@ -1364,7 +1364,7 @@ async function saveWeeklyOverride() {
     // 也不要写出一个残缺文件。
     let sha = '';
     const apiOverrides = {};
-    const getRes = await fetch(apiBase, { headers });
+    const getRes = await fetch(apiBase, { headers, cache: 'no-store' });  // 不走浏览器缓存：缓存的 200 会掩盖 token 失效，也会拿到过期的 sha
     if (getRes.ok) {
       const fd = await getRes.json();
       sha = fd.sha || '';
@@ -1373,7 +1373,7 @@ async function saveWeeklyOverride() {
         text = decodeURIComponent(escape(atob(fd.content.replace(/\n/g, ''))));
       } else if (fd.git_url) {
         // >1MB：Contents API 不给 content，但 Blobs API 仍然给（上限 100MB）
-        const blobRes = await fetch(fd.git_url, { headers });
+        const blobRes = await fetch(fd.git_url, { headers, cache: 'no-store' });
         if (blobRes.ok) {
           const bd = await blobRes.json();
           if (bd.content) text = decodeURIComponent(escape(atob(bd.content.replace(/\n/g, ''))));
@@ -1421,6 +1421,7 @@ async function saveWeeklyOverride() {
     setTimeout(() => renderWeekly(), 1200);
   } catch (err) {
     showWeeklyEditStatus('error', '保存失败：' + err.message + patErrorHint(err.message));
+    if (/\b401\b|Bad credentials/.test(err.message || '')) alert('GitHub PAT 无效（401），编辑内容还在页面上没有丢。请到「周报选稿」点 PAT 旁的「修改」粘贴新 token，保存成功后回到周报再点保存。');
     if (saveBtn) { saveBtn.disabled = false; saveBtn.textContent = '保存编辑版到 GitHub'; }
   }
 }
@@ -1802,6 +1803,17 @@ async function savePAT() {
   renderSelections();
 }
 
+function openPatEditorIf401(msg) {
+  if (!/\b401\b|Bad credentials/.test(msg || '')) return;
+  try { switchTab('selections'); } catch (e) {}
+  setTimeout(() => {
+    const el = document.getElementById('pat-expand');
+    if (el) el.classList.remove('hidden');
+    const inp = document.getElementById('gh-pat-input');
+    if (inp) { inp.value = ''; inp.focus(); }
+  }, 50);
+}
+
 function patErrorHint(msg) {
   return /\b401\b|Bad credentials/.test(msg || '') ? '（GitHub PAT 无效或已过期：请在「周报选稿」点 PAT 旁的「修改」，粘贴新 token 后保存）' : '';
 }
@@ -1820,7 +1832,7 @@ async function saveSelections() {
 
     // Get current file SHA
     let sha = '';
-    const getRes = await fetch(apiBase, { headers });
+    const getRes = await fetch(apiBase, { headers, cache: 'no-store' });  // 不走浏览器缓存：缓存的 200 会掩盖 token 失效，也会拿到过期的 sha
     if (getRes.ok) { const fd = await getRes.json(); sha = fd.sha || ''; }
     else if (getRes.status !== 404) throw new Error(`GitHub API ${getRes.status}: ${await getRes.text()}`);
 
@@ -1836,6 +1848,7 @@ async function saveSelections() {
     showSelStatus('success', '✓ 选稿已保存到 GitHub（运行 git pull 后可在本地使用）');
   } catch (err) {
     showSelStatus('error', '保存失败：' + err.message + patErrorHint(err.message));
+    openPatEditorIf401(err.message);
   } finally {
     if (btn) { btn.disabled = false; btn.textContent = '保存选稿到 GitHub'; }
     updateSelSaveBtn();
