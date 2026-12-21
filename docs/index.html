@@ -1244,8 +1244,10 @@ function handleEditPaste(e) {
     const match = htmlData.match(/<img[^>]+src=["']([^"']+)["']/i);
     if (match && match[1] && !match[1].startsWith('blob:')) {
       e.preventDefault();
-      if (slot) insertImageAtCursorInGrid(match[1], slot);
-      else insertImageAtCursor(match[1]);
+      const src0 = match[1];
+      const put = (src) => { if (slot) insertImageAtCursorInGrid(src, slot); else insertImageAtCursor(src); };
+      if (src0.startsWith('data:image/')) compressDataUrl(src0).then(put);
+      else put(src0);
       return;
     }
   }
@@ -1254,8 +1256,8 @@ function handleEditPaste(e) {
   const imageItem = items.find(i => i.type.startsWith('image/'));
   if (imageItem) {
     e.preventDefault();
-    if (slot) { const blob = imageItem.getAsFile(); if (blob) { const r = new FileReader(); r.onload = ev => insertImageAtCursorInGrid(ev.target.result, slot); r.readAsDataURL(blob); } }
-    else imageToBase64AndInsert(imageItem);
+    const blob = imageItem.getAsFile();
+    if (blob) compressImageBlob(blob).then(src => { if (slot) insertImageAtCursorInGrid(src, slot); else insertImageAtCursor(src); });
     return;
   }
   // 3. 文字粘贴：去掉外来格式，只插入纯文字，避免字体/颜色污染
@@ -1264,6 +1266,35 @@ function handleEditPaste(e) {
     e.preventDefault();
     document.execCommand('insertText', false, textData);
   }
+}
+
+// 粘贴的图片在浏览器里先压缩再内联：长边 ≤1400px、WebP 质量 0.85。
+// 2026-12-21：原始截图 PNG 直接内联让 weekly_overrides.json 涨到 20MB，每次保存都要整体上传，非常慢。
+// 与 scripts/compress_weekly_images.py 的参数一致；浏览器不支持 WebP 或压完反而更大时保留原图。
+const PASTE_MAX_SIDE = 1400, PASTE_QUALITY = 0.85;
+function readAsDataUrl(blob) {
+  return new Promise((res, rej) => { const r = new FileReader(); r.onload = ev => res(ev.target.result); r.onerror = rej; r.readAsDataURL(blob); });
+}
+function compressDataUrl(dataUrl) {
+  return new Promise((resolve) => {
+    const img = new Image();
+    img.onload = () => {
+      try {
+        const sc = Math.min(1, PASTE_MAX_SIDE / Math.max(img.naturalWidth, img.naturalHeight));
+        const w = Math.round(img.naturalWidth * sc), h = Math.round(img.naturalHeight * sc);
+        const c = document.createElement('canvas'); c.width = w; c.height = h;
+        const ctx = c.getContext('2d'); ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, w, h); ctx.drawImage(img, 0, 0, w, h);
+        const out = c.toDataURL('image/webp', PASTE_QUALITY);
+        resolve(out.startsWith('data:image/webp') && out.length < dataUrl.length ? out : dataUrl);
+      } catch (e) { resolve(dataUrl); }
+    };
+    img.onerror = () => resolve(dataUrl);
+    img.src = dataUrl;
+  });
+}
+async function compressImageBlob(blob) {
+  const raw = await readAsDataUrl(blob);
+  return compressDataUrl(raw);
 }
 
 function imageToBase64AndInsert(clipboardItem) {
