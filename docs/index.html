@@ -1777,8 +1777,9 @@ function togglePATExpand() {
 async function savePAT() {
   let val = (document.getElementById('gh-pat-input').value || '').replace(/\s+/g, '');
   if (!val) { alert('PAT 不能为空'); return; }
-  const parts = val.match(/(github_pat_[A-Za-z0-9_]+|ghp_[A-Za-z0-9]+)/g) || [];
-  if (parts.length > 1) val = parts[parts.length - 1];  // 粘贴成了多个 token，取最后一个
+  // 粘贴成了「旧+新」多个 token：从最后一个 token 前缀处截取
+  const cut = Math.max(val.lastIndexOf('github_pat_'), val.lastIndexOf('ghp_'));
+  if (cut > 0) val = val.slice(cut);
   if (!/^(github_pat_|ghp_)/.test(val)) {
     if (!confirm('这串内容不像 GitHub PAT（通常以 ghp_ 或 github_pat_ 开头），仍要保存吗？')) return;
   }
