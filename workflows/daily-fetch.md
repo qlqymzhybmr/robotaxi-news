@@ -946,9 +946,11 @@ Phase 1 ~ Phase 6 全部完成后,统一告诉用户。
 
 | 事项 | 频率 | 命令 / 做法 |
 |------|------|------|
-| **滚动 daily 归档** | 约每月，或 daily.json 超过 100 天时 | `python scripts/roll_daily_archive.py --apply`（默认保留近 90 天，脚本对条目数做守恒校验，不一致会拒绝写入） |
-| **压缩周报图片** | 每次周报贴过新图之后 | `python scripts/compress_weekly_images.py --apply`（幂等，已是 WebP 的会跳过） |
+| **滚动 daily 归档** | **已自动**：每天定时任务跑完日报后，daily.json 超过 100 天就执行 | `python scripts/roll_daily_archive.py --apply`（默认保留近 90 天，脚本对条目数做守恒校验，不一致会拒绝写入） |
+| **压缩周报图片** | **已自动**：每天定时任务跑完日报后执行；网页粘贴图片时也会先在浏览器里压缩 | `python scripts/compress_weekly_images.py --apply`（长边 ≤1400px、WebP q85；幂等，已合规的跳过） |
 | **核查 local_media.json** | 每季度 | 各公司是否有新运营城市；旧站点是否还有效 |
 | **复查静默源** | 当 Phase 6 连续 2 天报同一个源 | 手动打开该 feed URL 确认是上游改版还是路由下线 |
+
+**2026-12-21 起这两项由 `scripts/cron_daily_fetch.sh` 的 `run_maintenance` 每天自动做**（此前手动、长期没跑：weekly_overrides.json 涨到 20MB 导致网页保存极慢，daily.json 积到 154 天）。维护结果写在当天的 cron 日志里；推送冲突时自动撤回、次日重试。
 
 **为什么图片压缩要定期做**：网页的粘贴路径仍然是 `FileReader.readAsDataURL`，贴进去的新图还是未压缩 PNG。2026-09-01 时两张图就把 `weekly_overrides.json` 撑到 1.56MB、实际传输 1181KB，占了全站首屏的 61%。

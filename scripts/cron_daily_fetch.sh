@@ -103,8 +103,45 @@ run_daily() {
   rm -f "$out"
 }
 
+# 定期维护（2026-12-21 加入定时任务；此前是手动，长期没跑导致 weekly_overrides.json 涨到 20MB、
+# daily.json 积到 154 天）。不调用 Claude，纯脚本，幂等：没有变化就不提交。
+#   - 周报内联图片压缩：长边 ≤1400px、WebP q85（网页粘贴时也会压，这里兜底）
+#   - daily.json 超过 100 天时滚动归档，保留近 90 天
+# 推送失败（例如与网页编辑同时改了 weekly_overrides.json）就撤回这次维护提交、只还原这三个文件，第二天再做。
+MAINT_FILES="docs/data/weekly_overrides.json docs/data/daily.json docs/data/daily-archive.json"
+run_maintenance() {
+  local log="$LOG_DIR/$TODAY.log"
+  {
+    echo "===== $(date '+%F %T %Z') 定期维护 ====="
+    if [ -n "$(git status --porcelain $MAINT_FILES)" ]; then
+      echo "维护涉及的文件有未提交改动，跳过本次维护"; return
+    fi
+    git pull --rebase -q origin main || { echo "pull 失败，跳过维护"; return; }
+    python3 scripts/compress_weekly_images.py --apply | tail -3
+    local days
+    days=$(python3 -c "import json;print(len({d['date'] for d in json.load(open('docs/data/daily.json'))}))" 2>/dev/null || echo 0)
+    if [ "$days" -gt 100 ]; then
+      echo "daily.json 共 ${days} 天，滚动归档"
+      python3 scripts/roll_daily_archive.py --apply | tail -3
+    fi
+    if [ -z "$(git status --porcelain $MAINT_FILES)" ]; then
+      echo "无需维护"; return
+    fi
+    git add $MAINT_FILES
+    git commit -qm "chore: maintenance (compress weekly images / roll daily archive)"
+    if git pull --rebase -q origin main && git push -q origin HEAD:main; then
+      echo "维护提交已推送：$(git log --oneline -1)"
+    else
+      git rebase --abort 2>/dev/null
+      git reset -q HEAD~1 && git checkout -- $MAINT_FILES
+      echo "维护提交推送失败（可能与网页编辑冲突），已撤回本次维护，明天重试"
+    fi
+  } >> "$log" 2>&1
+}
+
 if [ "$MODE" = normal ]; then
   run_daily "$TODAY" no
+  run_maintenance
 else
   # 逐个补跑待办日期（按日期从旧到新）；过期的放弃并记日志
   for d in $(sort -u "$PENDING"); do
