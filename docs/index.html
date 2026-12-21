@@ -1420,7 +1420,7 @@ async function saveWeeklyOverride() {
     updateWeeklyEditBtn();
     setTimeout(() => renderWeekly(), 1200);
   } catch (err) {
-    showWeeklyEditStatus('error', '保存失败：' + err.message);
+    showWeeklyEditStatus('error', '保存失败：' + err.message + patErrorHint(err.message));
     if (saveBtn) { saveBtn.disabled = false; saveBtn.textContent = '保存编辑版到 GitHub'; }
   }
 }
@@ -1741,7 +1741,7 @@ function renderSelections() {
        </div>
        <div id="pat-expand" class="hidden bg-amber-50 border border-amber-200 rounded-xl p-3 mb-4 text-sm text-amber-800">
          <div class="flex gap-2">
-           <input type="password" id="gh-pat-input" placeholder="ghp_xxxx..." value="${escAttr(pat)}" class="flex-1 border border-amber-300 rounded px-2 py-1 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-amber-400">
+           <input type="password" id="gh-pat-input" placeholder="粘贴新的 PAT（会整体替换旧值）" autocomplete="off" class="flex-1 border border-amber-300 rounded px-2 py-1 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-amber-400">
            <button onclick="savePAT()" class="px-3 py-1 text-sm bg-amber-500 text-white rounded hover:bg-amber-600 transition-colors">保存</button>
          </div>
          <p class="mt-1.5 text-xs text-amber-700">PAT 需要 <code>contents:write</code> 权限（仅本 repo）。<a href="https://github.com/settings/tokens/new" target="_blank" class="underline">创建 PAT</a></p>
@@ -1772,11 +1772,37 @@ function togglePATExpand() {
   if (el) el.classList.toggle('hidden');
 }
 
-function savePAT() {
-  const val = (document.getElementById('gh-pat-input').value || '').trim();
+// 保存前先清洗并向 GitHub 验证（2026-12-21：修改框曾预填旧 token，粘贴新值会接在后面，
+// 存进去的是「旧+新」拼接串，导致一直 401）
+async function savePAT() {
+  let val = (document.getElementById('gh-pat-input').value || '').replace(/\s+/g, '');
   if (!val) { alert('PAT 不能为空'); return; }
+  const parts = val.match(/(github_pat_[A-Za-z0-9_]+|ghp_[A-Za-z0-9]+)/g) || [];
+  if (parts.length > 1) val = parts[parts.length - 1];  // 粘贴成了多个 token，取最后一个
+  if (!/^(github_pat_|ghp_)/.test(val)) {
+    if (!confirm('这串内容不像 GitHub PAT（通常以 ghp_ 或 github_pat_ 开头），仍要保存吗？')) return;
+  }
+  try {
+    const res = await fetch(`https://api.github.com/repos/${GH_OWNER}/${GH_REPO}`, {
+      headers: { 'Authorization': `Bearer ${val}`, 'Accept': 'application/vnd.github+json' },
+    });
+    if (res.status === 401) { alert('GitHub 不认这个 PAT（401）：可能已过期、被撤销或复制不完整。请重新生成后再粘贴。'); return; }
+    if (!res.ok) { alert('验证 PAT 时 GitHub 返回 ' + res.status + '，请稍后重试。'); return; }
+    const repo = await res.json();
+    if (repo.permissions && repo.permissions.push === false) {
+      alert('PAT 有效，但没有写入 ' + GH_OWNER + '/' + GH_REPO + ' 的权限：经典 token 需勾选 public_repo（或 repo），细粒度 token 需把 Contents 设为 Read and write。');
+      return;
+    }
+  } catch (e) {
+    if (!confirm('暂时无法连接 GitHub 验证 PAT（' + e.message + '），仍要保存吗？')) return;
+  }
   localStorage.setItem('gh_pat', val);
+  alert('✓ PAT 验证通过并已保存');
   renderSelections();
+}
+
+function patErrorHint(msg) {
+  return /\b401\b|Bad credentials/.test(msg || '') ? '（GitHub PAT 无效或已过期：请在「周报选稿」点 PAT 旁的「修改」，粘贴新 token 后保存）' : '';
 }
 
 async function saveSelections() {
@@ -1808,7 +1834,7 @@ async function saveSelections() {
     selectionsData = JSON.parse(JSON.stringify(pendingSelections));
     showSelStatus('success', '✓ 选稿已保存到 GitHub（运行 git pull 后可在本地使用）');
   } catch (err) {
-    showSelStatus('error', '保存失败：' + err.message);
+    showSelStatus('error', '保存失败：' + err.message + patErrorHint(err.message));
   } finally {
     if (btn) { btn.disabled = false; btn.textContent = '保存选稿到 GitHub'; }
     updateSelSaveBtn();
