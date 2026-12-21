@@ -15,7 +15,7 @@
             "sub_items": [
               {
                 "label": "a",
-                "content_html": "<div><span style=\"font-size: 0.875rem;\"><b>12月15日</b>，欧盟机动车技术委员会（TCMV）</span><b style=\"font-size: 0.875rem;\">表决通过Tesla FSD（监督版）的全欧盟认证</b><span style=\"font-size: 0.875rem;\">，预计2027年1月底前在欧盟27国上线，适用HW4及以上车辆。此前，该系统已获包括荷兰在内的12个欧盟国家批准。</span></div>",
+                "content_html": "<div><span style=\"font-size: 0.875rem;\"><b>12月15日</b>，欧盟机动车技术委员会（TCMV）</span><b style=\"font-size: 0.875rem;\">表决通过Tesla FSD（监督版）的全欧盟型式认证</b><span style=\"font-size: 0.875rem;\">，预计2027年1月底前在欧盟27国上线，适用HW4及以上车辆。此前，该系统已获包括荷兰在内的12个欧盟国家批准。</span></div>",
                 "daily_ids": [
                   "2026-12-16-001"
                 ]
@@ -218,7 +218,7 @@
         ]
       }
     ],
-    "edited_at": "2026-12-21T05:17:16.318Z"
+    "edited_at": "2026-12-21T06:42:37.744Z"
   },
   {
     "week_id": "2026-W50",
