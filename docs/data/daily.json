@@ -1,5 +1,115 @@
 [
   {
+    "date": "2026-12-22",
+    "items": [
+      {
+        "id": "2026-12-22-001",
+        "date": "2026-12-22",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月21日，瑞士联邦道路局（ASTRA）批准Tesla Assisted Driving（欧洲版FSD监督版），Tesla当天开始向瑞士车主推送，月费CHF 99",
+        "summary_html": "<p><b>12月21日（周一）</b>，瑞士联邦道路局（<b>ASTRA / FEDRO</b>）发言人 <b>Thomas Rohrbach</b> 向 Keystone-SDA 确认，已批准 <b>Tesla Assisted Driving</b>（FSD 监督版在欧洲的名称），据报道 ASTRA 按瑞士国内规则发放的是 <b>豁免许可（exemption permit）</b>。Tesla Europe 同日发帖称 <b>\"A Christmas miracle now rolling out to Swiss owners\"</b>，分批推送；据 Keystone-SDA，订阅价 <b>CHF 99/月</b>，未提及买断选项，适用车型（是否限 HW4）未公布。</p><p>瑞士是 FSD 监督版在欧洲上线的 <b>第13个国家</b>，此前 12 国为荷兰、立陶宛、爱沙尼亚、丹麦、比利时、斯洛文尼亚、捷克、克罗地亚、斯洛伐克、拉脱维亚、芬兰、意大利。瑞士不是欧盟成员，<b>不受 12月15日 欧盟成员国表决</b> 覆盖；欧盟范围内的推送需等欧委会 <b>1月</b> 正式通过决定，且限 HW4 及以上车型。<b>10月</b> ASTRA 曾称 Tesla 未提交申请，<b>12月10日</b> 确认已收到申请；<b>8月11日</b> 起 Tesla 在苏黎世以试验许可开展陪同试乘。</p>",
+        "source_name": "EVXL 2026-12-21",
+        "source_url": "https://evxl.co/2026/12/21/switzerland-tesla-assisted-driving-chf-99-ahead-of-eu/",
+        "published_at": "2026-12-21",
+        "rating": 3,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-22-002",
+        "date": "2026-12-22",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月21日，首位Cybercab个人买家称已收到付款指引、预计48小时内交付；合同限定「personal, non-commercial use only」，转售须经Tesla书面同意",
+        "summary_html": "<p>据 Not a Tesla App <b>12月21日</b> 报道，奥斯汀房产经纪人、<b>奥斯汀 Tesla 车主俱乐部负责人 Matt Holm</b> 称已收到电汇指引，预计 <b>\"in the next 24 to 48 hours\"</b> 提车，但 <b>\"nothing is guaranteed\"</b>，将是 <b>首辆交付给个人的 Cybercab</b>。Cybercab 售价 <b>$29,990</b>，另需订阅 <b>$299/月</b> 自动驾驶服务，EPA 续航 <b>279英里</b>，基础质保 <b>4年/5万英里</b>。</p><p>据 Electrek <b>12月21日</b> 报道，Holm 原想用 Cybercab 接送客户看房，但 Tesla 合同写明车辆 <b>\"for personal, non-commercial use only\"</b>，个人用途以外须经 Tesla 授权；未经 Tesla <b>书面同意不得转售</b>，违约可能被索赔 <b>$50,000以上</b>，Tesla 可按其确定的公允市值 <b>回购</b>。Holm 称含税费总价 <b>$32,299.88</b>。据《华尔街日报》，除 Holm 外至少还有 <b>3名</b> 受邀买家，包括科技博主 <b>MKBHD</b>。合同条款出自 Holm 的转述与 WSJ 报道，Tesla 未公开合同原文。</p>",
+        "source_name": "Electrek 2026-12-21",
+        "source_url": "https://electrek.co/2026/12/21/tesla-first-cybercab-buyer-commercial-use-ban/",
+        "published_at": "2026-12-21",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-22-003",
+        "date": "2026-12-22",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月21日，韩国媒体报道韩国汽车安全研究院已启动对中国产Tesla车型FSD的全面技术审查，首次技术审查会议于上周召开",
+        "summary_html": "<p>据 SBS <b>12月21日</b> 独家报道（Drive Tesla Canada 同日转述），韩国交通安全公团下属 <b>汽车安全研究院（KATRI）</b> 上周与 Tesla 召开 <b>首次技术审查会议</b>，正式审查 Tesla 为 <b>中国产车型</b> 申请的 FSD 适用豁免。韩国约 <b>24万辆</b> Tesla 中 <b>~18万辆</b> 为中国产，目前无法使用 FSD。</p><p>Tesla <b>10月22日</b> 提交的申请于 <b>11月20日</b> 因资料不足被驳回，<b>12月7日</b> 重新提交；KATRI 称 Tesla 仍未提交核心的安全驾驶逻辑资料，资料到齐后才进入实车测试，最终由 <b>国土交通部</b> 决定是否批准。</p>",
+        "source_name": "Drive Tesla Canada 2026-12-21",
+        "source_url": "https://driveteslacanada.ca/news/south-korea-tesla-fsd-review/",
+        "published_at": "2026-12-21",
+        "rating": 2,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-22-004",
+        "date": "2026-12-22",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月21日，网友称朗德罗克与北奥斯汀Robotaxi服务恢复、路线仍不理想；多名网友在事故路段附近目击带安全员的Cybercab测试车",
+        "summary_html": "<p>北京时间 <b>12月22日 00:47、02:51</b>，X 账号 @RobotaxiRadar 转述两名乘客反馈，称 <b>朗德罗克（Round Rock）与北奥斯汀</b> 的 Robotaxi 叫车已恢复，附近上车点重新可选，但 <b>\"Routes still aren't optimal\"</b>；同日 03:32 另有网友称 <b>普夫卢格维尔（Pflugerville）、朗德罗克及哈托（Hutto）部分区域</b> 仍显示封锁，说法不一（来自X上网友）。</p><p>北京时间 <b>12月22日 06:34–08:08</b>，多名网友在朗德罗克 <b>RM 620</b> 附近目击 <b>带安全员驾驶的 Cybercab</b> 测试车，即 <b>12月15日</b> Cybercab 撞护栏事故所在道路。Tesla 与朗德罗克警方均未就服务限制和事故调查作新的公开说明。</p>",
+        "source_name": "X @RobotaxiRadar",
+        "source_url": "https://x.com/RobotaxiRadar/status/2135085647388160172",
+        "published_at": "2026-12-21",
+        "rating": 1,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-22-005",
+        "date": "2026-12-22",
+        "company": "Tesla",
+        "company_slug": "tesla",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "Tesla：12月21日，伊利诺伊州医生遗孀起诉Tesla，称2025年Model 3在Autopilot下未避让横穿公路的半挂车致其死亡",
+        "summary_html": "<p>据 NBC News、Electrek <b>12月21日</b> 报道，伊利诺伊州皮奥里亚肾病医生 <b>Syed Imam（44岁）</b> 的遗孀于 <b>12月21日（周一）</b> 提起 <b>过失致死诉讼</b>，称 Imam 驾驶的 <b>2025款 Model 3</b> 在 <b>Autopilot</b> 开启状态下，未对横穿乡村公路的 <b>半挂车</b> 减速，撞入拖车致其身亡。</p><p>据伊利诺伊州警方，事故发生于 <b>2025年5月15日 14:32</b>，地点为蒙茅斯（Monmouth）附近 <b>US 67</b> 公路。Autopilot 开启目前只是诉方说法，Electrek 称截至 <b>2026年11月中</b> 的 NHTSA SGO 数据中未见对应事故记录。属私家车辅助驾驶事故。</p>",
+        "source_name": "Electrek 2026-12-21",
+        "source_url": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/",
+        "published_at": "2026-12-21",
+        "rating": 1,
+        "lang": "en"
+      },
+      {
+        "id": "2026-12-22-006",
+        "date": "2026-12-22",
+        "company": "元戎启行",
+        "company_slug": "deeproute",
+        "group": "国内",
+        "sub_group": "国内 L4",
+        "title": "元戎启行：12月21日披露，基于量产车打造的新一代Robotaxi已在深圳启动示范运营，采用「量产车+轻地图」路线",
+        "summary_html": "<p>钛媒体、星岛环球网 <b>12月21日</b> 报道，<b>元戎启行（DeepRoute.ai）</b> 基于 <b>量产车辆</b> 打造的新一代 Robotaxi <b>近日</b> 在 <b>深圳</b> 开启 <b>示范运营</b>，技术上走 <b>「量产车+轻地图」</b> 路线，与其智能辅助驾驶方案共用同一套技术，而非改装车加高精地图。报道未披露启动日期、车队规模、运营区域、车型、是否配备安全员及是否收费。</p><p>元戎启行称其智能辅助驾驶方案累计量产搭载 <b>超65万辆</b>，获 <b>超60款</b> 车型定点、搭载 <b>超25款</b> 量产车型，客户包括长城、零跑、吉利。元戎启行 <b>2021年7月</b> 曾在深圳福田区投放 <b>20辆</b> Robotaxi 开展示范运营。</p>",
+        "source_name": "钛媒体 2026-12-21",
+        "source_url": "https://www.tmtpost.com/8248480.html",
+        "published_at": "2026-12-21",
+        "rating": 2,
+        "lang": "zh"
+      },
+      {
+        "id": "2026-12-22-007",
+        "date": "2026-12-22",
+        "company": "行业",
+        "company_slug": "industry",
+        "group": "国外",
+        "sub_group": "国外 L4",
+        "title": "德州 DMV：12家共登记4,902辆，较12月21日全部无变化（数量与VIN集合均未变）",
+        "summary_html": "<p><b>12月22日09:30前后（北京时间）</b>，逐家抓取德州 TxMCCS 官方登记快照，<b>12家请求全部成功</b>，快照日期均为当日。对比 <b>12月21日</b> 快照，12 家的 <b>新增、移除 VIN 均为 0</b>，数量与 VIN 集合均无变化。</p><p><b>Tesla Robotaxi 2,446辆</b>（Cybercab <b>1,712</b> / Model Y <b>734</b>，沿用此前按 VIN 前缀推断的分布）、<b>Waymo 1,612辆</b>（I-PACE 935 / RT 677，按 VIN 前缀推断）、Avride 344、Zoox 173、Aurora 91、Gatik AI 64、Nuro 47、Kodiak Robotics 36、Torc Robotics 32、May Mobility 22、Waabi Logistics 21、Bot Auto TX 14。合计 <b>4,902辆</b>，对比9月3日基线（2,111辆）净增 <b>2,791辆</b>。这是12家已追踪玩家的合计，不是全州企业普查；<b>登记车辆不等于实际运营车队</b>，官方接口不返回车型字段；登记变更发生时间无法从快照推定。</p>",
+        "source_name": "Automated Motor Vehicles：德州 DMV TxMCCS 登记接口",
+        "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies?searchValue=Waymo&searchType=company_name",
+        "published_at": "2026-12-22",
+        "rating": 1,
+        "lang": "en"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "items": [
       {

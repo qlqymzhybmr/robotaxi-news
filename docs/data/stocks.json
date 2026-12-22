@@ -1,6 +1,179 @@
 {
   "days": [
     {
+      "date": "2026-12-22",
+      "generated_at": "2026-12-22T09:30:36+08:00",
+      "rows": [
+        {
+          "name": "Uber",
+          "symbol": "UBER",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-21",
+          "close": 60.42,
+          "prev_close": 59.83,
+          "change_pct": 0.99,
+          "change_5d_pct": 0.32,
+          "volume_ratio": 0.95,
+          "index": "纳指",
+          "index_change_pct": 0.52,
+          "excess_pct": 0.47,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        },
+        {
+          "name": "Lyft",
+          "symbol": "LYFT",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-21",
+          "close": 15.11,
+          "prev_close": 14.92,
+          "change_pct": 1.27,
+          "change_5d_pct": 1.68,
+          "volume_ratio": 1.08,
+          "index": "纳指",
+          "index_change_pct": 0.52,
+          "excess_pct": 0.75,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        },
+        {
+          "name": "小马智行",
+          "symbol": "PONY",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-21",
+          "close": 3.1,
+          "prev_close": 2.87,
+          "change_pct": 8.01,
+          "change_5d_pct": 3.33,
+          "volume_ratio": 1.32,
+          "index": "中概互联网ETF(KWEB)",
+          "index_change_pct": 1.7,
+          "excess_pct": 6.31,
+          "new_session": true,
+          "needs_attribution": true,
+          "flags": [
+            "单日 +8.01%",
+            "跑赢大盘 +6.31 个百分点"
+          ],
+          "attribution": {
+            "summary": "12月21日美股随港股同步走高：小马港股当日 +10.6%，Tickeron 归因于 Verne 上周五宣布萨格勒布全无人测试由机场线扩至城区 100多公里道路（12/20 日报已收）；同日 KWEB +1.7%、WRD +2.3%，属个股消息叠加中概/Robotaxi 板块反弹。",
+            "category": "公司消息",
+            "confidence": "中",
+            "sources": [
+              {
+                "title": "Tickeron 2026-12-21 Why Is Pony AI (PONY) Stock Up Today?",
+                "url": "https://tickeron.com/blogs/why-is-pony-ai-inc-pony-stock-up-8-71-today-71522/"
+              }
+            ],
+            "written_at": "2026-12-22"
+          }
+        },
+        {
+          "name": "小马智行",
+          "symbol": "2026.HK",
+          "market": "港股",
+          "currency": "HKD",
+          "session": "2026-12-21",
+          "close": 24.34,
+          "prev_close": 22.0,
+          "change_pct": 10.64,
+          "change_5d_pct": -4.55,
+          "volume_ratio": 2.27,
+          "index": "恒指",
+          "index_change_pct": null,
+          "excess_pct": null,
+          "new_session": true,
+          "needs_attribution": true,
+          "flags": [
+            "单日 +10.64%"
+          ],
+          "attribution": {
+            "summary": "12月21日港股 AI 与自动驾驶板块集体反弹（Investing.com 称多只同类股两位数上涨、恒指盘中 ~+0.9%），同板块文远知行 +15.2%；个股层面有 Verne 萨格勒布全无人测试扩至城区 100多公里（12/20 日报已收）。未见小马当日公告。",
+            "category": "板块/宏观",
+            "confidence": "中",
+            "sources": [
+              {
+                "title": "Investing.com 2026-12-21 文远知行－Ｗ股价今日为何大涨？（港股 AI 板块反弹）",
+                "url": "https://cn.investing.com/news/stock-market-news/article-93CH-3722401"
+              },
+              {
+                "title": "Tickeron 2026-12-21 Why Is Pony AI (PONY) Stock Up Today?",
+                "url": "https://tickeron.com/blogs/why-is-pony-ai-inc-pony-stock-up-8-71-today-71522/"
+              }
+            ],
+            "written_at": "2026-12-22"
+          }
+        },
+        {
+          "name": "文远知行",
+          "symbol": "WRD",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-21",
+          "close": 3.15,
+          "prev_close": 3.08,
+          "change_pct": 2.27,
+          "change_5d_pct": 0.32,
+          "volume_ratio": 1.71,
+          "index": "中概互联网ETF(KWEB)",
+          "index_change_pct": 1.7,
+          "excess_pct": 0.57,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        },
+        {
+          "name": "文远知行",
+          "symbol": "0800.HK",
+          "market": "港股",
+          "currency": "HKD",
+          "session": "2026-12-21",
+          "close": 8.68,
+          "prev_close": 7.535,
+          "change_pct": 15.2,
+          "change_5d_pct": -2.58,
+          "volume_ratio": 2.3,
+          "index": "恒指",
+          "index_change_pct": null,
+          "excess_pct": null,
+          "new_session": true,
+          "needs_attribution": true,
+          "flags": [
+            "单日 +15.20%"
+          ],
+          "attribution": {
+            "summary": "12月21日港股 AI 与自动驾驶板块反弹，叠加 12月18日 宣布右舵 Robotaxi GXR 启动量产、首批面向新加坡与香港（12/19 日报已收）；Investing.com 称当日成交放大、机构资金净流入，成交量为 20日均量 2.3 倍。",
+            "category": "公司消息",
+            "confidence": "中",
+            "sources": [
+              {
+                "title": "Investing.com 2026-12-21 文远知行－Ｗ股价今日为何大涨？（右舵 GXR 量产）",
+                "url": "https://cn.investing.com/news/stock-market-news/article-93CH-3722357"
+              },
+              {
+                "title": "Investing.com 2026-12-21 文远知行－Ｗ股价今日为何大涨？（港股 AI 板块反弹）",
+                "url": "https://cn.investing.com/news/stock-market-news/article-93CH-3722401"
+              },
+              {
+                "title": "新浪财经 2026-12-21 港股异动：文远知行",
+                "url": "https://finance.sina.com.cn/roll/2026-12-21/doc-inkewkky3113835.shtml"
+              }
+            ],
+            "written_at": "2026-12-22"
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
       "date": "2026-12-21",
       "generated_at": "2026-12-21T09:30:46+08:00",
       "rows": [

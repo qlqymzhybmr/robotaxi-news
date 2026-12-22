@@ -375,6 +375,14 @@
       "source": "TechCrunch / Bloomberg / Washington Post",
       "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
       "verified": "media"
+    },
+    {
+      "date": "2026-12-21",
+      "event": "美众议院以 331-0 通过《2026年出口管制现代化法案》（Export Controls Modernization Act，S.6088，参议院 12-20 已一致通过），送交特朗普签署（截至 12-22 早尚未签署）；内容为加强国会对先进 AI 芯片出口的监督、出口芯片位置验证防转运、与荷兰日本协调设备管制。未涉车规智驾芯片",
+      "signal": "context",
+      "source": "财新 T早报（12-22 08:39）、虎嗅；WSJ 标题",
+      "url": "https://www.caixin.com/2026-12-22/102517659.html",
+      "verified": "media"
     }
   ],
   "seen": [
@@ -1446,6 +1454,346 @@
       "in_daily": false,
       "note": "转载与评论，无新答案",
       "first_seen": "2026-12-21"
+    },
+    {
+      "url": "https://www.baidu.com/s?wd=%22%E7%BE%8E%E5%8F%82%E9%99%A2%E9%80%9A%E8%BF%87%E6%96%B0%E4%B8%80%E8%BD%AE%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9C%80%E5%BC%BA%E8%8A%AF%E7%89%87%E7%A6%81%E5%94%AE%E4%B8%AD%E5%9B%BD%20%E5%85%89%E5%88%BB%E6%9C%BA%E7%BB%B4%E4%BF%AE%E4%B9%9F%E5%8F%97%E9%99%90%22",
+      "title": "美参院通过新一轮出口管制法案：英伟达最强芯片禁售中国 光刻机维修也受限 - 驱动之家",
+      "source": "驱动之家",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22U.S.%20BIS%20adds%2047%20entities%20to%20export%20list%20over%20AI%20chip%20diversion%22%20site%3Adatacenters.economictimes.indiatimes.com&hl=en",
+      "title": "U.S. BIS adds 47 entities to export list over AI chip diversion - ET Datacenters",
+      "source": "ET Datacenters",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.baidu.com/s?wd=%22%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E9%99%A2%E5%86%8D%E5%87%BA%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%8C%E6%96%B0%E8%83%BD%E6%BA%90%E8%BD%A6%E4%BC%9A%E4%B8%8D%E4%BC%9A%E8%A2%AB%E5%8D%A1%E8%84%96%E5%AD%90%EF%BC%9F%22",
+      "title": "美国参议院再出芯片管制法案，新能源车会不会被卡脖子？ - 新浪网",
+      "source": "新浪网",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.baidu.com/s?wd=%22Bitget%20UEX%20%E6%97%A5%E6%8A%A5%EF%BD%9C%E4%BB%A5%E5%A4%AA%E5%9D%8A%E7%8E%B0%E8%B4%A7ETF%E7%BB%93%E6%9D%9F%E8%BF%9E%E7%BB%AD11%E5%91%A8%E5%87%80%E6%B5%81%E5%87%BA%EF%BC%8C%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%882026%E5%B9%B412%E6%9C%8821%E6%97%A5%EF%BC%89%22",
+      "title": "Bitget UEX 日报｜以太坊现货ETF结束连续11周净流出，美国参议院通过芯片出口管制法案（2026年12月21日） - 深潮TechFlow",
+      "source": "深潮TechFlow",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22%E2%80%8BUS%20Senate%20Passes%20Three%20Bills%20to%20Tighten%20Chip%20Export%20Controls%20After%20Nvidia%20Row%22%20site%3Athe420.in&hl=en",
+      "title": "​US Senate Passes Three Bills to Tighten Chip Export Controls After Nvidia Row - The 420.in",
+      "source": "The 420.in",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.baidu.com/s?wd=%22%E7%BE%8E%E5%9B%BD%E5%8F%B2%E4%B8%8A%E6%9C%80%E4%B8%A5AI%E5%92%8C%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88%E9%80%9A%E8%BF%87%EF%BC%8C%E5%AF%B9%E5%8D%8A%E5%AF%BC%E4%BD%93%E9%99%90%E5%88%B6%E5%86%8D%E5%8A%A0%E7%A0%81%22",
+      "title": "美国史上最严AI和芯片法案通过，对半导体限制再加码 - 凤凰网",
+      "source": "凤凰网",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+      "title": "Export Administration Regulations: Combined Space Reform (CSR)",
+      "source": "Federal Register · BIS",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22India%20Retains%20Access%20to%20US%20AI%20Chips%20as%20Washington%20Tightens%20Global%20Export%20Controls%22%20site%3Asiliconindia.com&hl=en",
+      "title": "India Retains Access to US AI Chips as Washington Tightens Global Export Controls - SiliconIndia",
+      "source": "SiliconIndia",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22US%20Blacklists%20Semiconductor%20and%20Cloud%20Firms%20in%2012%20Regions%20Over%20Trade%20Concerns%22%20site%3Aflipit.money&hl=en",
+      "title": "US Blacklists Semiconductor and Cloud Firms in 12 Regions Over Trade Concerns - FlipItMoney",
+      "source": "FlipItMoney",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.baidu.com/s?wd=%22%E7%BE%8E%E5%8F%82%E9%99%A2%E9%80%9A%E8%BF%87AI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%8C%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%AF%B9%E7%BE%8E%E6%96%B9%E6%B3%9B%E5%8C%96%E5%9B%BD%E5%AE%B6%E5%AE%89%E5%85%A8%E3%80%81%E6%BB%A5%E7%94%A8%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%22",
+      "title": "美参院通过AI芯片出口管制法案，外交部：坚决反对美方泛化国家安全、滥用出口管制 - 凤凰网",
+      "source": "凤凰网",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.baidu.com/s?wd=%22%E7%BE%8E%E5%8F%82%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E4%B8%80%E6%8F%BD%E5%AD%90%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%8C%E6%B3%95%E6%A1%88%E5%B7%B2%E7%A7%BB%E4%BA%A4%E4%BC%97%E8%AE%AE%E9%99%A2%E5%AE%A1%E8%AE%AE%22",
+      "title": "美参议院通过一揽子芯片出口管制法案，法案已移交众议院审议 - 盖世汽车社区",
+      "source": "盖世汽车社区",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.baidu.com/s?wd=%22%E7%BE%8E%E5%9B%BD%E9%97%AD%E7%8E%AF%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%EF%BC%9A%E8%8A%AF%E7%89%87%E5%8D%96%E5%87%BA%E5%8E%BB%E8%A6%81%E8%BF%BD%E8%B8%AA%EF%BC%8C%E8%BF%9E%E8%AE%BE%E5%A4%87%E7%BB%B4%E4%BF%AE%E4%B9%9F%E8%A6%81%E7%AE%A1%EF%BC%9F%22",
+      "title": "美国闭环芯片出口管制：芯片卖出去要追踪，连设备维修也要管？ - 盖世汽车社区",
+      "source": "盖世汽车社区",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22BIS%20Adds%2010%20Taiwanese%20Companies%20to%20Entity%20List%20in%20AI%20Chip%20Probe%22%20site%3Atokenpost.com&hl=en",
+      "title": "BIS Adds 10 Taiwanese Companies to Entity List in AI Chip Probe - www.tokenpost.com",
+      "source": "www.tokenpost.com",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.baidu.com/s?wd=%22%E4%BA%9A%E8%82%A1%E6%94%B6%E8%AF%84%7C%20%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%8C%A1%E4%B8%8D%E4%BD%8FAI%E7%83%AD%E6%BD%AE%EF%BC%9F%E7%A7%91%E6%8A%80%E8%82%A1%E9%9B%86%E4%BD%93%E5%8F%8D%E5%BC%B9%EF%BC%8C%E5%8F%B0%E8%82%A1%E5%8D%95%E6%97%A5%E9%A3%99%E5%8D%87%E9%80%BE%E5%8D%83%E7%82%B9%E6%8F%90%E4%BE%9B%E8%80%85Investing.com%22",
+      "title": "亚股收评| 芯片出口管制挡不住AI热潮？科技股集体反弹，台股单日飙升逾千点提供者Investing.com - 英为财情 Investing.com",
+      "source": "英为财情 Investing.com",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Senate%20passes%20AI%20chip%20export%20controls%3B%20OpenAI%20halts%20model%20-%20what%E2%80%99s%20moving%20markets%22%20site%3Ainvesting.com&hl=en",
+      "title": "Senate passes AI chip export controls; OpenAI halts model - what’s moving markets - Investing.com",
+      "source": "Investing.com",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.techtimes.com/articles/332815/20261221/nvidia-export-controls-gpu-clouds-told-vet-their-customers-customers.htm",
+      "title": "Nvidia Export Controls: GPU Clouds Told to Vet Their Customers' Customers",
+      "source": "Tech Times",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22The%20Week%20Ahead%20in%20AI%3A%20OpenAI%20Claims%20Math%20Proof%2C%20Senate%20Passes%20AI%20Chip%20Export%20Controls%2C%20Huang%20and%22%20site%3Atheaiinsider.tech&hl=en",
+      "title": "The Week Ahead in AI: OpenAI Claims Math Proof, Senate Passes AI Chip Export Controls, Huang and Musk Criticize Anthropic’s Research Block, Plus, Upcoming Events - AI Insider",
+      "source": "AI Insider",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22Senate%20passes%20AI-chip%20export%20control%20package%20by%20unanimous%20consent%2C%20X%20accounts%20report%22%20site%3Adigg.com&hl=en",
+      "title": "Senate passes AI-chip export control package by unanimous consent, X accounts report - Digg",
+      "source": "Digg",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.techtimes.com/articles/332804/20261221/chip-export-controls-house-adds-senate-bill-curbing-china-cloud-rentals-monday-vote.htm",
+      "title": "Chip Export Controls: House Adds Senate Bill Curbing China Cloud Rentals to Monday Vote",
+      "source": "Tech Times",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.techtimes.com/articles/332810/20261221/gpu-cloud-blacklist-hits-aolani-novagate-no-shutoff-order-spare-chips-need-licenses.htm",
+      "title": "GPU Cloud Blacklist Hits Aolani, Novagate: No Shutoff Order, Spare Chips Need Licenses",
+      "source": "Tech Times",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.baidu.com/s?wd=%22%E6%B6%89%E9%AB%98%E7%AB%AF%E8%8A%AF%E7%89%87%E8%BD%AC%E4%BE%9B%EF%BC%8C%E7%BE%8E%E5%B0%8612%20%E4%B8%AA%E5%8F%B0%E6%B9%BE%E5%AE%9E%E4%BD%93%E5%88%97%E5%85%A5%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E5%90%8D%E5%8D%95%7C%E7%BE%8E%E5%9B%BD%E5%95%86%E5%8A%A1%E9%83%A8%E5%B7%A5%E4%B8%9A%E5%92%8C%E5%AE%89%E5%85%A8%E5%B1%80%7C%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%7C%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6_%E6%96%B0%E6%B5%AA%E6%96%B0%E9%97%BB%22",
+      "title": "涉高端芯片转供，美将12 个台湾实体列入出口管制名单|美国商务部工业和安全局|台湾地区|出口管制_新浪新闻 - 手机新浪网",
+      "source": "手机新浪网",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22House%20to%20Vote%20Today%20on%20Bill%20Tightening%20US%20Chip%20Export%20Restrictions%20to%20China%22%20site%3Aurdupoint.com&hl=en",
+      "title": "House to Vote Today on Bill Tightening US Chip Export Restrictions to China - UrduPoint",
+      "source": "UrduPoint",
+      "published_at": "2026-12-21",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.baidu.com/s?wd=%22%E7%BE%8E%E8%82%A1%E5%89%8D%E7%9E%BB%7C%20%E7%BE%8E%E8%82%A1%E8%BF%8E%E5%9C%A3%E8%AF%9E%E8%A1%8C%E6%83%85%E5%85%B3%E9%94%AE%E5%91%A8%20%E4%B8%89%E5%A4%A7%E6%9C%9F%E6%8C%87%E7%9B%98%E5%89%8D%E9%BD%90%E6%B6%A8%EF%BC%9BAnthropic%E7%BA%B3%E6%8C%87100%E9%A6%96%E7%A7%80%E9%81%87%E6%8A%B5%E5%88%B6%E6%BD%AE%EF%BC%8C%E7%9B%98%E5%89%8D%E8%B7%8C%E8%B6%852%25%EF%BC%9B%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%B0%83%E6%9F%A5%E6%89%A9%E5%A4%A7%EF%BC%8C%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E4%BB%8A%E6%99%9A%E9%97%AF%E5%85%B3%22",
+      "title": "美股前瞻| 美股迎圣诞行情关键周 三大期指盘前齐涨；Anthropic纳指100首秀遇抵制潮，盘前跌超2%；英伟达调查扩大，芯片管制法案今晚闯关 - 币界网",
+      "source": "币界网",
+      "published_at": "2026-12-22",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22US%20House%20of%20Representatives%20to%20vote%20on%20chip%20export%20controls%20%E2%80%94%20Cyprus%20Mail%22%20site%3Aua.news&hl=en",
+      "title": "US House of Representatives to vote on chip export controls — Cyprus Mail - UA.NEWS",
+      "source": "UA.NEWS",
+      "published_at": "2026-12-22",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.baidu.com/s?wd=%22%E5%8F%B0%E7%A7%AF%E7%94%B5%E3%80%81%E4%B8%89%E6%98%9F%E8%A2%AB%E6%9B%9D%E6%9A%82%E5%81%9C%E9%83%A8%E5%88%86%E8%BD%A6%E8%A7%84%E8%8A%AF%E7%89%87%E9%A1%B9%E7%9B%AE%EF%BC%8C%E4%B8%8EL3%E8%BF%9B%E5%BA%A6%E6%81%AF%E6%81%AF%E7%9B%B8%E5%85%B3%EF%BC%9F%E6%9C%AC%E5%9C%9F%E8%8A%AF%E7%89%87%E6%B8%97%E9%80%8F%E7%8E%87%E6%AD%A3%E9%80%90%E6%AD%A5%E6%8F%90%E5%8D%87%22",
+      "title": "台积电、三星被曝暂停部分车规芯片项目，与L3进度息息相关？本土芯片渗透率正逐步提升 - 东方财富",
+      "source": "东方财富",
+      "published_at": "2026-12-22",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22House%20Votes%20331-0%20to%20Restrict%20Chip%20Exports%20After%20Nvidia%20Scandal%22%20site%3Awsj.com&hl=en",
+      "title": "House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal - WSJ",
+      "source": "WSJ",
+      "published_at": "2026-12-22",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22BIS%20Imposes%20Worldwide%20Export%20Controls%20License%20Requirement%20on%20Certain%20Quantum%20and%20Semiconductor%22%20site%3Asanctionsnews.bakermckenzie.com&hl=en",
+      "title": "BIS Imposes Worldwide Export Controls License Requirement on Certain Quantum and Semiconductor Technologies - Global Sanctions and Export Controls Blog",
+      "source": "Global Sanctions and Export Controls Blog",
+      "published_at": "2026-12-22",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22LAWLER%20LEGISLATION%20TO%20STRENGTHEN%20AI%20CHIP%20EXPORT%20CONTROLS%20HEADS%20TO%20PRESIDENT%E2%80%99S%20DESK%22%20site%3Ayonkerstimes.com&hl=en",
+      "title": "LAWLER LEGISLATION TO STRENGTHEN AI CHIP EXPORT CONTROLS HEADS TO PRESIDENT’S DESK - Yonkers Times",
+      "source": "Yonkers Times",
+      "published_at": "2026-12-22",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.google.com/search?q=%22US%3A%20House%20approves%20restrictions%20on%20chip%20exports%22%20site%3Adw.com&hl=en",
+      "title": "US: House approves restrictions on chip exports - DW.com",
+      "source": "DW.com",
+      "published_at": "2026-12-22",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.huxiu.com/moment/1306891.html",
+      "title": "美国众议院通过芯片出口管制法案。美国众议院通过芯片出口管制法案，并送交特朗普。",
+      "source": "虎嗅 24小时",
+      "published_at": "2026-12-22",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.baidu.com/s?wd=%22%E5%AF%8C%E9%80%94%E6%97%A9%E6%8A%A5%7C%20%E7%BE%8E%E4%BC%97%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%9B%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%89%BF%E8%AF%BA%E5%8A%A0%E5%BC%BA%E7%9B%91%E7%AE%A1%E5%B9%B6%E4%BF%9D%E6%8C%81AI%E9%A2%86%E5%85%88%EF%BC%9BAnthropic%E5%8F%91%E5%B8%83Claude%205.6%E7%B3%BB%E5%88%97%E6%A8%A1%E5%9E%8B%EF%BC%8COpenAI%E6%8E%A8%E5%87%BAVoyager%E8%AE%A1%E5%88%92%22",
+      "title": "富途早报| 美众议院通过芯片出口管制法案；英伟达承诺加强监管并保持AI领先；Anthropic发布Claude 5.6系列模型，OpenAI推出Voyager计划 - 富途牛牛",
+      "source": "富途牛牛",
+      "published_at": "2026-12-22",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.caixin.com/2026-12-22/102517659.html",
+      "title": "T早报｜美国众议院通过AI芯片出口管制法案；Anthropic发布两款新模型；DeepSeek拟首次向普通用户收费",
+      "source": "财新 最新",
+      "published_at": "2026-12-22",
+      "signal": "context",
+      "in_daily": false,
+      "note": "众议院通过芯片出口管制法案（主来源）",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.baidu.com/s?wd=%22%E5%8D%8E%E7%9B%9B%E6%97%A9%E6%8A%A5%EF%BD%9C%E7%BE%8E%E4%BC%97%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E5%85%88%E8%BF%9B%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%81%E9%BB%84%E4%BB%81%E5%8B%8B%E6%89%BF%E8%AF%BA%E5%8A%A0%E5%BC%BA%E7%9B%91%E7%AE%A1%E5%B9%B6%E4%BF%9D%E6%8C%81AI%E9%A2%86%E5%85%88%EF%BC%8C%E5%8D%B4%E9%81%AD%E5%A4%A7%E7%A9%BA%E5%A4%B4%E5%8F%8D%E6%89%8B%E6%B8%85%E4%BB%93%E5%A4%B4%E5%AF%B8%EF%BC%9BAnthropic%E6%96%B0%E6%A8%A1%E5%9E%8B%E8%A1%A8%E7%8E%B0%E2%80%9C%E5%BC%BA%E5%8A%B2%E2%80%9D%20%E6%B8%AF%E7%BE%8E%E8%82%A1%E8%B5%84%E8%AE%AF%22",
+      "title": "华盛早报｜美众议院通过先进芯片管制法案！黄仁勋承诺加强监管并保持AI领先，却遭大空头反手清仓头寸；Anthropic新模型表现“强劲” 港美股资讯 - www.hstong.com",
+      "source": "www.hstong.com",
+      "published_at": "2026-12-22",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://www.36kr.com/newsflashes/4122673925738753",
+      "title": "华泰证券电子板块2027年度展望：AI技术创新潮起，国产自主可控加速",
+      "source": "36氪 快讯",
+      "published_at": "2026-12-22",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+      "first_seen": "2026-12-22"
     }
   ],
   "updates": [
@@ -1475,6 +1823,13 @@
       "summary": "12月20日，美参议院一致通过 AI 芯片与芯片制造设备出口管制法案包（含 AI Overwatch、Chip Security、MATCH 法案），待众议院表决；针对先进 AI 芯片，不涉车规智驾芯片；判断未变，仍为「正常申报能拿到，主要是时间问题」",
       "signal": "context",
       "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "judgment_changed": false
+    },
+    {
+      "date": "2026-12-22",
+      "summary": "12月21日，美众议院以 331-0 通过参议院版《出口管制现代化法案》，送交特朗普签署；针对先进 AI 芯片与制造设备，不涉车规智驾芯片；东方财富等「台积电、三星暂停部分车规芯片项目」为 12/08 旧闻重提；判断未变，仍为「正常申报能拿到，主要是时间问题」",
+      "signal": "context",
+      "url": "https://www.caixin.com/2026-12-22/102517659.html",
       "judgment_changed": false
     }
   ]

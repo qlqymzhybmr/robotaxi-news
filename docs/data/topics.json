@@ -181,6 +181,14 @@
       ],
       "timeline": [
         {
+          "date": "2026-12-21",
+          "event": "美众议院以 331-0 通过《2026年出口管制现代化法案》（Export Controls Modernization Act，S.6088，参议院 12-20 已一致通过），送交特朗普签署（截至 12-22 早尚未签署）；内容为加强国会对先进 AI 芯片出口的监督、出口芯片位置验证防转运、与荷兰日本协调设备管制。未涉车规智驾芯片",
+          "signal": "context",
+          "source": "财新 T早报（12-22 08:39）、虎嗅；WSJ 标题",
+          "url": "https://www.caixin.com/2026-12-22/102517659.html",
+          "verified": "media"
+        },
+        {
           "date": "2026-12-20",
           "event": "美参议院以一致同意通过出口管制法案包（Export Controls Modernization Act，含 AI Overwatch Act、Chip Security Act、MATCH Act 等），针对先进 AI 芯片对华出口、芯片位置追踪及制造设备，提高违规罚款；待众议院表决。不涉车规智驾芯片",
           "signal": "context",
@@ -287,6 +295,126 @@
       ],
       "recent": [
         {
+          "url": "https://www.baidu.com/s?wd=%22%E7%BE%8E%E8%82%A1%E5%89%8D%E7%9E%BB%7C%20%E7%BE%8E%E8%82%A1%E8%BF%8E%E5%9C%A3%E8%AF%9E%E8%A1%8C%E6%83%85%E5%85%B3%E9%94%AE%E5%91%A8%20%E4%B8%89%E5%A4%A7%E6%9C%9F%E6%8C%87%E7%9B%98%E5%89%8D%E9%BD%90%E6%B6%A8%EF%BC%9BAnthropic%E7%BA%B3%E6%8C%87100%E9%A6%96%E7%A7%80%E9%81%87%E6%8A%B5%E5%88%B6%E6%BD%AE%EF%BC%8C%E7%9B%98%E5%89%8D%E8%B7%8C%E8%B6%852%25%EF%BC%9B%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%B0%83%E6%9F%A5%E6%89%A9%E5%A4%A7%EF%BC%8C%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E4%BB%8A%E6%99%9A%E9%97%AF%E5%85%B3%22",
+          "title": "美股前瞻| 美股迎圣诞行情关键周 三大期指盘前齐涨；Anthropic纳指100首秀遇抵制潮，盘前跌超2%；英伟达调查扩大，芯片管制法案今晚闯关 - 币界网",
+          "source": "币界网",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.google.com/search?q=%22US%20House%20of%20Representatives%20to%20vote%20on%20chip%20export%20controls%20%E2%80%94%20Cyprus%20Mail%22%20site%3Aua.news&hl=en",
+          "title": "US House of Representatives to vote on chip export controls — Cyprus Mail - UA.NEWS",
+          "source": "UA.NEWS",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.baidu.com/s?wd=%22%E5%8F%B0%E7%A7%AF%E7%94%B5%E3%80%81%E4%B8%89%E6%98%9F%E8%A2%AB%E6%9B%9D%E6%9A%82%E5%81%9C%E9%83%A8%E5%88%86%E8%BD%A6%E8%A7%84%E8%8A%AF%E7%89%87%E9%A1%B9%E7%9B%AE%EF%BC%8C%E4%B8%8EL3%E8%BF%9B%E5%BA%A6%E6%81%AF%E6%81%AF%E7%9B%B8%E5%85%B3%EF%BC%9F%E6%9C%AC%E5%9C%9F%E8%8A%AF%E7%89%87%E6%B8%97%E9%80%8F%E7%8E%87%E6%AD%A3%E9%80%90%E6%AD%A5%E6%8F%90%E5%8D%87%22",
+          "title": "台积电、三星被曝暂停部分车规芯片项目，与L3进度息息相关？本土芯片渗透率正逐步提升 - 东方财富",
+          "source": "东方财富",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.google.com/search?q=%22House%20Votes%20331-0%20to%20Restrict%20Chip%20Exports%20After%20Nvidia%20Scandal%22%20site%3Awsj.com&hl=en",
+          "title": "House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal - WSJ",
+          "source": "WSJ",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.google.com/search?q=%22BIS%20Imposes%20Worldwide%20Export%20Controls%20License%20Requirement%20on%20Certain%20Quantum%20and%20Semiconductor%22%20site%3Asanctionsnews.bakermckenzie.com&hl=en",
+          "title": "BIS Imposes Worldwide Export Controls License Requirement on Certain Quantum and Semiconductor Technologies - Global Sanctions and Export Controls Blog",
+          "source": "Global Sanctions and Export Controls Blog",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.google.com/search?q=%22LAWLER%20LEGISLATION%20TO%20STRENGTHEN%20AI%20CHIP%20EXPORT%20CONTROLS%20HEADS%20TO%20PRESIDENT%E2%80%99S%20DESK%22%20site%3Ayonkerstimes.com&hl=en",
+          "title": "LAWLER LEGISLATION TO STRENGTHEN AI CHIP EXPORT CONTROLS HEADS TO PRESIDENT’S DESK - Yonkers Times",
+          "source": "Yonkers Times",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.google.com/search?q=%22US%3A%20House%20approves%20restrictions%20on%20chip%20exports%22%20site%3Adw.com&hl=en",
+          "title": "US: House approves restrictions on chip exports - DW.com",
+          "source": "DW.com",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.huxiu.com/moment/1306891.html",
+          "title": "美国众议院通过芯片出口管制法案。美国众议院通过芯片出口管制法案，并送交特朗普。",
+          "source": "虎嗅 24小时",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.baidu.com/s?wd=%22%E5%AF%8C%E9%80%94%E6%97%A9%E6%8A%A5%7C%20%E7%BE%8E%E4%BC%97%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%9B%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%89%BF%E8%AF%BA%E5%8A%A0%E5%BC%BA%E7%9B%91%E7%AE%A1%E5%B9%B6%E4%BF%9D%E6%8C%81AI%E9%A2%86%E5%85%88%EF%BC%9BAnthropic%E5%8F%91%E5%B8%83Claude%205.6%E7%B3%BB%E5%88%97%E6%A8%A1%E5%9E%8B%EF%BC%8COpenAI%E6%8E%A8%E5%87%BAVoyager%E8%AE%A1%E5%88%92%22",
+          "title": "富途早报| 美众议院通过芯片出口管制法案；英伟达承诺加强监管并保持AI领先；Anthropic发布Claude 5.6系列模型，OpenAI推出Voyager计划 - 富途牛牛",
+          "source": "富途牛牛",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.caixin.com/2026-12-22/102517659.html",
+          "title": "T早报｜美国众议院通过AI芯片出口管制法案；Anthropic发布两款新模型；DeepSeek拟首次向普通用户收费",
+          "source": "财新 最新",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "众议院通过芯片出口管制法案（主来源）",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.baidu.com/s?wd=%22%E5%8D%8E%E7%9B%9B%E6%97%A9%E6%8A%A5%EF%BD%9C%E7%BE%8E%E4%BC%97%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E5%85%88%E8%BF%9B%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%81%E9%BB%84%E4%BB%81%E5%8B%8B%E6%89%BF%E8%AF%BA%E5%8A%A0%E5%BC%BA%E7%9B%91%E7%AE%A1%E5%B9%B6%E4%BF%9D%E6%8C%81AI%E9%A2%86%E5%85%88%EF%BC%8C%E5%8D%B4%E9%81%AD%E5%A4%A7%E7%A9%BA%E5%A4%B4%E5%8F%8D%E6%89%8B%E6%B8%85%E4%BB%93%E5%A4%B4%E5%AF%B8%EF%BC%9BAnthropic%E6%96%B0%E6%A8%A1%E5%9E%8B%E8%A1%A8%E7%8E%B0%E2%80%9C%E5%BC%BA%E5%8A%B2%E2%80%9D%20%E6%B8%AF%E7%BE%8E%E8%82%A1%E8%B5%84%E8%AE%AF%22",
+          "title": "华盛早报｜美众议院通过先进芯片管制法案！黄仁勋承诺加强监管并保持AI领先，却遭大空头反手清仓头寸；Anthropic新模型表现“强劲” 港美股资讯 - www.hstong.com",
+          "source": "www.hstong.com",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.36kr.com/newsflashes/4122673925738753",
+          "title": "华泰证券电子板块2027年度展望：AI技术创新潮起，国产自主可控加速",
+          "source": "36氪 快讯",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
+        },
+        {
           "url": "https://www.tmtpost.com/8247253.html",
           "title": "Edge AI Daily 早报（12月21日）",
           "source": "钛媒体 最新",
@@ -297,295 +425,174 @@
           "first_seen": "2026-12-21"
         },
         {
-          "url": "https://www.tmtpost.com/8246828.html",
-          "title": "Edge AI Daily 早报（12月20日）",
-          "source": "钛媒体 最新",
-          "published_at": "2026-12-20",
+          "url": "https://www.baidu.com/s?wd=%22%E7%BE%8E%E5%8F%82%E9%99%A2%E9%80%9A%E8%BF%87%E6%96%B0%E4%B8%80%E8%BD%AE%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9C%80%E5%BC%BA%E8%8A%AF%E7%89%87%E7%A6%81%E5%94%AE%E4%B8%AD%E5%9B%BD%20%E5%85%89%E5%88%BB%E6%9C%BA%E7%BB%B4%E4%BF%AE%E4%B9%9F%E5%8F%97%E9%99%90%22",
+          "title": "美参院通过新一轮出口管制法案：英伟达最强芯片禁售中国 光刻机维修也受限 - 驱动之家",
+          "source": "驱动之家",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://www.sohu.com/a/1117321228_121487107",
-          "title": "不断供！台积电中国大陆车芯明年上3nm",
-          "source": "sohu.com",
-          "published_at": "2026-12-20",
-          "signal": "approve",
-          "in_daily": false,
-          "note": "自媒体称台积电大陆车芯明年上 3nm，未找到原话，暂不采信",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://seekingalpha.com/news/4684857-senate-passes-tougher-ai-chip-export-controls-raising-risks-for-nvidia",
-          "title": "Senate passes tougher AI chip export controls, raising risks for Nvidia",
-          "source": "seekingalpha.com",
-          "published_at": "2026-12-20",
+          "url": "https://www.google.com/search?q=%22U.S.%20BIS%20adds%2047%20entities%20to%20export%20list%20over%20AI%20chip%20diversion%22%20site%3Adatacenters.economictimes.indiatimes.com&hl=en",
+          "title": "U.S. BIS adds 47 entities to export list over AI chip diversion - ET Datacenters",
+          "source": "ET Datacenters",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://www.msn.com/en-xl/news/other/us-adds-korean-semiconductor-distributor-to-export-control-list/ar-AA2k0g3I",
-          "title": "US adds Korean semiconductor distributor to export control list",
-          "source": "msn.com",
-          "published_at": "2026-12-20",
+          "url": "https://www.baidu.com/s?wd=%22%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E9%99%A2%E5%86%8D%E5%87%BA%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%8C%E6%96%B0%E8%83%BD%E6%BA%90%E8%BD%A6%E4%BC%9A%E4%B8%8D%E4%BC%9A%E8%A2%AB%E5%8D%A1%E8%84%96%E5%AD%90%EF%BC%9F%22",
+          "title": "美国参议院再出芯片管制法案，新能源车会不会被卡脖子？ - 新浪网",
+          "source": "新浪网",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
-          "title": "Senate passes bipartisan AI chip export controls targeting China, sends package to House",
-          "source": "foxbusiness.com",
-          "published_at": "2026-12-20",
+          "url": "https://www.baidu.com/s?wd=%22Bitget%20UEX%20%E6%97%A5%E6%8A%A5%EF%BD%9C%E4%BB%A5%E5%A4%AA%E5%9D%8A%E7%8E%B0%E8%B4%A7ETF%E7%BB%93%E6%9D%9F%E8%BF%9E%E7%BB%AD11%E5%91%A8%E5%87%80%E6%B5%81%E5%87%BA%EF%BC%8C%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%882026%E5%B9%B412%E6%9C%8821%E6%97%A5%EF%BC%89%22",
+          "title": "Bitget UEX 日报｜以太坊现货ETF结束连续11周净流出，美国参议院通过芯片出口管制法案（2026年12月21日） - 深潮TechFlow",
+          "source": "深潮TechFlow",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://www.sohu.com/a/1117413599_458015",
-          "title": "美国芯片管制收紧，台积电表态：会持续保持对中国大陆车规级芯片 ...",
-          "source": "sohu.com",
-          "published_at": "2026-12-20",
+          "url": "https://www.google.com/search?q=%22%E2%80%8BUS%20Senate%20Passes%20Three%20Bills%20to%20Tighten%20Chip%20Export%20Controls%20After%20Nvidia%20Row%22%20site%3Athe420.in&hl=en",
+          "title": "​US Senate Passes Three Bills to Tighten Chip Export Controls After Nvidia Row - The 420.in",
+          "source": "The 420.in",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
-          "title": "AI Chip Export Controls Pass US Senate in Measure Aimed at China",
-          "source": "bloomberg.com",
-          "published_at": "2026-12-20",
+          "url": "https://www.baidu.com/s?wd=%22%E7%BE%8E%E5%9B%BD%E5%8F%B2%E4%B8%8A%E6%9C%80%E4%B8%A5AI%E5%92%8C%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88%E9%80%9A%E8%BF%87%EF%BC%8C%E5%AF%B9%E5%8D%8A%E5%AF%BC%E4%BD%93%E9%99%90%E5%88%B6%E5%86%8D%E5%8A%A0%E7%A0%81%22",
+          "title": "美国史上最严AI和芯片法案通过，对半导体限制再加码 - 凤凰网",
+          "source": "凤凰网",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://www.securities.io/ai-chip-and-equipment-export-control-bills-clear-the-senate/",
-          "title": "AI Chip and Equipment Export Control Bills Clear the Senate",
-          "source": "securities.io",
-          "published_at": "2026-12-20",
+          "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+          "title": "Export Administration Regulations: Combined Space Reform (CSR)",
+          "source": "Federal Register · BIS",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://www.eet-china.com/news/202612212825.html",
-          "title": "美参议院通过出口管制新法案，拟进一步收紧先进AI芯片对华出口",
-          "source": "eet-china.com",
-          "published_at": "2026-12-20",
+          "url": "https://www.google.com/search?q=%22India%20Retains%20Access%20to%20US%20AI%20Chips%20as%20Washington%20Tightens%20Global%20Export%20Controls%22%20site%3Asiliconindia.com&hl=en",
+          "title": "India Retains Access to US AI Chips as Washington Tightens Global Export Controls - SiliconIndia",
+          "source": "SiliconIndia",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
-          "title": "Senate passes chip export control legislation, sends package to House",
-          "source": "finance.yahoo.com",
-          "published_at": "2026-12-20",
+          "url": "https://www.google.com/search?q=%22US%20Blacklists%20Semiconductor%20and%20Cloud%20Firms%20in%2012%20Regions%20Over%20Trade%20Concerns%22%20site%3Aflipit.money&hl=en",
+          "title": "US Blacklists Semiconductor and Cloud Firms in 12 Regions Over Trade Concerns - FlipItMoney",
+          "source": "FlipItMoney",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://www.newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240",
-          "title": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next",
-          "source": "newsweek.com",
-          "published_at": "2026-12-20",
+          "url": "https://www.baidu.com/s?wd=%22%E7%BE%8E%E5%8F%82%E9%99%A2%E9%80%9A%E8%BF%87AI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%8C%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%AF%B9%E7%BE%8E%E6%96%B9%E6%B3%9B%E5%8C%96%E5%9B%BD%E5%AE%B6%E5%AE%89%E5%85%A8%E3%80%81%E6%BB%A5%E7%94%A8%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%22",
+          "title": "美参院通过AI芯片出口管制法案，外交部：坚决反对美方泛化国家安全、滥用出口管制 - 凤凰网",
+          "source": "凤凰网",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-          "title": "US Senate passes new chip export controls",
-          "source": "techcrunch.com",
-          "published_at": "2026-12-20",
+          "url": "https://www.baidu.com/s?wd=%22%E7%BE%8E%E5%8F%82%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E4%B8%80%E6%8F%BD%E5%AD%90%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%8C%E6%B3%95%E6%A1%88%E5%B7%B2%E7%A7%BB%E4%BA%A4%E4%BC%97%E8%AE%AE%E9%99%A2%E5%AE%A1%E8%AE%AE%22",
+          "title": "美参议院通过一揽子芯片出口管制法案，法案已移交众议院审议 - 盖世汽车社区",
+          "source": "盖世汽车社区",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "参议院通过出口管制法案包，不涉车规芯片",
-          "first_seen": "2026-12-21"
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0282882.shtml",
-          "title": "台积电罗镇球：全力支持先进车规级芯片先进工艺及产能，助力地平线产品顺利量产交付",
-          "source": "新浪科技",
-          "published_at": "2026-12-19",
-          "signal": "approve",
-          "in_daily": true,
-          "verified": "media",
-          "note": "12月19日上午地平线技术生态大会致辞；未提出口管制、型号与制程",
-          "first_seen": "2026-12-20"
-        },
-        {
-          "url": "https://www.caixin.com/2026-12-19/102517118.html",
-          "title": "美国将中日韩、新马泰、印尼等国47家公司纳入出口管制“实体清单”",
-          "source": "财新",
-          "published_at": "2026-12-19",
+          "url": "https://www.baidu.com/s?wd=%22%E7%BE%8E%E5%9B%BD%E9%97%AD%E7%8E%AF%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%EF%BC%9A%E8%8A%AF%E7%89%87%E5%8D%96%E5%87%BA%E5%8E%BB%E8%A6%81%E8%BF%BD%E8%B8%AA%EF%BC%8C%E8%BF%9E%E8%AE%BE%E5%A4%87%E7%BB%B4%E4%BF%AE%E4%B9%9F%E8%A6%81%E7%AE%A1%EF%BC%9F%22",
+          "title": "美国闭环芯片出口管制：芯片卖出去要追踪，连设备维修也要管？ - 盖世汽车社区",
+          "source": "盖世汽车社区",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "BIS 当地时间12月18日公告，理由为违规转运先进AI芯片，对象为云、数据中心、物流、芯片转卖公司，无智驾/车规芯片公司；Business Standard 报 51 家（403 未读）",
-          "first_seen": "2026-12-20"
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://www.business-standard.com/world-news/us-blacklists-51-entities-linked-to-semiconductor-cloud-computing",
-          "title": "US blacklists 51 entities linked to semiconductor, cloud computing sectors",
-          "source": "Business Standard",
-          "published_at": "2026-12-19",
+          "url": "https://www.google.com/search?q=%22BIS%20Adds%2010%20Taiwanese%20Companies%20to%20Entity%20List%20in%20AI%20Chip%20Probe%22%20site%3Atokenpost.com&hl=en",
+          "title": "BIS Adds 10 Taiwanese Companies to Entity List in AI Chip Probe - www.tokenpost.com",
+          "source": "www.tokenpost.com",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "同一实体清单批次，原文 403",
-          "first_seen": "2026-12-20"
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://startupfortune.com/taiwan-opens-probe-of-firms-the-us-blacklisted-over-ai-chip-diversion/",
-          "title": "Taiwan opens probe of firms the US blacklisted over AI chip diversion",
-          "source": "startupfortune.com",
-          "published_at": "2026-12-19",
+          "url": "https://www.baidu.com/s?wd=%22%E4%BA%9A%E8%82%A1%E6%94%B6%E8%AF%84%7C%20%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%8C%A1%E4%B8%8D%E4%BD%8FAI%E7%83%AD%E6%BD%AE%EF%BC%9F%E7%A7%91%E6%8A%80%E8%82%A1%E9%9B%86%E4%BD%93%E5%8F%8D%E5%BC%B9%EF%BC%8C%E5%8F%B0%E8%82%A1%E5%8D%95%E6%97%A5%E9%A3%99%E5%8D%87%E9%80%BE%E5%8D%83%E7%82%B9%E6%8F%90%E4%BE%9B%E8%80%85Investing.com%22",
+          "title": "亚股收评| 芯片出口管制挡不住AI热潮？科技股集体反弹，台股单日飙升逾千点提供者Investing.com - 英为财情 Investing.com",
+          "source": "英为财情 Investing.com",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "AI 芯片转运，与智驾芯片无关",
-          "first_seen": "2026-12-20"
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/",
-          "title": "Senate makes last-ditch effort to pass chip bills",
-          "source": "The Hill",
-          "published_at": "2026-12-19",
+          "url": "https://www.google.com/search?q=%22Senate%20passes%20AI%20chip%20export%20controls%3B%20OpenAI%20halts%20model%20-%20what%E2%80%99s%20moving%20markets%22%20site%3Ainvesting.com&hl=en",
+          "title": "Senate passes AI chip export controls; OpenAI halts model - what’s moving markets - Investing.com",
+          "source": "Investing.com",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "国会芯片出口法案，未涉车规芯片",
-          "first_seen": "2026-12-20"
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://finance.eastmoney.com/a/202612193959738975.html",
-          "title": "地平线想给芯片生意多留几条路",
-          "source": "界面新闻（东方财富转载）",
-          "published_at": "2026-12-19",
-          "signal": "substitute",
-          "in_daily": false,
-          "note": "评论稿：地平线 IP 授权方可用各自供应链选择不同晶圆代工厂；其余为已记录信息",
-          "first_seen": "2026-12-20"
-        },
-        {
-          "url": "https://www.tmtpost.com/8245130.html",
-          "title": "Edge AI Daily 早报（12月18日）",
-          "source": "钛媒体 最新",
-          "published_at": "2026-12-18",
+          "url": "https://www.techtimes.com/articles/332815/20261221/nvidia-export-controls-gpu-clouds-told-vet-their-customers-customers.htm",
+          "title": "Nvidia Export Controls: GPU Clouds Told to Vet Their Customers' Customers",
+          "source": "Tech Times",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "first_seen": "2026-12-18",
-          "note": "评论/早报汇总稿，无新事实"
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://www.sohu.com/a/1116475666_120505449",
-          "title": "美国芯片管制收紧，中国车企还要自研芯片吗？",
-          "source": "sohu.com",
-          "published_at": "2026-12-18",
+          "url": "https://www.google.com/search?q=%22The%20Week%20Ahead%20in%20AI%3A%20OpenAI%20Claims%20Math%20Proof%2C%20Senate%20Passes%20AI%20Chip%20Export%20Controls%2C%20Huang%20and%22%20site%3Atheaiinsider.tech&hl=en",
+          "title": "The Week Ahead in AI: OpenAI Claims Math Proof, Senate Passes AI Chip Export Controls, Huang and Musk Criticize Anthropic’s Research Block, Plus, Upcoming Events - AI Insider",
+          "source": "AI Insider",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "first_seen": "2026-12-19",
-          "note": "背景稿（Lutnick 听证、实体清单 AI 芯片转运、NVIDIA 云服务合规等），无智驾芯片新进展；小鹏图灵芯片拆分见日报"
-        },
-        {
-          "url": "https://www.sohu.com/a/1116485800_122014422",
-          "title": "美国芯片管制收紧中国车企还要自研芯片吗",
-          "source": "sohu.com",
-          "published_at": "2026-12-18",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-19",
-          "note": "背景稿（Lutnick 听证、实体清单 AI 芯片转运、NVIDIA 云服务合规等），无智驾芯片新进展；小鹏图灵芯片拆分见日报"
-        },
-        {
-          "url": "https://news.jkn.co.kr/editions/english/post/1175872",
-          "title": "NVIDIA stock jumps 11.9% as market keeps watch on China export control controversy",
-          "source": "news.jkn.co.kr",
-          "published_at": "2026-12-18",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-19",
-          "note": "背景稿（Lutnick 听证、实体清单 AI 芯片转运、NVIDIA 云服务合规等），无智驾芯片新进展；小鹏图灵芯片拆分见日报"
-        },
-        {
-          "url": "https://www.eet-china.com/news/202612185086.html",
-          "title": "美商务部长卢特尼克听证会展望芯片追踪新规：软件内置GPS式定位 ...",
-          "source": "eet-china.com",
-          "published_at": "2026-12-18",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-19",
-          "note": "背景稿（Lutnick 听证、实体清单 AI 芯片转运、NVIDIA 云服务合规等），无智驾芯片新进展；小鹏图灵芯片拆分见日报"
-        },
-        {
-          "url": "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/",
-          "title": "Lutnick Misleads on Chip Export Controls in Senate Hearing",
-          "source": "factcheck.org",
-          "published_at": "2026-12-18",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-19",
-          "note": "背景稿（Lutnick 听证、实体清单 AI 芯片转运、NVIDIA 云服务合规等），无智驾芯片新进展；小鹏图灵芯片拆分见日报"
-        },
-        {
-          "url": "https://www.stocktitan.net/articles/entity-list-47-additions-ai-chip-diversion-december-2026",
-          "title": "US Adds 47 Companies and People to the Entity List, Most Over AI Chip Diversion",
-          "source": "stocktitan.net",
-          "published_at": "2026-12-18",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-19",
-          "note": "背景稿（Lutnick 听证、实体清单 AI 芯片转运、NVIDIA 云服务合规等），无智驾芯片新进展；小鹏图灵芯片拆分见日报"
-        },
-        {
-          "url": "https://cj.sina.com.cn/articles/view/9100016833/21e673cc107201pkuz?from=tech",
-          "title": "小鹏图灵芯片有CCATS认证，独立后供应链还能稳定吗？",
-          "source": "cj.sina.com.cn",
-          "published_at": "2026-12-18",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-19",
-          "note": "背景稿（Lutnick 听证、实体清单 AI 芯片转运、NVIDIA 云服务合规等），无智驾芯片新进展；小鹏图灵芯片拆分见日报"
-        },
-        {
-          "url": "https://www.briefs.co/news/nvidia-asks-ai-cloud-providers-to-police-their-customers-aft/",
-          "title": "Nvidia Asks AI Cloud Providers to Police Their Customers After U.S. Export Curbs",
-          "source": "briefs.co",
-          "published_at": "2026-12-18",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-19",
-          "note": "背景稿（Lutnick 听证、实体清单 AI 芯片转运、NVIDIA 云服务合规等），无智驾芯片新进展；小鹏图灵芯片拆分见日报"
-        },
-        {
-          "url": "https://cryptobriefing.com/taiwan-weighs-broader-chip-export-controls/",
-          "title": "Taiwan weighs broader export controls on high-end chips and servers",
-          "source": "cryptobriefing.com",
-          "published_at": "2026-12-17",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-18",
-          "note": "台湾考虑扩大高端芯片与服务器出口管制，未涉车规芯片，不改变判断"
-        },
-        {
-          "url": "https://www.businessinsider.com/howard-lutnick-senate-testimony-opening-remarks-defend-chip-smuggling-rules-2026-12",
-          "title": "Howard Lutnick to defend his handling of Nvidia chip exports in a much-anticipated Senate hearing",
-          "source": "businessinsider.com",
-          "published_at": "2026-12-17",
-          "signal": "context",
-          "in_daily": false,
-          "first_seen": "2026-12-18",
-          "note": "Lutnick 参院听证（英伟达数据中心芯片出口与走私执法），不涉车规智驾芯片，不改变判断"
+          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
+          "first_seen": "2026-12-22"
         }
       ]
     },
@@ -1577,17 +1584,17 @@
         },
         {
           "question": "Tesla 有没有回应？",
-          "answer": "截至 12-20 仍未公开声明，也未说明 App 封锁、部分恢复及 45+ mph 道路限制的原因",
+          "answer": "截至 12-21 仍未公开声明，也未说明 App 封锁、部分恢复及 45+ mph 道路限制的原因",
           "status": "open",
-          "as_of": "2026-12-20",
+          "as_of": "2026-12-21",
           "basis": "Drive Tesla Canada、X @RobotaxiRadar",
           "url": "https://driveteslacanada.ca/news/tesla-robotaxi-round-rock-cybercab-crash/"
         },
         {
           "question": "服务什么时候恢复？",
-          "answer": "部分恢复：Drive Tesla Canada 12-20 10:41 EST 据 12-19 网友叫车截图称朗德罗克 Cybercab、Model Y 均可再预约，\"some areas remain inaccessible\"（未列范围）；普夫卢格维尔未提及；Tesla 未说明。12-21 X @RobotaxiRadar 称奥斯汀仍避开 45+ mph 道路、圣安东尼奥行程绕开主干道",
+          "answer": "部分恢复：Drive Tesla Canada 12-20 10:41 EST 据 12-19 网友叫车截图称朗德罗克 Cybercab、Model Y 均可再预约，\"some areas remain inaccessible\"（未列范围）；普夫卢格维尔未提及；Tesla 未说明。12-21 X @RobotaxiRadar 称奥斯汀仍避开 45+ mph 道路、圣安东尼奥行程绕开主干道；12-21 网友称朗德罗克与北奥斯汀服务恢复、路线仍不理想，另有网友称普夫卢格维尔、朗德罗克及哈托部分区域仍封锁（说法不一，Tesla 未说明）；12-21 起网友目击带安全员的 Cybercab 在朗德罗克 RM 620 附近测试",
           "status": "open",
-          "as_of": "2026-12-20",
+          "as_of": "2026-12-21",
           "basis": "Drive Tesla Canada（引网友截图）；X @RobotaxiRadar（网友汇总）",
           "url": "https://driveteslacanada.ca/news/tesla-robotaxi-round-rock-cybercab-crash/"
         },
@@ -1609,6 +1616,14 @@
         }
       ],
       "timeline": [
+        {
+          "date": "2026-12-21",
+          "event": "X 网友（@apostlejohn 等，经 @RobotaxiRadar 汇总）称朗德罗克与北奥斯汀 Robotaxi 服务恢复、附近上车点恢复，但路线仍不理想；另有网友称普夫卢格维尔、朗德罗克及哈托（Hutto）部分区域仍被封锁，说法不一。12-21 起多名网友在朗德罗克 RM 620 附近目击带安全员驾驶的 Cybercab 测试车。Tesla 与警方均无新表态",
+          "signal": "service",
+          "source": "X @RobotaxiRadar、@CalvinSellsATX、@teslainvest_01（网友说法）",
+          "url": "https://x.com/RobotaxiRadar/status/2135085647388160172",
+          "verified": "secondhand"
+        },
         {
           "date": "2026-12-20",
           "event": "Drive Tesla Canada 据 12-19 网友截图称朗德罗克服务部分恢复，Cybercab 与 Model Y 均可预约，部分区域仍不可达；12-21 网友汇总称奥斯汀仍避开 45+ mph 道路、圣安东尼奥行程绕开主干道",
@@ -1683,6 +1698,156 @@
         }
       ],
       "recent": [
+        {
+          "url": "https://x.com/RobotaxiRadar/status/2135048133168009254",
+          "title": "Re @apostlejohn Hey John! Are you able to get rides into downtown Austin and back, or is it still difficult to get from downtown to Round Rock? Thanks...",
+          "source": "X 搜索 · Robotaxi Round Rock",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与周报类汇总",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://x.com/oder_wat/status/2135053306070204790",
+          "title": "⚠️⚠️⚠️ Podcast Folge 83 - Tesla News in unter 5 Minuten vom 21.12.2026 von Et Frei alias OderWat Spotify Link: https://open.spotify.com/episode/...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与周报类汇总",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://x.com/RobotaxiRadar/status/2135054477715439812",
+          "title": "UPDATE: Robotaxi may be back up and running in Round Rock, TX 👀 📍@apostlejohn reports rides are working again in Round Rock, part of the Austin ...",
+          "source": "X 搜索 · Robotaxi Round Rock",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与周报类汇总",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://x.com/RobotaxiRadar/status/2135075361561948569",
+          "title": "Re @SSilwanis24 👇🏻Here’s what we know so far. With the recent Round Rock incident, it’s unclear if the timeline has changed on Tesla’s part, ...",
+          "source": "X 搜索 · Robotaxi Round Rock",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与周报类汇总",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://x.com/holanewsatx/status/2135076567969566893",
+          "title": "🚘 ROBOTAXI | Un Tesla Cybercab sin conductor ni pasajeros chocó contra una barrera en Round Rock, Texas. No se reportaron heridos. Las autoridades...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与周报类汇总",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://x.com/OverlyTrev/status/2135079244162367783",
+          "title": "Looks like Tesla is already starting to run around Round Rock area where the Cybercab accident happened. I was kinda giving my opinion a few days ago ...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与周报类汇总",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://x.com/RobotaxiRadar/status/2135085647388160172",
+          "title": "Second report confirms Robotaxi service is back in Round Rock and North Austin 🥳✅ Routes still aren't optimal, but the service is back online 👍...",
+          "source": "X 搜索 · Robotaxi Round Rock",
+          "published_at": "2026-12-22",
+          "signal": "service",
+          "in_daily": true,
+          "note": "网友汇总服务恢复情况（主来源）",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://x.com/juzzzzzzzzzzy/status/2135088409983017064",
+          "title": "Tesla adding avoid-areas to Robotaxi right after Round Rock came back only in pieces. The map is becoming the safety feature. https://x.com/RobotaxiRa...",
+          "source": "X 搜索 · Robotaxi Round Rock",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与周报类汇总",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://x.com/Mike_the_Elder/status/2135088857687236619",
+          "title": "Following up on Robotaxi in Round Rock. Slight improvement. I can now get to my local Pinthouse again, but at some cost in both time and money. Instea...",
+          "source": "X 搜索 · Robotaxi Round Rock",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与周报类汇总",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://x.com/CalvinSellsATX/status/2135096096036962475",
+          "title": "Robotaxi is still blocked in Pflugerville TX , Round Rock and section of Hutto TX.",
+          "source": "X 搜索 · Robotaxi Round Rock",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与周报类汇总",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://x.com/oopsWaymo/status/2135101415169118229",
+          "title": "A second report says Tesla Robotaxi is back in Round Rock and North Austin.",
+          "source": "X 搜索 · Robotaxi Round Rock",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与周报类汇总",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://x.com/WangNextDoor2/status/2135127671189143762",
+          "title": "特斯拉Robotaxi落地这块最近进展很密集。奥兰多批了一块 8.8 万平方英尺的地做枢纽，亚利桑那 DMV 放行无驾驶员测试，圣安东尼奥正在申请停车和调度场地，瑞士和...",
+          "source": "X 搜索 · Robotaxi Round Rock",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与周报类汇总",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://x.com/nocontextmode25/status/2135141957530009708",
+          "title": "Spotted a Tesla Cybercab operating in the Round Rock area today. Safety driver was operating the vehicle. Filmed not too far from the incident locatio...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与周报类汇总",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://x.com/RobotaxiRadar/status/2135159113097023498",
+          "title": "Cybercab with a test driver spotted testing in Round Rock, TX 👀🚕 🧪 Most likely doing further validation in the area ✅ Robotaxi service in Ro...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与周报类汇总",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://x.com/teslainvest_01/status/2135165553459306798",
+          "title": "A gold Tesla Cybercab with a safety driver is spotted testing in Round Rock, Texas near RM 620 today, crossing in front of a Tesla on FSD before rolli...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-22",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与周报类汇总",
+          "first_seen": "2026-12-22"
+        },
         {
           "url": "https://x.com/VIN_786/status/2134684418623045936",
           "title": "$TSLA has partially restored Robotaxi rides in Round Rock, Texas, after pausing service following Tuesday's empty Cyberc",
@@ -1794,194 +1959,44 @@
           "first_seen": "2026-12-21"
         },
         {
-          "url": "https://daxstreet.com/news/457816/tesla-cybercab-crashes-into-road-barrier-in-texas-as-robotaxi-safety-faces-scrutiny/",
-          "title": "Tesla Cybercab Crashes Into Road Barrier in Texas as Robotaxi Safety Faces Scrutiny",
-          "source": "daxstreet.com",
-          "published_at": "2026-12-20",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-20"
-        },
-        {
-          "url": "https://x.com/LLinkston/status/2134339981044777117",
-          "title": "An unoccupied Tesla Cybercab hit a roadside barrier in Round Rock, Texas, while making an evasive maneuver, police said. Tesla paused driverless rides...",
+          "url": "https://x.com/investuskr/status/2134816514369106320",
+          "title": "Tesla Cybercab Crashes in Round Rock, TX — Service Paused, 45mph+ Roads Blocked • A driverless Tesla Cybercab struck a barrier in Round Rock, Texas ...",
           "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-20",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-20"
+          "note": "网友说法、转载与周报类汇总",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://x.com/BUFFatCA/status/2134341585865166859",
-          "title": "德州警方刚更新 Cybercab 撞护栏初查：空载无伤、未开罚单，是避让碰撞撞的。 12 月 15 日这起 Round Rock 事故后，不少视频都在说「纯视觉大白天直撞护栏」。但...",
+          "url": "https://x.com/jhdxhl/status/2134840379547762946",
+          "title": "🚕 特斯拉 Robotaxi & Cybercab 运营周报 本周，特斯拉无人驾驶业务出现了三个值得关注的信号。 累计自动驾驶里程突破1650万英里，迈阿密车费中位数比Waymo低6...",
           "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-20",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-20"
+          "note": "网友说法、转载与周报类汇总",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://x.com/Samboomer1/status/2134351613657506218",
-          "title": "Re https://cbsaustin.com/news/local/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt",
+          "url": "https://x.com/JKattla/status/2134918363273154886",
+          "title": "🏭 Tesla plans thousands of new Giga Berlin hires for a €3B, 500,000 m² hall built for up to 1M Cybercabs a year (dpa). Meanwhile, Tesla app v4.64...",
           "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-20",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-20"
+          "note": "网友说法、转载与周报类汇总",
+          "first_seen": "2026-12-22"
         },
         {
-          "url": "https://x.com/CalvinSellsATX/status/2134379535995121953",
-          "title": "Re @gbrulte @robotaxi Same in round rock tx",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-20",
+          "url": "https://www.google.com/search?q=%22Tesla%20Robotaxi%20now%20limits%20Round%20Rock%20service%20after%20Cybercab%20crash%22%20site%3Aen.softonic.com&hl=en",
+          "title": "Tesla Robotaxi now limits Round Rock service after Cybercab crash - Softonic",
+          "source": "Softonic",
+          "published_at": "2026-12-21",
           "signal": "context",
           "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-20"
-        },
-        {
-          "url": "https://x.com/AzizMarkets/status/2134404668155466070",
-          "title": "اصطدمت سيارة Cybercab ذاتية القيادة من Tesla بحاجز طريق في مدينة Round Rock قرب Austin يوم 15 ديسم...",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-20",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-20"
-        },
-        {
-          "url": "https://x.com/igm202/status/2134457055536697810",
-          "title": "Bring back @robotaxi in Round Rock Texas pleaseee @elonmusk",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-20",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://x.com/orbitcat12/status/2134458226825658510",
-          "title": "Re @igm202 @robotaxi @elonmusk haha Round Rock pleaseee with extra e's",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-20",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://x.com/LiveAccidentHQ/status/2134486158948081737",
-          "title": "An empty Tesla Cybercab crashed into a barrier on RM 620 in Round Rock, Texas, on Tuesday after taking evasive action, p",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-20",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://x.com/Kelly88Eth/status/2134499034429837688",
-          "title": "特斯拉周五涨4.6%，撞车那事三天前就摆在台面上了 周五收393.33美元，一周涨12.65%。推它的是Seaport把目标价抬到483美元，说Robotaxi是万亿级的机会，另一边Sti...",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-20",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://x.com/RichPeterLi/status/2134507998404137316",
-          "title": "Re @Seedtoharvest26 Price would be the first tell, and $380 is the line. If $TSLA loses $380, I'd treat Friday's 4.60% g",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-20",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://x.com/liminalprompt/status/2134509247442428308",
-          "title": "THE ROBOTAXIS HAVE BROKEN OUT OF CONTAINMENT I REPEAT, THIS IS NOT A DRILL >>> IF YOU LIVE IN AUSTIN, TEXAS THE ROBOTAXI",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-20",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://x.com/floorislavaa/status/2134535172263645193",
-          "title": "Re registrations dont pay the bills though. drone shots last week showed hundreds of cybercabs sitting at giga texas, an",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-20",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://x.com/o0po0p77/status/2134545816291565580",
-          "title": "Re https://cybercabtrackr.com/news/cybercab-round-rock-guardrail-service-blocked/",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-20",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://driveteslacanada.ca/news/tesla-robotaxi-round-rock-cybercab-crash/",
-          "title": "Tesla Robotaxi Rides Return to Parts of Round Rock After Cybercab Crash",
-          "source": "driveteslacanada.ca",
-          "published_at": "2026-12-20",
-          "signal": "service",
-          "in_daily": true,
-          "note": "部分恢复（媒体据网友截图）",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://x.com/AlbertoToso4/status/2134564343966576796",
-          "title": "Titolo completamente ingannevole. Nessun motociclista è stato coinvolto in questi due episodi. Zero. Nel primo caso (Rou",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-20",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://x.com/gary_feng/status/2134578641787060659",
-          "title": "Re 这件事确实让人心里一紧。补充一个我看到的后续：据 Not a Tesla App 12/17 的报道，事故后 Robotaxi 似乎不再走限速 45 mph 及以上的道路，而 Round Rock 本...",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-20",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://x.com/DigitalAssetsUS/status/2134621882980680179",
-          "title": "1/2 Tesla Weekly Review Sunday, December 20, 2026 Covering the last 7 days, Dec 14 to Dec 20. What you get: Europe's gre",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-20",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://x.com/ScottTArcher/status/2134650751657939164",
-          "title": "Re Tesla & EV: Tesla is preparing to deliver its $29,990 driverless Cybercab (no steering wheel or pedals) to select pri",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-20",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
+          "note": "网友说法、转载与周报类汇总",
+          "first_seen": "2026-12-22"
         }
       ]
     },
@@ -2269,6 +2284,25 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-22",
+      "summary": "12月21日，X 网友称朗德罗克与北奥斯汀 Robotaxi 服务恢复、路线仍不理想，另有网友称普夫卢格维尔与部分朗德罗克区域仍封锁；多名网友在事故路段 RM 620 附近目击带安全员的 Cybercab 测试车；Tesla、警方均无新表态（网友说法，未证实）——已收进日报（⭐）",
+      "signal": "service",
+      "url": "https://x.com/RobotaxiRadar/status/2135085647388160172",
+      "topic_id": "event-cybercab-roundrock",
+      "topic_title": "事件跟踪：Cybercab 朗德罗克撞护栏",
+      "signal_label": "服务"
+    },
+    {
+      "date": "2026-12-22",
+      "summary": "12月21日，美众议院以 331-0 通过参议院版《出口管制现代化法案》，送交特朗普签署；针对先进 AI 芯片与制造设备，不涉车规智驾芯片；东方财富等「台积电、三星暂停部分车规芯片项目」为 12/08 旧闻重提；判断未变，仍为「正常申报能拿到，主要是时间问题」",
+      "signal": "context",
+      "url": "https://www.caixin.com/2026-12-22/102517659.html",
+      "judgment_changed": false,
+      "topic_id": "bis-auto-chips",
+      "topic_title": "BIS 芯片管制 × 智驾芯片供给",
+      "signal_label": "背景"
+    },
     {
       "date": "2026-12-21",
       "summary": "12月20日，Drive Tesla Canada据网友截图称朗德罗克服务部分恢复（Cybercab、Model Y均可约，部分区域仍不可达）；12月21日网友汇总称奥斯汀仍避开45 mph以上道路、圣安东尼奥行程绕开主干道；Tesla仍未声明——已收进日报",
