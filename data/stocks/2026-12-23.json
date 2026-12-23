@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T09:30:19+08:00",
+  "rows": [
+    {
+      "name": "Uber",
+      "symbol": "UBER",
+      "market": "美股",
+      "currency": "USD",
+      "session": "2026-12-22",
+      "close": 60.92,
+      "prev_close": 60.42,
+      "change_pct": 0.83,
+      "change_5d_pct": 5.75,
+      "volume_ratio": 0.75,
+      "index": "纳指",
+      "index_change_pct": -1.08,
+      "excess_pct": 1.91,
+      "new_session": true,
+      "needs_attribution": false,
+      "flags": [],
+      "attribution": null
+    },
+    {
+      "name": "Lyft",
+      "symbol": "LYFT",
+      "market": "美股",
+      "currency": "USD",
+      "session": "2026-12-22",
+      "close": 15.56,
+      "prev_close": 15.11,
+      "change_pct": 2.98,
+      "change_5d_pct": 10.28,
+      "volume_ratio": 0.98,
+      "index": "纳指",
+      "index_change_pct": -1.08,
+      "excess_pct": 4.06,
+      "new_session": true,
+      "needs_attribution": true,
+      "flags": [
+        "跑赢大盘 +4.06 个百分点"
+      ],
+      "attribution": {
+        "summary": "12月22日 LYFT +2.98%，纳指 -1.08%，UBER 同日 +0.83%；未查到 Lyft 当日公告、评级调整或合作消息，成交量为 20 日均量 0.98 倍，未放量。",
+        "category": "未找到明确原因",
+        "confidence": "低",
+        "sources": [],
+        "written_at": "2026-12-23"
+      }
+    },
+    {
+      "name": "小马智行",
+      "symbol": "PONY",
+      "market": "美股",
+      "currency": "USD",
+      "session": "2026-12-22",
+      "close": 2.89,
+      "prev_close": 3.1,
+      "change_pct": -6.77,
+      "change_5d_pct": 4.33,
+      "volume_ratio": 0.89,
+      "index": "中概互联网ETF(KWEB)",
+      "index_change_pct": 0.09,
+      "excess_pct": -6.86,
+      "new_session": true,
+      "needs_attribution": true,
+      "flags": [
+        "单日 -6.77%",
+        "跑输大盘 -6.86 个百分点"
+      ],
+      "attribution": {
+        "summary": "12月22日回吐前一日 +8.0% 的大部分涨幅；港股科技股走弱（恒生科技指数 -2.66%）、小马港股 -3.3%、WRD -2.9%，属 Robotaxi 中概同向回落。KWEB 仅 +0.09%，板块不能完全解释；未查到小马当日利空，当日京津货运消息为正面。",
+        "category": "板块/宏观",
+        "confidence": "低",
+        "sources": [
+          {
+            "title": "新浪财经 2026-12-22 港股收评：恒指涨0.07% 科指跌2.66%",
+            "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-22/doc-inkeyxxu2589217.shtml"
+          }
+        ],
+        "written_at": "2026-12-23"
+      }
+    },
+    {
+      "name": "小马智行",
+      "symbol": "2026.HK",
+      "market": "港股",
+      "currency": "HKD",
+      "session": "2026-12-22",
+      "close": 23.54,
+      "prev_close": 24.34,
+      "change_pct": -3.29,
+      "change_5d_pct": -0.93,
+      "volume_ratio": 2.72,
+      "index": "恒指",
+      "index_change_pct": null,
+      "excess_pct": null,
+      "new_session": true,
+      "needs_attribution": true,
+      "flags": [
+        "成交量为 20 日均量 2.72 倍"
+      ],
+      "attribution": {
+        "summary": "12月22日恒生科技指数 -2.66%（恒指 +0.07%），科网、芯片股受美国出口管制法案通过等影响走弱；小马前一日刚涨 10.6%，当日放量回落（20 日均量 2.72 倍），文远港股同日 -5.9%。未查到小马利空公告。",
+        "category": "板块/宏观",
+        "confidence": "中",
+        "sources": [
+          {
+            "title": "新浪财经 2026-12-22 港股收评：恒指涨0.07% 科指跌2.66%",
+            "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-22/doc-inkeyxxu2589217.shtml"
+          }
+        ],
+        "written_at": "2026-12-23"
+      }
+    },
+    {
+      "name": "文远知行",
+      "symbol": "WRD",
+      "market": "美股",
+      "currency": "USD",
+      "session": "2026-12-22",
+      "close": 3.06,
+      "prev_close": 3.15,
+      "change_pct": -2.86,
+      "change_5d_pct": 2.0,
+      "volume_ratio": 0.79,
+      "index": "中概互联网ETF(KWEB)",
+      "index_change_pct": 0.09,
+      "excess_pct": -2.95,
+      "new_session": true,
+      "needs_attribution": false,
+      "flags": [],
+      "attribution": null
+    },
+    {
+      "name": "文远知行",
+      "symbol": "0800.HK",
+      "market": "港股",
+      "currency": "HKD",
+      "session": "2026-12-22",
+      "close": 8.165,
+      "prev_close": 8.68,
+      "change_pct": -5.93,
+      "change_5d_pct": -1.39,
+      "volume_ratio": 1.25,
+      "index": "恒指",
+      "index_change_pct": null,
+      "excess_pct": null,
+      "new_session": true,
+      "needs_attribution": true,
+      "flags": [
+        "单日 -5.93%"
+      ],
+      "attribution": {
+        "summary": "12月22日恒生科技指数 -2.66%，文远前一日刚涨 15.2%，当日回落，小马港股同日 -3.3%。未查到利空公告；与 Uber 的伦敦合作于港股收盘后（18:00）公布，未反映在当日股价。",
+        "category": "板块/宏观",
+        "confidence": "中",
+        "sources": [
+          {
+            "title": "新浪财经 2026-12-22 港股收评：恒指涨0.07% 科指跌2.66%",
+            "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-22/doc-inkeyxxu2589217.shtml"
+          },
+          {
+            "title": "同花顺 2026-12-22 文远知行-W盘中跌超5%",
+            "url": "http://stock.10jqka.com.cn/20261222/c683133909.shtml"
+          }
+        ],
+        "written_at": "2026-12-23"
+      }
+    }
+  ],
+  "errors": []
+}

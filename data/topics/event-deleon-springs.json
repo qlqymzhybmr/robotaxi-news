@@ -271,6 +271,26 @@
       "signal": "context",
       "in_daily": false,
       "note": "建档回看：转载或评论，无新事实"
+    },
+    {
+      "url": "https://x.com/Rv49955920/status/2135433963673879008",
+      "title": "Re @xdiclo @infobaeamerica Esto paso este año en octubre! Hijo de puta! https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-d.",
+      "source": "X 搜索 · De Leon Springs Tesla",
+      "published_at": "2026-12-23",
+      "signal": "context",
+      "in_daily": false,
+      "note": "网友说法、转载与汇总，无官方新信息",
+      "first_seen": "2026-12-23"
+    },
+    {
+      "url": "https://x.com/Rv49955920/status/2135476945555251263",
+      "title": "Re @ToroDeArena @Danielwalteros Con plastilina: el que las motos tengan accidentes no hace fsd seguro! Aca un niño de 12 años fue asesinado! https:/..",
+      "source": "X 搜索 · De Leon Springs Tesla",
+      "published_at": "2026-12-23",
+      "signal": "context",
+      "in_daily": false,
+      "note": "网友说法、转载与汇总，无官方新信息",
+      "first_seen": "2026-12-23"
     }
   ]
 }

@@ -1823,6 +1823,26 @@
       "city": "Madrid ES",
       "site": "thelocal.es",
       "name": "The Local Spain"
+    },
+    {
+      "city": "London UK",
+      "site": "cityam.com",
+      "name": "City A.M."
+    },
+    {
+      "city": "London UK",
+      "site": "bbc.co.uk",
+      "name": "BBC"
+    },
+    {
+      "city": "London UK",
+      "site": "standard.co.uk",
+      "name": "Evening Standard"
+    },
+    {
+      "city": "London UK",
+      "site": "mylondon.news",
+      "name": "MyLondon"
     }
   ],
   "小马智行 (Pony.ai)": [
