@@ -1914,6 +1914,136 @@
       "in_daily": false,
       "note": "AI 芯片出口管制法案、实体清单的后续报道与解读，不涉车规智驾芯片，无新答案",
       "first_seen": "2026-12-23"
+    },
+    {
+      "url": "https://ee.ofweek.com/2026-12/ART-8420-2801-30717998.html",
+      "title": "331:0！美对华芯片封锁全面升级，特朗普无能为力",
+      "source": "ee.ofweek.com",
+      "published_at": "2026-12-23",
+      "signal": "context",
+      "in_daily": false,
+      "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://cj.sina.com.cn/articles/view/7651844612/1c815e204020023r9t",
+      "title": "BIS新规背景下，大厂预算转向与国产AMHS的窗口期",
+      "source": "cj.sina.com.cn",
+      "published_at": "2026-12-23",
+      "signal": "context",
+      "in_daily": false,
+      "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://www.thegatewaypundit.com/2026/12/democrats-push-impeachments-nvidia-spy-scandal-rule-closing/",
+      "title": "Democrats Push Impeachments Over Nvidia Spy Scandal, but the Rule Closing a China Chip Loophole Is Still Suspended",
+      "source": "thegatewaypundit.com",
+      "published_at": "2026-12-23",
+      "signal": "context",
+      "in_daily": false,
+      "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://www.cls.cn/detail/2571059",
+      "title": "美股收盘：英伟达领衔芯片股反弹 道指重返5万点上方 Anthropic涨约11%",
+      "source": "cls.cn",
+      "published_at": "2026-12-23",
+      "signal": "context",
+      "in_daily": false,
+      "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://mil.sohu.com/a/1118733229_120008039",
+      "title": "美国芯片出口管制，智驾芯片将逐款报审",
+      "source": "mil.sohu.com",
+      "published_at": "2026-12-23",
+      "signal": "context",
+      "in_daily": false,
+      "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://www.bastillepost.com/global/article/6482355-eu-vows-to-defend-its-interests-as-u-s-congress-passes-chip-export-controls-law",
+      "title": "EU vows to defend its interests as U.S. Congress passes chip export controls law",
+      "source": "bastillepost.com",
+      "published_at": "2026-12-23",
+      "signal": "context",
+      "in_daily": false,
+      "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+      "source": "reuters.com",
+      "published_at": "2026-12-23",
+      "signal": "context",
+      "in_daily": false,
+      "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://www.caixin.com/2026-12-23/102518339.html",
+      "title": "日本跟进美国 拟监督芯片转运、收紧云算力和先进技术出口",
+      "source": "财新 最新",
+      "published_at": "2026-12-23",
+      "signal": "context",
+      "in_daily": false,
+      "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://journalrecord.com/2026/12/23/china-rare-earth-export-restrictions-us-chip-controls/",
+      "title": "China weighs rare earth export ban in response to US chip restrictions",
+      "source": "journalrecord.com",
+      "published_at": "2026-12-23",
+      "signal": "context",
+      "in_daily": false,
+      "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+      "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "source": "reuters.com",
+      "published_at": "2026-12-23",
+      "signal": "context",
+      "in_daily": false,
+      "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://m.huxiu.com/article/4916369.html",
+      "title": "美国上一次用出口管制保护高科技产业，发生了什么？",
+      "source": "m.huxiu.com",
+      "published_at": "2026-12-24",
+      "signal": "context",
+      "in_daily": false,
+      "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://www.caixin.com/2026-12-24/102518407.html",
+      "title": "两家在华日企因违反中国出口管制法被查处 合计被罚超5亿元",
+      "source": "财新 最新",
+      "published_at": "2026-12-24",
+      "signal": "context",
+      "in_daily": false,
+      "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://www.tmtpost.com/8251138.html",
+      "title": "Edge AI Daily 早报（12月24日）",
+      "source": "钛媒体 最新",
+      "published_at": "2026-12-24",
+      "signal": "context",
+      "in_daily": false,
+      "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+      "first_seen": "2026-12-24"
     }
   ],
   "updates": [

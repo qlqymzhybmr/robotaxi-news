@@ -311,6 +311,14 @@
       "source": "TechCrunch / WSJ / Not a Tesla App",
       "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
       "verified": "media"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Tesla 在奥斯汀向 Matt Holm 交付首辆个人版 Cybercab（$29,990，另加 $299/月），当天第二位买家也称已提车；车辆仅限 Robotaxi 运营区域内使用。同日得州登记新增 416 辆 Cybercab，累计 2,128 辆。NHTSA 合规审查仍无结论",
+      "signal": "deploy",
+      "source": "TechCrunch、EVXL；德州 DMV",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "verified": "media"
     }
   ],
   "updates": [
@@ -333,6 +341,13 @@
       "summary": "12月17日，朗德罗克警方初步调查称撞护栏的 Cybercab 为空车、因规避潜在碰撞而撞上，无人受伤；NHTSA 向 TechCrunch 表示已与 Tesla 联系、未开启正式调查；Tesla 停用奥斯汀地区 45 mph 以上道路。NHTSA 尚无新的正式程序，判断未变",
       "signal": "incident",
       "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "judgment_changed": false
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "12月23日，Tesla 在奥斯汀交付首辆个人版 Cybercab，当天第二位买家也称已提车；同日得州登记单日新增 416 辆，Cybercab 累计 2,128 辆；NHTSA 审查仍无结论，判断未变——已收进日报",
+      "signal": "deploy",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
       "judgment_changed": false
     }
   ],
@@ -534,6 +549,146 @@
       "in_daily": false,
       "note": "评论稿（加州无人测试许可、合规成本解读），无 NHTSA 新动作",
       "first_seen": "2026-12-21"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "source": "TechCrunch",
+      "published_at": "2026-12-24",
+      "signal": "deploy",
+      "in_daily": true,
+      "note": "首辆个人版 Cybercab 交付（12-23 奥斯汀）；NHTSA 审查仍无结论",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://www.ativovirtual.com.br/avnews/artigos/cybercab-tesla-entrega-1-robotaxi-sem-volante",
+      "title": "Cybercab: Tesla entrega 1º robotáxi sem volante",
+      "source": "ativovirtual.com.br",
+      "published_at": "2026-12-23",
+      "signal": "deploy",
+      "in_daily": false,
+      "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://economictimes.indiatimes.com/world/business/teslas-first-private-cybercab-delivery-comes-amid-nhtsa-safety-probe-but-theres-a-catch-with-ownership/articleshow/136996007.cms",
+      "title": "Tesla’s first private Cybercab delivery comes amid NHTSA safety probe, but there’s a catch with ownership",
+      "source": "economictimes.indiatimes.com",
+      "published_at": "2026-12-23",
+      "signal": "deploy",
+      "in_daily": false,
+      "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://www.msn.cn/zh-cn/autos/%E9%80%9A%E7%94%A8/%E7%89%B9%E6%96%AF%E6%8B%89cybercab%E8%BF%8E%E6%9D%A5%E9%A6%96%E4%BD%8D%E7%A7%81%E4%BA%BA%E8%BD%A6%E4%B8%BB-%E7%BE%8E%E7%9B%91%E7%AE%A1%E8%B0%83%E6%9F%A5%E5%B0%9A%E6%97%A0%E7%BB%93%E8%AE%BA/ar-AA2ke21n",
+      "title": "特斯拉Cybercab迎来首位私人车主 美监管调查尚无结论",
+      "source": "msn.cn",
+      "published_at": "2026-12-23",
+      "signal": "deploy",
+      "in_daily": false,
+      "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://news.skykiwi.com/world/gj/zh/2026-12-24/557472.shtml",
+      "title": "特斯拉向首位私人客户交付Cybercab无人驾驶车 售价29990美元",
+      "source": "news.skykiwi.com",
+      "published_at": "2026-12-23",
+      "signal": "deploy",
+      "in_daily": false,
+      "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://telset.id/news/tesla-kirim-cybercab-pertama-ke-pelanggan-investigasi-federal-lanjut",
+      "title": "Tesla Kirim Cybercab Pertama ke Pelanggan, Investigasi Federal Lanjut",
+      "source": "telset.id",
+      "published_at": "2026-12-24",
+      "signal": "deploy",
+      "in_daily": false,
+      "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfekrx6430553.shtml",
+      "title": "特斯拉首次向个人客户交付Cybercab 美国安全合规调查仍未结束",
+      "source": "finance.sina.com.cn",
+      "published_at": "2026-12-24",
+      "signal": "deploy",
+      "in_daily": false,
+      "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://finance.eastmoney.com/a/202612243962684756.html",
+      "title": "特斯拉首次向个人客户交付Cybercab 美国安全合规调查尚未结束",
+      "source": "finance.eastmoney.com",
+      "published_at": "2026-12-24",
+      "signal": "deploy",
+      "in_daily": false,
+      "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://www.newsbytesapp.com/news/auto/tesla-delivers-its-1st-fully-autonomous-cybercab-to-private-customer/tldr",
+      "title": "Tesla delivers its 1st fully autonomous Cybercab to private customer",
+      "source": "newsbytesapp.com",
+      "published_at": "2026-12-24",
+      "signal": "deploy",
+      "in_daily": false,
+      "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://aiweekly.co/alerts/tesla-delivers-first-cybercab-to-private-buyer-in-austin-as-nhtsa-probes-29990",
+      "title": "Tesla Delivers First Cybercab to Private Buyer in Austin as NHTSA Probes $29,990 Robotaxi",
+      "source": "aiweekly.co",
+      "published_at": "2026-12-24",
+      "signal": "deploy",
+      "in_daily": false,
+      "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://www.androguider.com/2026/12/tesla-delivers-first-cybercab-to.html",
+      "title": "Tesla Delivers First Cybercab to Private Customer Amid Federal Safety Investigation",
+      "source": "androguider.com",
+      "published_at": "2026-12-24",
+      "signal": "deploy",
+      "in_daily": false,
+      "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://www.tmtpost.com/nictation/8251145.html",
+      "title": "特斯拉首次向个人客户交付Cybercab",
+      "source": "tmtpost.com",
+      "published_at": "2026-12-24",
+      "signal": "deploy",
+      "in_daily": false,
+      "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://k.sina.com.cn/article_5993531560_1653e08a802001r7n0.html",
+      "title": "特斯拉首次向外部客户交付Cybercab：售价29990美元，无方向盘、踏板",
+      "source": "k.sina.com.cn",
+      "published_at": "2026-12-24",
+      "signal": "deploy",
+      "in_daily": false,
+      "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://www.caixin.com/2026-12-24/102518424.html",
+      "title": "T早报｜日本拟收紧先进技术出口；OpenAI叫停内部智能体实验；中国微短剧用户规模7.7亿",
+      "source": "财新 最新",
+      "published_at": "2026-12-24",
+      "signal": "deploy",
+      "in_daily": false,
+      "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+      "first_seen": "2026-12-24"
     }
   ]
 }

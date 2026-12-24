@@ -391,6 +391,14 @@
       "source": "台账 partnerships",
       "url": "https://cnevpost.com/2026/12/03/pony-ai-partners-bolt-robotaxis-spain/",
       "verified": "media"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "汉堡交通部门称拟先批准每家运营商投放 100 辆 Robotaxi，Bolt 是 12 月中旬第二轮洽谈的 9 家企业之一；Bolt 未公布汉堡计划，车辆与 L4 技术提供方均未说明，尚无获批",
+      "signal": "ops",
+      "source": "heise / 明镜",
+      "url": "https://www.heise.de/hintergrund/Berlin-Hamburg-Muenchen-Robotaxi-Plaene-nehmen-Fahrt-auf-11570921.html",
+      "verified": "media"
     }
   ],
   "seen": [
@@ -569,7 +577,25 @@
       "in_daily": false,
       "note": "西班牙自动驾驶测试评论，未涉 Bolt",
       "first_seen": "2026-12-20"
+    },
+    {
+      "url": "https://www.heise.de/hintergrund/Berlin-Hamburg-Muenchen-Robotaxi-Plaene-nehmen-Fahrt-auf-11570921.html",
+      "title": "Berlin, Hamburg, München: Robotaxi-Pläne nehmen Fahrt auf",
+      "source": "heise",
+      "published_at": "2026-12-23",
+      "signal": "ops",
+      "in_daily": true,
+      "note": "汉堡交通部门称拟先批准每家运营商投放 100 辆 Robotaxi，Bolt 是 12 月中旬第二轮洽谈的 9 家企业之一；Bolt 未公布汉堡计划，车辆与 L4 技术提供方均未说明，尚无获批",
+      "first_seen": "2026-12-24"
     }
   ],
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-24",
+      "summary": "12月23日，汉堡交通部门称拟先批准每家运营商投放 100 辆 Robotaxi，Bolt 是 12 月中旬第二轮洽谈的 9 家企业之一；Bolt 未公布汉堡计划，车辆与 L4 技术提供方均未说明，尚无获批；判断未变——已收进日报（行业条目）",
+      "signal": "ops",
+      "url": "https://www.heise.de/hintergrund/Berlin-Hamburg-Muenchen-Robotaxi-Plaene-nehmen-Fahrt-auf-11570921.html",
+      "judgment_changed": false
+    }
+  ]
 }

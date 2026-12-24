@@ -295,6 +295,36 @@
       ],
       "recent": [
         {
+          "url": "https://m.huxiu.com/article/4916369.html",
+          "title": "美国上一次用出口管制保护高科技产业，发生了什么？",
+          "source": "m.huxiu.com",
+          "published_at": "2026-12-24",
+          "signal": "context",
+          "in_daily": false,
+          "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://www.caixin.com/2026-12-24/102518407.html",
+          "title": "两家在华日企因违反中国出口管制法被查处 合计被罚超5亿元",
+          "source": "财新 最新",
+          "published_at": "2026-12-24",
+          "signal": "context",
+          "in_daily": false,
+          "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://www.tmtpost.com/8251138.html",
+          "title": "Edge AI Daily 早报（12月24日）",
+          "source": "钛媒体 最新",
+          "published_at": "2026-12-24",
+          "signal": "context",
+          "in_daily": false,
+          "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+          "first_seen": "2026-12-24"
+        },
+        {
           "url": "https://www.tmtpost.com/8249992.html",
           "title": "Edge AI Daily 早报（12月23日）",
           "source": "钛媒体 最新",
@@ -303,6 +333,106 @@
           "in_daily": false,
           "note": "AI 芯片出口管制法案、实体清单的后续报道与解读，不涉车规智驾芯片，无新答案",
           "first_seen": "2026-12-23"
+        },
+        {
+          "url": "https://ee.ofweek.com/2026-12/ART-8420-2801-30717998.html",
+          "title": "331:0！美对华芯片封锁全面升级，特朗普无能为力",
+          "source": "ee.ofweek.com",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://cj.sina.com.cn/articles/view/7651844612/1c815e204020023r9t",
+          "title": "BIS新规背景下，大厂预算转向与国产AMHS的窗口期",
+          "source": "cj.sina.com.cn",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://www.thegatewaypundit.com/2026/12/democrats-push-impeachments-nvidia-spy-scandal-rule-closing/",
+          "title": "Democrats Push Impeachments Over Nvidia Spy Scandal, but the Rule Closing a China Chip Loophole Is Still Suspended",
+          "source": "thegatewaypundit.com",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://www.cls.cn/detail/2571059",
+          "title": "美股收盘：英伟达领衔芯片股反弹 道指重返5万点上方 Anthropic涨约11%",
+          "source": "cls.cn",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://mil.sohu.com/a/1118733229_120008039",
+          "title": "美国芯片出口管制，智驾芯片将逐款报审",
+          "source": "mil.sohu.com",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://www.bastillepost.com/global/article/6482355-eu-vows-to-defend-its-interests-as-u-s-congress-passes-chip-export-controls-law",
+          "title": "EU vows to defend its interests as U.S. Congress passes chip export controls law",
+          "source": "bastillepost.com",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+          "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+          "source": "reuters.com",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://www.caixin.com/2026-12-23/102518339.html",
+          "title": "日本跟进美国 拟监督芯片转运、收紧云算力和先进技术出口",
+          "source": "财新 最新",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://journalrecord.com/2026/12/23/china-rare-earth-export-restrictions-us-chip-controls/",
+          "title": "China weighs rare earth export ban in response to US chip restrictions",
+          "source": "journalrecord.com",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+          "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+          "source": "reuters.com",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
+          "first_seen": "2026-12-24"
         },
         {
           "url": "https://www.baidu.com/s?wd=%22%E7%BE%8E%E8%82%A1%E5%89%8D%E7%9E%BB%7C%20%E7%BE%8E%E8%82%A1%E8%BF%8E%E5%9C%A3%E8%AF%9E%E8%A1%8C%E6%83%85%E5%85%B3%E9%94%AE%E5%91%A8%20%E4%B8%89%E5%A4%A7%E6%9C%9F%E6%8C%87%E7%9B%98%E5%89%8D%E9%BD%90%E6%B6%A8%EF%BC%9BAnthropic%E7%BA%B3%E6%8C%87100%E9%A6%96%E7%A7%80%E9%81%87%E6%8A%B5%E5%88%B6%E6%BD%AE%EF%BC%8C%E7%9B%98%E5%89%8D%E8%B7%8C%E8%B6%852%25%EF%BC%9B%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%B0%83%E6%9F%A5%E6%89%A9%E5%A4%A7%EF%BC%8C%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E4%BB%8A%E6%99%9A%E9%97%AF%E5%85%B3%22",
@@ -463,136 +593,6 @@
           "in_daily": false,
           "note": "AI 芯片出口管制法案、实体清单的后续报道与解读，不涉车规智驾芯片，无新答案",
           "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://www.ktvu.com/video/fmc-xl7b9hkfyqvlf496",
-          "title": "Chip stocks fall after house passes bill tightening AI exports",
-          "source": "ktvu.com",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "AI 芯片出口管制法案、实体清单的后续报道与解读，不涉车规智驾芯片，无新答案",
-          "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947",
-          "title": "New export controls put global AI chip industry on edge, rattling markets",
-          "source": "nbcnews.com",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "AI 芯片出口管制法案、实体清单的后续报道与解读，不涉车规智驾芯片，无新答案",
-          "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://www.newslite.tv/2026/12/us-moves-closer-to-erecting-silicon.html",
-          "title": "US Moves Closer to Erecting a 'Silicon Curtain' as Congress Unanimously Passes Sweeping AI Chip Restrictions",
-          "source": "newslite.tv",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "AI 芯片出口管制法案、实体清单的后续报道与解读，不涉车规智驾芯片，无新答案",
-          "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://finance.yahoo.com/news/politics/articles/congress-passes-bill-tightens-chip-170000633.html",
-          "title": "Congress passes bill that tightens chip export controls",
-          "source": "finance.yahoo.com",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "AI 芯片出口管制法案、实体清单的后续报道与解读，不涉车规智驾芯片，无新答案",
-          "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://gizmodo.com/chip-export-control-bill-goes-to-trumps-desk-after-331-to-zero-vote-in-house-2000855095",
-          "title": "Chip Export Control Bill Goes to Trump’s Desk After 331-to-Zero Vote in House",
-          "source": "gizmodo.com",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "AI 芯片出口管制法案、实体清单的后续报道与解读，不涉车规智驾芯片，无新答案",
-          "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://www.fool.com/investing/2026/12/22/ai-chip-export-control-bills-sink-semiconductors-here-s-what-investors-should-do-next/",
-          "title": "AI Chip Export Control Bills Sink Semiconductors. Here's What Investors Should Do Next.",
-          "source": "fool.com",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "AI 芯片出口管制法案、实体清单的后续报道与解读，不涉车规智驾芯片，无新答案",
-          "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm",
-          "title": "Chip Export Bill Passed 331-0 Can Die Unsigned if Donald Trump Gets It After Tuesday",
-          "source": "Tech Times",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "AI 芯片出口管制法案、实体清单的后续报道与解读，不涉车规智驾芯片，无新答案",
-          "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://www.tmtpost.com/8247253.html",
-          "title": "Edge AI Daily 早报（12月21日）",
-          "source": "钛媒体 最新",
-          "published_at": "2026-12-21",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://www.baidu.com/s?wd=%22%E7%BE%8E%E5%8F%82%E9%99%A2%E9%80%9A%E8%BF%87%E6%96%B0%E4%B8%80%E8%BD%AE%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9C%80%E5%BC%BA%E8%8A%AF%E7%89%87%E7%A6%81%E5%94%AE%E4%B8%AD%E5%9B%BD%20%E5%85%89%E5%88%BB%E6%9C%BA%E7%BB%B4%E4%BF%AE%E4%B9%9F%E5%8F%97%E9%99%90%22",
-          "title": "美参院通过新一轮出口管制法案：英伟达最强芯片禁售中国 光刻机维修也受限 - 驱动之家",
-          "source": "驱动之家",
-          "published_at": "2026-12-21",
-          "signal": "context",
-          "in_daily": false,
-          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://www.google.com/search?q=%22U.S.%20BIS%20adds%2047%20entities%20to%20export%20list%20over%20AI%20chip%20diversion%22%20site%3Adatacenters.economictimes.indiatimes.com&hl=en",
-          "title": "U.S. BIS adds 47 entities to export list over AI chip diversion - ET Datacenters",
-          "source": "ET Datacenters",
-          "published_at": "2026-12-21",
-          "signal": "context",
-          "in_daily": false,
-          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://www.baidu.com/s?wd=%22%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E9%99%A2%E5%86%8D%E5%87%BA%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%8C%E6%96%B0%E8%83%BD%E6%BA%90%E8%BD%A6%E4%BC%9A%E4%B8%8D%E4%BC%9A%E8%A2%AB%E5%8D%A1%E8%84%96%E5%AD%90%EF%BC%9F%22",
-          "title": "美国参议院再出芯片管制法案，新能源车会不会被卡脖子？ - 新浪网",
-          "source": "新浪网",
-          "published_at": "2026-12-21",
-          "signal": "context",
-          "in_daily": false,
-          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://www.baidu.com/s?wd=%22Bitget%20UEX%20%E6%97%A5%E6%8A%A5%EF%BD%9C%E4%BB%A5%E5%A4%AA%E5%9D%8A%E7%8E%B0%E8%B4%A7ETF%E7%BB%93%E6%9D%9F%E8%BF%9E%E7%BB%AD11%E5%91%A8%E5%87%80%E6%B5%81%E5%87%BA%EF%BC%8C%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%882026%E5%B9%B412%E6%9C%8821%E6%97%A5%EF%BC%89%22",
-          "title": "Bitget UEX 日报｜以太坊现货ETF结束连续11周净流出，美国参议院通过芯片出口管制法案（2026年12月21日） - 深潮TechFlow",
-          "source": "深潮TechFlow",
-          "published_at": "2026-12-21",
-          "signal": "context",
-          "in_daily": false,
-          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://www.google.com/search?q=%22%E2%80%8BUS%20Senate%20Passes%20Three%20Bills%20to%20Tighten%20Chip%20Export%20Controls%20After%20Nvidia%20Row%22%20site%3Athe420.in&hl=en",
-          "title": "​US Senate Passes Three Bills to Tighten Chip Export Controls After Nvidia Row - The 420.in",
-          "source": "The 420.in",
-          "published_at": "2026-12-21",
-          "signal": "context",
-          "in_daily": false,
-          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
-          "first_seen": "2026-12-22"
         }
       ]
     },
@@ -837,6 +837,14 @@
       ],
       "timeline": [
         {
+          "date": "2026-12-23",
+          "event": "汉堡交通部门称拟先批准每家运营商投放 100 辆 Robotaxi，Bolt 是 12 月中旬第二轮洽谈的 9 家企业之一；Bolt 未公布汉堡计划，车辆与 L4 技术提供方均未说明，尚无获批",
+          "signal": "ops",
+          "source": "heise / 明镜",
+          "url": "https://www.heise.de/hintergrund/Berlin-Hamburg-Muenchen-Robotaxi-Plaene-nehmen-Fahrt-auf-11570921.html",
+          "verified": "media"
+        },
+        {
           "date": "2026-12-03",
           "event": "小马智行 (Pony.ai)、Málaga 市政府：已宣布；先做基础设施、测绘与运营区域验证，再在 DGT ES-AV 框架下带安全员测试，收费载客待审批",
           "signal": "partner",
@@ -937,6 +945,16 @@
           "note": "建档时已知",
           "signal": "context",
           "in_daily": false
+        },
+        {
+          "url": "https://www.heise.de/hintergrund/Berlin-Hamburg-Muenchen-Robotaxi-Plaene-nehmen-Fahrt-auf-11570921.html",
+          "title": "Berlin, Hamburg, München: Robotaxi-Pläne nehmen Fahrt auf",
+          "source": "heise",
+          "published_at": "2026-12-23",
+          "signal": "ops",
+          "in_daily": true,
+          "note": "汉堡交通部门称拟先批准每家运营商投放 100 辆 Robotaxi，Bolt 是 12 月中旬第二轮洽谈的 9 家企业之一；Bolt 未公布汉堡计划，车辆与 L4 技术提供方均未说明，尚无获批",
+          "first_seen": "2026-12-24"
         },
         {
           "url": "https://russpain.com/news/spain-s-autonomous-car-trials-need-shared-safety-evidence-134908/",
@@ -1206,6 +1224,14 @@
       ],
       "timeline": [
         {
+          "date": "2026-12-23",
+          "event": "Tesla 在奥斯汀向 Matt Holm 交付首辆个人版 Cybercab（$29,990，另加 $299/月），当天第二位买家也称已提车；车辆仅限 Robotaxi 运营区域内使用。同日得州登记新增 416 辆 Cybercab，累计 2,128 辆。NHTSA 合规审查仍无结论",
+          "signal": "deploy",
+          "source": "TechCrunch、EVXL；德州 DMV",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+          "verified": "media"
+        },
+        {
           "date": "2026-12-17",
           "event": "朗德罗克警方初步调查称 12-15 撞护栏的 Cybercab 为空车、因规避潜在碰撞而撞上，无人受伤；NHTSA 向 TechCrunch 表示已知悉并与 Tesla 联系，未开启正式调查；Tesla Robotaxi 停用奥斯汀地区 45 mph 以上道路",
           "signal": "incident",
@@ -1327,6 +1353,146 @@
         }
       ],
       "recent": [
+        {
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+          "title": "Tesla delivers its first Cybercab to a private customer",
+          "source": "TechCrunch",
+          "published_at": "2026-12-24",
+          "signal": "deploy",
+          "in_daily": true,
+          "note": "首辆个人版 Cybercab 交付（12-23 奥斯汀）；NHTSA 审查仍无结论",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://telset.id/news/tesla-kirim-cybercab-pertama-ke-pelanggan-investigasi-federal-lanjut",
+          "title": "Tesla Kirim Cybercab Pertama ke Pelanggan, Investigasi Federal Lanjut",
+          "source": "telset.id",
+          "published_at": "2026-12-24",
+          "signal": "deploy",
+          "in_daily": false,
+          "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfekrx6430553.shtml",
+          "title": "特斯拉首次向个人客户交付Cybercab 美国安全合规调查仍未结束",
+          "source": "finance.sina.com.cn",
+          "published_at": "2026-12-24",
+          "signal": "deploy",
+          "in_daily": false,
+          "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://finance.eastmoney.com/a/202612243962684756.html",
+          "title": "特斯拉首次向个人客户交付Cybercab 美国安全合规调查尚未结束",
+          "source": "finance.eastmoney.com",
+          "published_at": "2026-12-24",
+          "signal": "deploy",
+          "in_daily": false,
+          "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://www.newsbytesapp.com/news/auto/tesla-delivers-its-1st-fully-autonomous-cybercab-to-private-customer/tldr",
+          "title": "Tesla delivers its 1st fully autonomous Cybercab to private customer",
+          "source": "newsbytesapp.com",
+          "published_at": "2026-12-24",
+          "signal": "deploy",
+          "in_daily": false,
+          "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://aiweekly.co/alerts/tesla-delivers-first-cybercab-to-private-buyer-in-austin-as-nhtsa-probes-29990",
+          "title": "Tesla Delivers First Cybercab to Private Buyer in Austin as NHTSA Probes $29,990 Robotaxi",
+          "source": "aiweekly.co",
+          "published_at": "2026-12-24",
+          "signal": "deploy",
+          "in_daily": false,
+          "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://www.androguider.com/2026/12/tesla-delivers-first-cybercab-to.html",
+          "title": "Tesla Delivers First Cybercab to Private Customer Amid Federal Safety Investigation",
+          "source": "androguider.com",
+          "published_at": "2026-12-24",
+          "signal": "deploy",
+          "in_daily": false,
+          "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://www.tmtpost.com/nictation/8251145.html",
+          "title": "特斯拉首次向个人客户交付Cybercab",
+          "source": "tmtpost.com",
+          "published_at": "2026-12-24",
+          "signal": "deploy",
+          "in_daily": false,
+          "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://k.sina.com.cn/article_5993531560_1653e08a802001r7n0.html",
+          "title": "特斯拉首次向外部客户交付Cybercab：售价29990美元，无方向盘、踏板",
+          "source": "k.sina.com.cn",
+          "published_at": "2026-12-24",
+          "signal": "deploy",
+          "in_daily": false,
+          "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://www.caixin.com/2026-12-24/102518424.html",
+          "title": "T早报｜日本拟收紧先进技术出口；OpenAI叫停内部智能体实验；中国微短剧用户规模7.7亿",
+          "source": "财新 最新",
+          "published_at": "2026-12-24",
+          "signal": "deploy",
+          "in_daily": false,
+          "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://www.ativovirtual.com.br/avnews/artigos/cybercab-tesla-entrega-1-robotaxi-sem-volante",
+          "title": "Cybercab: Tesla entrega 1º robotáxi sem volante",
+          "source": "ativovirtual.com.br",
+          "published_at": "2026-12-23",
+          "signal": "deploy",
+          "in_daily": false,
+          "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://economictimes.indiatimes.com/world/business/teslas-first-private-cybercab-delivery-comes-amid-nhtsa-safety-probe-but-theres-a-catch-with-ownership/articleshow/136996007.cms",
+          "title": "Tesla’s first private Cybercab delivery comes amid NHTSA safety probe, but there’s a catch with ownership",
+          "source": "economictimes.indiatimes.com",
+          "published_at": "2026-12-23",
+          "signal": "deploy",
+          "in_daily": false,
+          "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://www.msn.cn/zh-cn/autos/%E9%80%9A%E7%94%A8/%E7%89%B9%E6%96%AF%E6%8B%89cybercab%E8%BF%8E%E6%9D%A5%E9%A6%96%E4%BD%8D%E7%A7%81%E4%BA%BA%E8%BD%A6%E4%B8%BB-%E7%BE%8E%E7%9B%91%E7%AE%A1%E8%B0%83%E6%9F%A5%E5%B0%9A%E6%97%A0%E7%BB%93%E8%AE%BA/ar-AA2ke21n",
+          "title": "特斯拉Cybercab迎来首位私人车主 美监管调查尚无结论",
+          "source": "msn.cn",
+          "published_at": "2026-12-23",
+          "signal": "deploy",
+          "in_daily": false,
+          "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://news.skykiwi.com/world/gj/zh/2026-12-24/557472.shtml",
+          "title": "特斯拉向首位私人客户交付Cybercab无人驾驶车 售价29990美元",
+          "source": "news.skykiwi.com",
+          "published_at": "2026-12-23",
+          "signal": "deploy",
+          "in_daily": false,
+          "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
+          "first_seen": "2026-12-24"
+        },
         {
           "url": "https://news.qq.com/rain/a/20261220A0A00X00",
           "title": "特斯拉申请加州无人驾驶测试许可，但落地收费Robotaxi仍隔着多道关",
@@ -1479,51 +1645,6 @@
           "in_daily": false,
           "note": "迈阿密 Cybercab 上线（12-10）的中文转载，12/11 日报已收录 CBS Miami 主来源；无监管新进展",
           "first_seen": "2026-12-12"
-        },
-        {
-          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcuspf4856001.shtml",
-          "title": "特斯拉Robotaxi服务落地迈阿密 Cybercab一口价5美元",
-          "published_at": "2026-12-11",
-          "signal": "deploy",
-          "in_daily": false,
-          "note": "迈阿密 Cybercab 上线（12-10）的中文转载，12/11 日报已收录 CBS Miami 主来源；无监管新进展",
-          "first_seen": "2026-12-12"
-        },
-        {
-          "url": "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/",
-          "title": "Tesla launches driverless Cybercab rides in Miami, marking its first expansion outside Texas",
-          "published_at": "2026-12-10",
-          "first_seen": "2026-12-11",
-          "signal": "deploy",
-          "in_daily": true,
-          "note": "12月10日 11 AM ET 迈阿密公众载客，$5；FLHSMV 登记 Cybercab 215 辆（Sawyer Merritt 转述），两州 Robotaxi 合计 2,547 辆。12-10 更新已提迈阿密上线，不另发 update"
-        },
-        {
-          "url": "https://driveteslacanada.ca/news/nhtsa-driverless-vehicle-safety-rules-coming-soon/",
-          "title": "NHTSA Says New Safety Rules for Driverless Vehicles Are Coming Soon",
-          "published_at": "2026-12-03",
-          "first_seen": "2026-12-10",
-          "signal": "rule",
-          "in_daily": false,
-          "note": "12/04 日报未收；未提特别命令"
-        },
-        {
-          "url": "https://electrek.co/2026/11/16/tesla-cybercab-crashes-speed-problem/",
-          "title": "Tesla Cybercab has crashed 8 times, and the data shows a speed problem",
-          "published_at": "2026-11-16",
-          "first_seen": "2026-12-10",
-          "signal": "incident",
-          "in_daily": true,
-          "note": "建档时已知，11/17 日报已收"
-        },
-        {
-          "url": "https://electrek.co/2026/11/05/tesla-cybercab-nhtsa-sworn-answers-confidential/",
-          "title": "Tesla wants its sworn Cybercab answers to NHTSA kept entirely secret",
-          "published_at": "2026-11-05",
-          "first_seen": "2026-12-10",
-          "signal": "probe",
-          "in_daily": true,
-          "note": "建档时已知，11/06 日报已收"
         }
       ]
     },
@@ -1699,6 +1820,136 @@
       ],
       "recent": [
         {
+          "url": "https://x.com/Mike_the_Elder/status/2135774555616530460",
+          "title": "Re @Sublux8tor @niccruzpatane @Tesla @MattHolm3 Posting a lot about Cybercab/Robotaxi right now because it directly impacts me. When it launched in Ro",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-24",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/RoboRiderRobo/status/2135777643844755653",
+          "title": "Re @ana_analytics_ Maybe after the holidays. It was an unfortunate time to have both the Miami and Round Rock incident at this time of the year.",
+          "source": "X 搜索 · Robotaxi Round Rock",
+          "published_at": "2026-12-24",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/spiredthunder1/status/2135791951202885752",
+          "title": "Just tried to get a cybercab ride from round rock to south austin. Car showed up on time but wouldnt let me start the ride. Support team was fast and ",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-24",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/neuralloot/status/2135818509385085291",
+          "title": "Re How it works: Austin buyer Matt Holm tapped a button in his phone app on Dec 23 after signing delivery paperwork, and the gold two-seat Cybercab dr",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-24",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/hu15110711/status/2135822298640941489",
+          "title": "Re @beedoh30 @StockSavvyShay On December 15, 2026, an unoccupied Tesla Cybercab robotaxi crashed into a barrier/guardrail end cap on RM 620 in Round R",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-24",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/WorldlyReviewer/status/2135841692679045216",
+          "title": "Idk if it is the charge level but Matt’s Cybercab can’t make it to IKEA in round rock. But my robotaxi app lets me book a ride. This is interesting",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-24",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/Mike_the_Elder/status/2135845920596242783",
+          "title": "Re @nicopico5 I've been in a Cybercab doing 60+ on a frontage road in Round Rock as well. Not any more though. Thats the point. This has only happened",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-24",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/Mike_the_Elder/status/2135849429680701626",
+          "title": "Re @JustThink65 @DontStopTheFox Indeed. FSD is spectacular. It still needs help sometimes, but it is light years ahead of the earlier releases. V15 es",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-24",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/JustThink65/status/2135850662676295900",
+          "title": "Re @Mike_the_Elder @DontStopTheFox The police have reviewed the Tesla dashcam footage. No ticket was given. The Cybercab was not at fault and was avoi",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-24",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友称警方已看过视频、认定 Cybercab 无责；未见警方或媒体证实",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/BradMunchen/status/2135859177239244899",
+          "title": "Bro has no proof but chooses to adjudicate the Cybercab crash in Round Rock, Texas, last week. $TSLA fanboys will throw their mothers under the bus to",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-24",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/teslainvest_01/status/2135865623876186589",
+          "title": "A gold Cybercab pulls up outside Lustre Pearl East in East Austin with its butterfly door up and delivery mats still inside, then zooms out to show th",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-24",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/doghimself1/status/2135873025849360724",
+          "title": "Re @wholemars C: Federal regulators haven't accepted that it's street-legal. NHTSA is investigating and could issue recalls or require modifications. ",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-24",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/beedoh30/status/2135875594608865538",
+          "title": "Re @hu15110711 @StockSavvyShay Police findings: Round Rock Police Department (RRPD) said preliminary findings indicate the Cybercab took \"evasive acti",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-24",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
           "url": "https://x.com/D1RKJVNG3N/status/2135490507233169448",
           "title": "Re @therestofusYT @faznet 15. Dez. 2026: Ein Cybercab crashte in Round Rock in eine Leitplanke; Tesla setzte den Betrieb in Round Rock und Pflugervill",
           "source": "X 搜索 · Cybercab Round Rock",
@@ -1717,6 +1968,106 @@
           "in_daily": false,
           "note": "网友说法、转载与汇总，无官方新信息",
           "first_seen": "2026-12-23"
+        },
+        {
+          "url": "https://x.com/chandernavani/status/2135568701290369333",
+          "title": "Lightest volume in 52 weeks for Tesla. Tesla traded about 0.4 times a usual day after suspending robotaxi service in Round Rock, Texas following a Cyb",
+          "source": "X 搜索 · Robotaxi Round Rock",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/karnetas/status/2135604821755592715",
+          "title": "Re @latimes It’s already been testing in N CA. And no, after the crashes in the last couple days, like Round Rock, TX and halting robotaxi service th.",
+          "source": "X 搜索 · Robotaxi Round Rock",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/apostlejohn/status/2135711734736249190",
+          "title": "Re I'm looking forward to seeing the full report on the Round Rock incident I've been letting passengers know the Robotaxi service is back up in our a",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/WangNextDoor2/status/2135720326696759585",
+          "title": "Tesla App 已经加入 Cybercab 支持，Banish 功能也在其中：人下车后，车自己去找车位或回家，也可以绕圈等你。停车还细到车道、车库、街道、充电桩。 Round Rock...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/QuantAlphaXXX/status/2135720712824348746",
+          "title": "Tesla ($TSLA) restricted its Cybercab service in Round Rock, Texas, after an autonomous vehicle crashed into a barrier. The incident has raised fresh ",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/Mike_the_Elder/status/2135745475504488828",
+          "title": "Re @NevrEnoughX @MKBHD All he has to do is get a hotel in the Round Rock area 🤣 Too many 50mph roads to avoid. Honestly think its just a grudge mat...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/Mike_the_Elder/status/2135761907915145346",
+          "title": "Re When facts are counter to your own opinion it becomes about the person. Fact - Robotaxi routing is currently broken, those are real screen shots fr",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/polaronfinance/status/2135765079475863847",
+          "title": "Re @YahooFinance The pause came after an empty Cybercab hit a barrier in Round Rock, injuring no one. The vehicle, which lacks a brake pedal and side ",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/rondinausa/status/2135766218149666909",
+          "title": "Re @mendlowicz Vai dar certinho https://cbsaustin.com/news/local/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://x.com/Mike_the_Elder/status/2135767115952955793",
+          "title": "Re @RoboRiderRobo You say that but I've been one of those posting \"Wen Round Rock\" to Robotaxi ever since the Farzads showed up here. The launch up he",
+          "source": "X 搜索 · Robotaxi Round Rock",
+          "published_at": "2026-12-23",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-24"
         },
         {
           "url": "https://x.com/RobotaxiRadar/status/2135048133168009254",
@@ -1767,236 +2118,6 @@
           "in_daily": false,
           "note": "网友说法、转载与周报类汇总",
           "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://x.com/OverlyTrev/status/2135079244162367783",
-          "title": "Looks like Tesla is already starting to run around Round Rock area where the Cybercab accident happened. I was kinda giving my opinion a few days ago ...",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与周报类汇总",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://x.com/RobotaxiRadar/status/2135085647388160172",
-          "title": "Second report confirms Robotaxi service is back in Round Rock and North Austin 🥳✅ Routes still aren't optimal, but the service is back online 👍...",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "service",
-          "in_daily": true,
-          "note": "网友汇总服务恢复情况（主来源）",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://x.com/juzzzzzzzzzzy/status/2135088409983017064",
-          "title": "Tesla adding avoid-areas to Robotaxi right after Round Rock came back only in pieces. The map is becoming the safety feature. https://x.com/RobotaxiRa...",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与周报类汇总",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://x.com/Mike_the_Elder/status/2135088857687236619",
-          "title": "Following up on Robotaxi in Round Rock. Slight improvement. I can now get to my local Pinthouse again, but at some cost in both time and money. Instea...",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与周报类汇总",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://x.com/CalvinSellsATX/status/2135096096036962475",
-          "title": "Robotaxi is still blocked in Pflugerville TX , Round Rock and section of Hutto TX.",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与周报类汇总",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://x.com/oopsWaymo/status/2135101415169118229",
-          "title": "A second report says Tesla Robotaxi is back in Round Rock and North Austin.",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与周报类汇总",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://x.com/WangNextDoor2/status/2135127671189143762",
-          "title": "特斯拉Robotaxi落地这块最近进展很密集。奥兰多批了一块 8.8 万平方英尺的地做枢纽，亚利桑那 DMV 放行无驾驶员测试，圣安东尼奥正在申请停车和调度场地，瑞士和...",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与周报类汇总",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://x.com/nocontextmode25/status/2135141957530009708",
-          "title": "Spotted a Tesla Cybercab operating in the Round Rock area today. Safety driver was operating the vehicle. Filmed not too far from the incident locatio...",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与周报类汇总",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://x.com/RobotaxiRadar/status/2135159113097023498",
-          "title": "Cybercab with a test driver spotted testing in Round Rock, TX 👀🚕 🧪 Most likely doing further validation in the area ✅ Robotaxi service in Ro...",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与周报类汇总",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://x.com/teslainvest_01/status/2135165553459306798",
-          "title": "A gold Tesla Cybercab with a safety driver is spotted testing in Round Rock, Texas near RM 620 today, crossing in front of a Tesla on FSD before rolli...",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与周报类汇总",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://x.com/CybercabTrackr/status/2135197896790397231",
-          "title": "Cybercab today, Dec. 21 Rides: Austin, Dallas, Miami Miami: $5 flat (Tesla); 1+ hr waits at times, riders say Austin: 1,542 camera sightings Sun. (@Cy",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://x.com/warrenwhite123/status/2135218037787607201",
-          "title": "Re Page 5 of 8 ━━━━━━━━━━━━ 📈 $TSLA INVESTOR PAGE (2) ━━━━━━━━━━━━ Analyst watch, 𝕏 investor talk, SEC filings & Cyberca...",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://x.com/shinelight09/status/2135239785400635522",
-          "title": "I feel like cedar park destinations are not to bad compared to round rock. #tesla #cybercab",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://x.com/AngelZeusNunez/status/2135250028453077235",
-          "title": "Re @elonmusk @robotaxi when can round rock get Robi Taxi back? /: I was really enjoying no more Uber",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://x.com/CryptoTrix1/status/2135261555075973351",
-          "title": "12月15日Robotaxi事故后，Robotaxi开始避免所有限速45 mph及以上的道路 目前我查到的服务恢复情况：Round Rock和北Austin的本地街道服务已部分恢复 但路线仍然严...",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://x.com/hailgon/status/2135267365097259022",
-          "title": "Robotaxi's gate moved from permits to crash records. • EU TCMV clears Tesla TAD 22–0–1 (Dec 15) → EU-wide decision due mid-Jan, supervised only •...",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://x.com/DigitalAssetsUS/status/2135356820235436465",
-          "title": "RubyTaxi Daily - The Road to Autonomous Self Driving Transporting You into the Future™ Tuesday, December 22, 2026 Tesla Cybercabs push 100 cars ahead.",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://x.com/VIN_786/status/2134684418623045936",
-          "title": "$TSLA has partially restored Robotaxi rides in Round Rock, Texas, after pausing service following Tuesday's empty Cyberc",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-21",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://x.com/Mike_the_Elder/status/2134697135287193842",
-          "title": "Something else is going on with @robotaxi in Austin right now. They had the Cybercab accident in Round Rock that appeare",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-21",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://x.com/Juanilloky/status/2134702783161041293",
-          "title": "🚘 Tesla reactiva parcialmente su servicio Robotaxi en Round Rock, Texas, tras el accidente de un Cybercab. La recuperaci",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-21",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://x.com/mylifeonmystyle/status/2134702929298813145",
-          "title": "Round Rock部分Robotaxi服务恢复，Cybercab及Model Y均可预约！部分区域仍然受到运营限制。Round Rock警方预计下周公布进一步调查进展。NHTSA已向Tesla索取事故...",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-21",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://x.com/ThingXai/status/2134710426600649114",
-          "title": "Why Did a Cybercab Hit the Guardrail? A gold Tesla Cybercab hit a guardrail where RM 620 splits in Round Rock, Texas, on",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-21",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
-        },
-        {
-          "url": "https://x.com/Mike_the_Elder/status/2134747079507337635",
-          "title": "Re @JCChristopher Almost definitely the reaction to the Round Rock crash. Its really spooked them. Most of the destinati",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-21",
-          "signal": "context",
-          "in_daily": false,
-          "note": "转载与评论，无新答案",
-          "first_seen": "2026-12-21"
         }
       ]
     },
@@ -2304,6 +2425,26 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-24",
+      "summary": "12月23日，Tesla 在奥斯汀交付首辆个人版 Cybercab，当天第二位买家也称已提车；同日得州登记单日新增 416 辆，Cybercab 累计 2,128 辆；NHTSA 审查仍无结论，判断未变——已收进日报",
+      "signal": "deploy",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "judgment_changed": false,
+      "topic_id": "cybercab-nhtsa",
+      "topic_title": "Cybercab 合规与 NHTSA 审查",
+      "signal_label": "部署"
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "12月23日，汉堡交通部门称拟先批准每家运营商投放 100 辆 Robotaxi，Bolt 是 12 月中旬第二轮洽谈的 9 家企业之一；Bolt 未公布汉堡计划，车辆与 L4 技术提供方均未说明，尚无获批；判断未变——已收进日报（行业条目）",
+      "signal": "ops",
+      "url": "https://www.heise.de/hintergrund/Berlin-Hamburg-Muenchen-Robotaxi-Plaene-nehmen-Fahrt-auf-11570921.html",
+      "judgment_changed": false,
+      "topic_id": "bolt-av",
+      "topic_title": "Bolt 自动驾驶：L4 技术由谁提供",
+      "signal_label": "测试与运营"
+    },
     {
       "date": "2026-12-22",
       "summary": "12月21日，X 网友称朗德罗克与北奥斯汀 Robotaxi 服务恢复、路线仍不理想，另有网友称普夫卢格维尔与部分朗德罗克区域仍封锁；多名网友在事故路段 RM 620 附近目击带安全员的 Cybercab 测试车；Tesla、警方均无新表态（网友说法，未证实）——已收进日报（⭐）",

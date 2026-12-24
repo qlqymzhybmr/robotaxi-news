@@ -1567,6 +1567,21 @@
       "city": "Peninsula / South Bay CA",
       "site": "ktvu.com",
       "name": "KTVU FOX 2"
+    },
+    {
+      "city": "Berlin DE",
+      "site": "rbb24.de",
+      "name": "rbb24"
+    },
+    {
+      "city": "Berlin DE",
+      "site": "tagesspiegel.de",
+      "name": "Der Tagesspiegel"
+    },
+    {
+      "city": "Berlin DE",
+      "site": "berliner-zeitung.de",
+      "name": "Berliner Zeitung"
     }
   ],
   "Wayve": [
@@ -2030,6 +2045,27 @@
       "city": "Malaga ES",
       "site": "thelocal.es",
       "name": "The Local Spain"
+    },
+    {
+      "city": "Berlin DE",
+      "bing": "Robotaxi Berlin Verne",
+      "lang": "de",
+      "name": "Bing News：德语 Verne 柏林"
+    },
+    {
+      "city": "Berlin DE",
+      "site": "rbb24.de",
+      "name": "rbb24"
+    },
+    {
+      "city": "Berlin DE",
+      "site": "tagesspiegel.de",
+      "name": "Der Tagesspiegel"
+    },
+    {
+      "city": "Berlin DE",
+      "site": "berliner-zeitung.de",
+      "name": "Berliner Zeitung"
     }
   ],
   "Nuro": [
@@ -2138,6 +2174,27 @@
       "city": "Zagreb HR",
       "site": "total-croatia-news.com",
       "name": "Total Croatia News"
+    },
+    {
+      "city": "Berlin DE",
+      "bing": "Robotaxi Berlin Verne",
+      "lang": "de",
+      "name": "Bing News：德语 Verne 柏林"
+    },
+    {
+      "city": "Berlin DE",
+      "site": "rbb24.de",
+      "name": "rbb24"
+    },
+    {
+      "city": "Berlin DE",
+      "site": "tagesspiegel.de",
+      "name": "Der Tagesspiegel"
+    },
+    {
+      "city": "Berlin DE",
+      "site": "berliner-zeitung.de",
+      "name": "Berliner Zeitung"
     }
   ]
 }
