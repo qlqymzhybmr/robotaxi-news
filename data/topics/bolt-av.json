@@ -399,6 +399,14 @@
       "source": "heise / 明镜",
       "url": "https://www.heise.de/hintergrund/Berlin-Hamburg-Muenchen-Robotaxi-Plaene-nehmen-Fahrt-auf-11570921.html",
       "verified": "media"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "《金融时报》援引知情人士称，Bolt 考虑将自动驾驶业务分拆为独立公司并引入外部投资者，为 2035 年前部署超 10 万辆筹资；CEO Markus Villig 称尚无最终决定，也可能选择债务融资；IPO 准备已搁置。未说明拟分拆的是否为 Bolt AD Solutions、Lucid 合作是否转入新公司",
+      "signal": "people",
+      "source": "金融时报（经 eletric-vehicles.com、Dealroom 转述）",
+      "url": "https://eletric-vehicles.com/bolt/lucids-european-robotaxi-partner-bolt-weighs-spinning-off/",
+      "verified": "media"
     }
   ],
   "seen": [
@@ -587,6 +595,16 @@
       "in_daily": true,
       "note": "汉堡交通部门称拟先批准每家运营商投放 100 辆 Robotaxi，Bolt 是 12 月中旬第二轮洽谈的 9 家企业之一；Bolt 未公布汉堡计划，车辆与 L4 技术提供方均未说明，尚无获批",
       "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://eletric-vehicles.com/bolt/lucids-european-robotaxi-partner-bolt-weighs-spinning-off/",
+      "title": "Lucid's European Robotaxi Partner Bolt Weighs Spinning Off Self-Driving Unit",
+      "source": "eletric-vehicles.com（转述金融时报）",
+      "published_at": "2026-12-24",
+      "signal": "people",
+      "in_daily": true,
+      "note": "《金融时报》援引知情人士称，Bolt 考虑将自动驾驶业务分拆为独立公司并引入外部投资者，为 2035 年前部署超 10 万辆筹资；CEO Markus Villig 称尚无最终决定，也可能选择债务融资；IPO 准备已搁置。未说明拟分拆的是否为 Bolt AD Solutions、Lucid 合作是否转入新公司。辅助源：Dealroom 2026-12-24",
+      "first_seen": "2026-12-25"
     }
   ],
   "updates": [
@@ -595,6 +613,13 @@
       "summary": "12月23日，汉堡交通部门称拟先批准每家运营商投放 100 辆 Robotaxi，Bolt 是 12 月中旬第二轮洽谈的 9 家企业之一；Bolt 未公布汉堡计划，车辆与 L4 技术提供方均未说明，尚无获批；判断未变——已收进日报（行业条目）",
       "signal": "ops",
       "url": "https://www.heise.de/hintergrund/Berlin-Hamburg-Muenchen-Robotaxi-Plaene-nehmen-Fahrt-auf-11570921.html",
+      "judgment_changed": false
+    },
+    {
+      "date": "2026-12-25",
+      "summary": "12月24日，《金融时报》援引知情人士称 Bolt 考虑将自动驾驶业务分拆为独立公司、引入外部投资者，CEO Villig 称尚无最终决定；L4 技术提供方无变化，判断未变——已收进日报",
+      "signal": "people",
+      "url": "https://eletric-vehicles.com/bolt/lucids-european-robotaxi-partner-bolt-weighs-spinning-off/",
       "judgment_changed": false
     }
   ]

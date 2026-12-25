@@ -383,6 +383,14 @@
       "source": "财新 T早报（12-22 08:39）、虎嗅；WSJ 标题",
       "url": "https://www.caixin.com/2026-12-22/102517659.html",
       "verified": "media"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "特朗普称将签署《2026年出口管制现代化法案》（此前曾暗示可能否决），未给出签署日期；法案针对先进 AI 芯片（如英伟达 Blackwell、H200）对华出口，报道未提及车规智驾芯片",
+      "signal": "context",
+      "source": "CNN / ABC News",
+      "url": "https://www.cnn.com/2026/12/24/politics/trump-chip-bill",
+      "verified": "media"
     }
   ],
   "seen": [
@@ -2044,6 +2052,26 @@
       "in_daily": false,
       "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
       "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/24/politics/trump-chip-bill",
+      "title": "Trump says he'll sign bill restricting export of advanced chips",
+      "source": "CNN",
+      "published_at": "2026-12-24",
+      "signal": "context",
+      "in_daily": false,
+      "note": "特朗普称将签署《2026年出口管制现代化法案》（此前曾暗示可能否决），未给出签署日期；法案针对先进 AI 芯片（如英伟达 Blackwell、H200）对华出口，报道未提及车规智驾芯片。辅助源：ABC News、AP、Reuters 2026-12-24",
+      "first_seen": "2026-12-25"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20261224A0EX4300",
+      "title": "库存能撑4–6个月......BIS新规下国产智驾芯片的处境",
+      "source": "腾讯新闻 / 芯师爷",
+      "published_at": "2026-12-24",
+      "signal": "context",
+      "in_daily": false,
+      "note": "综述稿，内容均为已收录信息",
+      "first_seen": "2026-12-25"
     }
   ],
   "updates": [
@@ -2080,6 +2108,13 @@
       "summary": "12月21日，美众议院以 331-0 通过参议院版《出口管制现代化法案》，送交特朗普签署；针对先进 AI 芯片与制造设备，不涉车规智驾芯片；东方财富等「台积电、三星暂停部分车规芯片项目」为 12/08 旧闻重提；判断未变，仍为「正常申报能拿到，主要是时间问题」",
       "signal": "context",
       "url": "https://www.caixin.com/2026-12-22/102517659.html",
+      "judgment_changed": false
+    },
+    {
+      "date": "2026-12-25",
+      "summary": "12月24日，特朗普称将签署《2026年出口管制现代化法案》，签署日期未定；法案针对先进 AI 芯片，报道未提及车规智驾芯片；判断未变，仍为「正常申报能拿到，主要是时间问题」",
+      "signal": "context",
+      "url": "https://www.cnn.com/2026/12/24/politics/trump-chip-bill",
       "judgment_changed": false
     }
   ]
