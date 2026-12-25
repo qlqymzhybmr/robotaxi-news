@@ -146,6 +146,7 @@ let dailyData = [];
 let weeklyData = [];
 let selectionsData = {};
 let pendingSelections = {};
+let selectionsState = 'idle';   // idle | loading | ready | failed
 let selectedCompanies = new Set();
 let currentTab = 'daily';
 let weeklyView = 'classic';
@@ -175,7 +176,7 @@ async function init() {
   if (location.hash.startsWith('#weekly')) currentTab = 'weekly';
   else if (location.hash.startsWith('#selections')) currentTab = 'selections';
   else if (location.hash.startsWith('#topics')) currentTab = 'topics';
-  const [d, w, s, wo, aliases, tp, st] = await Promise.all([fetchJSON('data/daily.json'), fetchJSON('data/weekly.json'), fetchJSON('data/selections.json'), fetchJSON('data/weekly_overrides.json'), fetchJSON('data/company_aliases.json'), fetchJSON('data/topics.json'), fetchJSON('data/stocks.json')]);
+  const [d, w, wo, aliases, tp, st] = await Promise.all([fetchJSON('data/daily.json'), fetchJSON('data/weekly.json'), fetchJSON('data/weekly_overrides.json'), fetchJSON('data/company_aliases.json'), fetchJSON('data/topics.json'), fetchJSON('data/stocks.json')]);
   topicsData = (tp && Array.isArray(tp.topics)) ? tp.topics : [];
   topicUpdates = (tp && Array.isArray(tp.updates)) ? tp.updates : [];
   ((st && Array.isArray(st.days)) ? st.days : []).forEach((x) => { if (x && x.date) stockDays[x.date] = x; });
@@ -183,10 +184,8 @@ async function init() {
   companyAliases = (aliases && aliases.alias && typeof aliases.alias === 'object') ? aliases.alias : {};
   dailyData = Array.isArray(d) ? d : [];
   weeklyData = Array.isArray(w) ? w : [];
-  selectionsData = (s && typeof s === 'object' && !Array.isArray(s)) ? s : {};
   const woArr = Array.isArray(wo) ? wo : [];
   woArr.forEach((e) => { if (e && e.week_id) weeklyOverridesData[e.week_id] = e; });
-  pendingSelections = JSON.parse(JSON.stringify(selectionsData));
   buildDateFilter();
   buildCompanyFilter();
   buildWeekFilter();
@@ -1693,6 +1692,60 @@ function getDailyItemsInRange(from, to) {
   return result;
 }
 
+// 选稿一律直接读 GitHub 仓库，不读 Pages 上的 data/selections.json：Pages 每次保存后要
+// 重新部署约 1 分钟，且带 max-age=600 的浏览器缓存，保存后马上刷新会读到旧选稿
+// （2026-12-25：用户以为没存上，反复重选重存；旧选稿再保存还会覆盖掉新的）。
+async function fetchSelectionsFromGitHub() {
+  const token = localStorage.getItem('gh_pat') || '';
+  const url = `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/contents/${SELECTIONS_PATH}`;
+  const get = (auth) => fetch(url, { headers: { 'Accept': 'application/vnd.github+json', ...auth }, cache: 'no-store' });
+  let res = await get(token ? { 'Authorization': `Bearer ${token}` } : {});
+  if (res.status === 401 && token) res = await get({});   // PAT 失效不影响读取（公开仓库）
+  if (res.status === 404) return { sha: '', data: {} };
+  if (!res.ok) throw new Error(`GitHub API ${res.status}: ${await res.text()}`);
+  const fd = await res.json();
+  if (!fd.content) throw new Error('读不到 selections.json 的现有内容');
+  const data = JSON.parse(decodeURIComponent(escape(atob(fd.content.replace(/\n/g, '')))));
+  if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error('selections.json 格式异常');
+  return { sha: fd.sha || '', data };
+}
+
+async function loadSelections() {
+  if (selectionsState === 'loading') return;
+  selectionsState = 'loading';
+  try {
+    selectionsData = (await fetchSelectionsFromGitHub()).data;
+    pendingSelections = JSON.parse(JSON.stringify(selectionsData));
+    selectionsState = 'ready';
+  } catch (e) {
+    console.error('读取选稿失败', e);
+    selectionsState = 'failed';
+  }
+  if (currentTab === 'selections') renderSelections();
+}
+
+// 两份选稿之间勾上了哪些、取消了哪些
+function diffSelections(from, to) {
+  const a = new Set(Object.values(from).flat()), b = new Set(Object.values(to).flat());
+  return { added: [...b].filter((id) => !a.has(id)), removed: [...a].filter((id) => !b.has(id)) };
+}
+
+function applySelectionDiff(base, { added, removed }) {
+  const out = JSON.parse(JSON.stringify(base));
+  removed.forEach((id) => {
+    const date = id.slice(0, 10);
+    if (!out[date]) return;
+    out[date] = out[date].filter((x) => x !== id);
+    if (!out[date].length) delete out[date];
+  });
+  added.forEach((id) => {
+    const date = id.slice(0, 10);
+    if (!out[date]) out[date] = [];
+    if (!out[date].includes(id)) out[date].push(id);
+  });
+  return out;
+}
+
 function isItemSelected(itemId) {
   const date = itemId.slice(0, 10);
   return (pendingSelections[date] || []).includes(itemId);
@@ -1707,7 +1760,18 @@ function toggleItemSelection(itemId, checked) {
     pendingSelections[date] = pendingSelections[date].filter((id) => id !== itemId);
     if (pendingSelections[date].length === 0) delete pendingSelections[date];
   }
+  updateSelCounts();
   updateSelSaveBtn();
+}
+
+function updateSelCounts() {
+  const boxes = [...document.querySelectorAll('#selections-content input[data-sel-id]')];
+  const total = document.getElementById('sel-total');
+  if (total) total.textContent = boxes.filter((b) => b.checked).length;
+  document.querySelectorAll('#selections-content [data-sel-day]').forEach((el) => {
+    const own = boxes.filter((b) => b.dataset.selId.startsWith(el.dataset.selDay));
+    el.textContent = `${own.filter((b) => b.checked).length}/${own.length} 已选`;
+  });
 }
 
 function updateSelSaveBtn() {
@@ -1719,6 +1783,15 @@ function updateSelSaveBtn() {
 
 function renderSelections() {
   const container = document.getElementById('selections-content');
+  if (selectionsState === 'failed') {
+    container.innerHTML = emptyState('读取已保存的选稿失败，请检查网络后重试') + `<div class="text-center -mt-16"><button onclick="selectionsState='idle'; renderSelections()" class="px-3 py-1.5 text-sm bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition-colors">重试</button></div>`;
+    return;
+  }
+  if (selectionsState !== 'ready') {
+    container.innerHTML = emptyState('正在读取已保存的选稿…');
+    loadSelections();
+    return;
+  }
   const { from, to } = getSelDateRange();
   if (!from || !to) { container.innerHTML = emptyState('请选择日期范围'); return; }
 
@@ -1742,7 +1815,7 @@ function renderSelections() {
       const stars = '★'.repeat(Math.max(0, Number(item.rating||0))) + '☆'.repeat(Math.max(0, 3-Number(item.rating||0)));
       const ratingColor = (item.rating||0) >= 3 ? 'text-orange-500' : (item.rating||0) >= 2 ? 'text-yellow-500' : 'text-gray-400';
       return `<label class="flex items-start gap-3 p-3 rounded-lg border border-gray-100 bg-white hover:bg-blue-50 cursor-pointer transition-colors group">
-        <input type="checkbox" class="mt-1 w-4 h-4 rounded accent-blue-500 shrink-0" ${checked} onchange="toggleItemSelection('${escAttr(item.id)}', this.checked)">
+        <input type="checkbox" class="mt-1 w-4 h-4 rounded accent-blue-500 shrink-0" ${checked} data-sel-id="${escAttr(item.id)}" onchange="toggleItemSelection('${escAttr(item.id)}', this.checked)">
         <div class="flex-1 min-w-0">
           <div class="flex flex-wrap gap-1.5 mb-1">
             <span class="text-xs px-1.5 py-0.5 rounded bg-blue-50 text-blue-700">${escHtml(item.sub_group||'')}</span>
@@ -1757,7 +1830,7 @@ function renderSelections() {
     return `<section class="mb-6">
       <h3 class="text-sm font-semibold text-gray-600 mb-2 flex items-center gap-2">
         <span>${formatDate(date)}</span>
-        <span class="text-xs font-normal text-gray-400">${daySel}/${dayItems.length} 已选</span>
+        <span class="text-xs font-normal text-gray-400" data-sel-day="${escAttr(date)}">${daySel}/${dayItems.length} 已选</span>
       </h3>
       <div class="space-y-2">${rows}</div>
     </section>`;
@@ -1789,7 +1862,7 @@ function renderSelections() {
 
   container.innerHTML = `
     <div class="bg-white rounded-xl border border-gray-100 p-4 mb-4 flex flex-wrap items-center justify-between gap-3">
-      <div class="text-sm text-gray-600">已选 <span class="font-semibold text-gray-900">${totalSel}</span> / ${items.length} 条</div>
+      <div class="text-sm text-gray-600">已选 <span id="sel-total" class="font-semibold text-gray-900">${totalSel}</span> / ${items.length} 条</div>
       <button id="sel-save-btn" class="px-4 py-1.5 text-sm bg-green-500 text-white rounded-lg hover:bg-green-600 transition-colors font-medium" onclick="saveSelections()">保存选稿到 GitHub</button>
     </div>
     ${patBlock}
@@ -1861,25 +1934,29 @@ async function saveSelections() {
     const apiBase = `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/contents/${SELECTIONS_PATH}`;
     const headers = { 'Authorization': `Bearer ${token}`, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json' };
 
-    // Get current file SHA
-    let sha = '';
-    const getRes = await fetch(apiBase, { headers, cache: 'no-store' });  // 不走浏览器缓存：缓存的 200 会掩盖 token 失效，也会拿到过期的 sha
-    if (getRes.ok) { const fd = await getRes.json(); sha = fd.sha || ''; }
-    else if (getRes.status !== 404) throw new Error(`GitHub API ${getRes.status}: ${await getRes.text()}`);
+    // 只把本次的勾选改动合并到 GitHub 最新版本上，不整份覆盖；读不到现有内容就抛错，绝不写入
+    const snapshot = JSON.parse(JSON.stringify(pendingSelections));
+    const latest = await fetchSelectionsFromGitHub();
+    const merged = applySelectionDiff(latest.data, diffSelections(selectionsData, snapshot));
+    const change = diffSelections(latest.data, merged);
+    const changed = change.added.length + change.removed.length > 0;
 
-    const content = JSON.stringify(pendingSelections, null, 2) + '\n';
-    const encoded = btoa(unescape(encodeURIComponent(content)));
-    const body = { message: 'update selections', content: encoded };
-    if (sha) body.sha = sha;
+    if (changed) {   // 没有改动就不提交：空提交会打断正在进行的 Pages 部署
+      const content = JSON.stringify(merged, null, 2) + '\n';
+      const body = { message: 'update selections', content: btoa(unescape(encodeURIComponent(content))) };
+      if (latest.sha) body.sha = latest.sha;
+      const putRes = await fetch(apiBase, { method: 'PUT', headers, body: JSON.stringify(body) });
+      if (!putRes.ok) throw new Error(`GitHub API PUT ${putRes.status}: ${await putRes.text()}`);
+    }
 
-    const putRes = await fetch(apiBase, { method: 'PUT', headers, body: JSON.stringify(body) });
-    if (!putRes.ok) throw new Error(`GitHub API PUT ${putRes.status}: ${await putRes.text()}`);
-
-    selectionsData = JSON.parse(JSON.stringify(pendingSelections));
-    showSelStatus('success', '✓ 选稿已保存到 GitHub（运行 git pull 后可在本地使用）');
+    const during = diffSelections(snapshot, pendingSelections);   // 保存期间又点的勾选，保留为未保存
+    selectionsData = merged;
+    pendingSelections = applySelectionDiff(merged, during);
+    if (currentTab === 'selections') renderSelections();
+    showSelStatus('success', changed ? '✓ 选稿已保存到 GitHub' : '✓ 没有新的改动，GitHub 上已经是最新选稿');
   } catch (err) {
-    showSelStatus('error', '保存失败：' + err.message + patErrorHint(err.message));
     openPatEditorIf401(err.message);
+    showSelStatus('error', '保存失败：' + err.message + patErrorHint(err.message));
   } finally {
     if (btn) { btn.disabled = false; btn.textContent = '保存选稿到 GitHub'; }
     updateSelSaveBtn();
