@@ -303,6 +303,36 @@
       ],
       "recent": [
         {
+          "url": "https://ee.ofweek.com/2026-12/ART-12003-2801-30718529.html",
+          "title": "自研智驾芯片绕不开美国BIS, 拿到裁定还得重排交付时间",
+          "source": "OFweek",
+          "published_at": "2026-12-25",
+          "signal": "context",
+          "in_daily": false,
+          "note": "综述稿，蔚来/理想/小鹏/地平线进展均为已收录信息",
+          "first_seen": "2026-12-26"
+        },
+        {
+          "url": "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs",
+          "title": "Trump Will Sign AI Chip Export Law as China Truce Extension Leaves Curbs Outside Deal",
+          "source": "Tech Times",
+          "published_at": "2026-12-25",
+          "signal": "context",
+          "in_daily": false,
+          "note": "转述稿：中美休战延长不含出口管制；法案签署表态已收录，不涉车规智驾芯片",
+          "first_seen": "2026-12-26"
+        },
+        {
+          "url": "https://news.sina.cn/bignews/insight/2026-12-25/detail-inkfirci6502627.d.html?vt=4",
+          "title": "二手GPU堆满仓库、抵押债券承压、车企抢订N3A车规芯片",
+          "source": "新浪",
+          "published_at": "2026-12-25",
+          "signal": "context",
+          "in_daily": false,
+          "note": "AI 生成稿，自述 N3A 抢订无公开型号和订单细节，不采信",
+          "first_seen": "2026-12-26"
+        },
+        {
           "url": "https://m.huxiu.com/article/4916369.html",
           "title": "美国上一次用出口管制保护高科技产业，发生了什么？",
           "source": "m.huxiu.com",
@@ -571,36 +601,6 @@
           "in_daily": false,
           "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
           "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://www.36kr.com/newsflashes/4122673925738753",
-          "title": "华泰证券电子板块2027年度展望：AI技术创新潮起，国产自主可控加速",
-          "source": "36氪 快讯",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://ctol.digital/news/us-chip-export-controls-s6088-semiconductor-stocks-china-retaliation/",
-          "title": "Congress passes US chip export controls and China warns of retaliation",
-          "source": "ctol.digital",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "AI 芯片出口管制法案、实体清单的后续报道与解读，不涉车规智驾芯片，无新答案",
-          "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://www.tradingkey.com/news/market-movers/262358301-market-movers-ter-20261222",
-          "title": "Teradyne Inc Stock (TER) Moved Down by 8.70% on Dec 22: Key Drivers Unveiled",
-          "source": "tradingkey.com",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "AI 芯片出口管制法案、实体清单的后续报道与解读，不涉车规智驾芯片，无新答案",
-          "first_seen": "2026-12-23"
         }
       ]
     },
@@ -1380,6 +1380,16 @@
       ],
       "recent": [
         {
+          "url": "https://www.autojournal.fr/actu/tesla-cybercab-premiere-livraison-enquete-conformite-435591.html",
+          "title": "Tesla livre sa première voiture sans volant ni pédales à un particulier",
+          "source": "autojournal.fr",
+          "published_at": "2026-12-25",
+          "signal": "context",
+          "in_daily": false,
+          "note": "首辆个人版交付的转载，按标题判断，NHTSA 审查无新进展",
+          "first_seen": "2026-12-26"
+        },
+        {
           "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
           "title": "Tesla delivers its first Cybercab to a private customer",
           "source": "TechCrunch",
@@ -1662,15 +1672,6 @@
           "in_daily": false,
           "note": "迈阿密 $5 Cybercab 上线转载稿，称联邦审计（AQ26002）仍未结案；无新的监管动作，不改变判断",
           "first_seen": "2026-12-13"
-        },
-        {
-          "url": "https://www.digitaltoday.co.kr/cn/view/138209/tesla-cybercab-begins-paid-service-in-miami-with-5-flat-fare",
-          "title": "Tesla Cybercab落地迈阿密付费运营 首日统一收费5美元",
-          "published_at": "2026-12-11",
-          "signal": "deploy",
-          "in_daily": false,
-          "note": "迈阿密 Cybercab 上线（12-10）的中文转载，12/11 日报已收录 CBS Miami 主来源；无监管新进展",
-          "first_seen": "2026-12-12"
         }
       ]
     },

@@ -2072,6 +2072,36 @@
       "in_daily": false,
       "note": "综述稿，内容均为已收录信息",
       "first_seen": "2026-12-25"
+    },
+    {
+      "url": "https://ee.ofweek.com/2026-12/ART-12003-2801-30718529.html",
+      "title": "自研智驾芯片绕不开美国BIS, 拿到裁定还得重排交付时间",
+      "source": "OFweek",
+      "published_at": "2026-12-25",
+      "signal": "context",
+      "in_daily": false,
+      "note": "综述稿，蔚来/理想/小鹏/地平线进展均为已收录信息",
+      "first_seen": "2026-12-26"
+    },
+    {
+      "url": "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs",
+      "title": "Trump Will Sign AI Chip Export Law as China Truce Extension Leaves Curbs Outside Deal",
+      "source": "Tech Times",
+      "published_at": "2026-12-25",
+      "signal": "context",
+      "in_daily": false,
+      "note": "转述稿：中美休战延长不含出口管制；法案签署表态已收录，不涉车规智驾芯片",
+      "first_seen": "2026-12-26"
+    },
+    {
+      "url": "https://news.sina.cn/bignews/insight/2026-12-25/detail-inkfirci6502627.d.html?vt=4",
+      "title": "二手GPU堆满仓库、抵押债券承压、车企抢订N3A车规芯片",
+      "source": "新浪",
+      "published_at": "2026-12-25",
+      "signal": "context",
+      "in_daily": false,
+      "note": "AI 生成稿，自述 N3A 抢订无公开型号和订单细节，不采信",
+      "first_seen": "2026-12-26"
     }
   ],
   "updates": [

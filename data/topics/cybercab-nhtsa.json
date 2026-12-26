@@ -689,6 +689,16 @@
       "in_daily": false,
       "note": "首辆个人版 Cybercab 交付的同事件报道或转载，无 NHTSA 新动作",
       "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://www.autojournal.fr/actu/tesla-cybercab-premiere-livraison-enquete-conformite-435591.html",
+      "title": "Tesla livre sa première voiture sans volant ni pédales à un particulier",
+      "source": "autojournal.fr",
+      "published_at": "2026-12-25",
+      "signal": "context",
+      "in_daily": false,
+      "note": "首辆个人版交付的转载，按标题判断，NHTSA 审查无新进展",
+      "first_seen": "2026-12-26"
     }
   ]
 }
