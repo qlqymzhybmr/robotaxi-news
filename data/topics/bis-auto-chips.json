@@ -2102,6 +2102,26 @@
       "in_daily": false,
       "note": "AI 生成稿，自述 N3A 抢订无公开型号和订单细节，不采信",
       "first_seen": "2026-12-26"
+    },
+    {
+      "url": "https://news.ifeng.com/c/8zAU9Z7A7PW",
+      "title": "新的芯片法案到底卡住了中国什么",
+      "source": "news.ifeng.com",
+      "published_at": "2026-12-26",
+      "signal": "context",
+      "in_daily": false,
+      "note": "芯片法案解读稿，截至 12-26 白宫尚未签署；称车规芯片不受影响，无新事实",
+      "first_seen": "2026-12-27"
+    },
+    {
+      "url": "https://www.bastillepost.com/global/article/6487183-us-chip-bill-leaves-china-two-options-retaliate-and-build-its-own",
+      "title": "US Chip Bill Leaves China Two Options: Retaliate and Build Its Own",
+      "source": "bastillepost.com",
+      "published_at": "2026-12-26",
+      "signal": "context",
+      "in_daily": false,
+      "note": "芯片法案评论稿，按标题判断，未读原文",
+      "first_seen": "2026-12-27"
     }
   ],
   "updates": [

@@ -303,6 +303,26 @@
       ],
       "recent": [
         {
+          "url": "https://news.ifeng.com/c/8zAU9Z7A7PW",
+          "title": "新的芯片法案到底卡住了中国什么",
+          "source": "news.ifeng.com",
+          "published_at": "2026-12-26",
+          "signal": "context",
+          "in_daily": false,
+          "note": "芯片法案解读稿，截至 12-26 白宫尚未签署；称车规芯片不受影响，无新事实",
+          "first_seen": "2026-12-27"
+        },
+        {
+          "url": "https://www.bastillepost.com/global/article/6487183-us-chip-bill-leaves-china-two-options-retaliate-and-build-its-own",
+          "title": "US Chip Bill Leaves China Two Options: Retaliate and Build Its Own",
+          "source": "bastillepost.com",
+          "published_at": "2026-12-26",
+          "signal": "context",
+          "in_daily": false,
+          "note": "芯片法案评论稿，按标题判断，未读原文",
+          "first_seen": "2026-12-27"
+        },
+        {
           "url": "https://ee.ofweek.com/2026-12/ART-12003-2801-30718529.html",
           "title": "自研智驾芯片绕不开美国BIS, 拿到裁定还得重排交付时间",
           "source": "OFweek",
@@ -576,26 +596,6 @@
           "url": "https://www.baidu.com/s?wd=%22%E5%AF%8C%E9%80%94%E6%97%A9%E6%8A%A5%7C%20%E7%BE%8E%E4%BC%97%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%9B%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%89%BF%E8%AF%BA%E5%8A%A0%E5%BC%BA%E7%9B%91%E7%AE%A1%E5%B9%B6%E4%BF%9D%E6%8C%81AI%E9%A2%86%E5%85%88%EF%BC%9BAnthropic%E5%8F%91%E5%B8%83Claude%205.6%E7%B3%BB%E5%88%97%E6%A8%A1%E5%9E%8B%EF%BC%8COpenAI%E6%8E%A8%E5%87%BAVoyager%E8%AE%A1%E5%88%92%22",
           "title": "富途早报| 美众议院通过芯片出口管制法案；英伟达承诺加强监管并保持AI领先；Anthropic发布Claude 5.6系列模型，OpenAI推出Voyager计划 - 富途牛牛",
           "source": "富途牛牛",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "AI 芯片管制转载、评论或旧闻重提，无新答案",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://www.caixin.com/2026-12-22/102517659.html",
-          "title": "T早报｜美国众议院通过AI芯片出口管制法案；Anthropic发布两款新模型；DeepSeek拟首次向普通用户收费",
-          "source": "财新 最新",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "众议院通过芯片出口管制法案（主来源）",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://www.baidu.com/s?wd=%22%E5%8D%8E%E7%9B%9B%E6%97%A9%E6%8A%A5%EF%BD%9C%E7%BE%8E%E4%BC%97%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E5%85%88%E8%BF%9B%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%EF%BC%81%E9%BB%84%E4%BB%81%E5%8B%8B%E6%89%BF%E8%AF%BA%E5%8A%A0%E5%BC%BA%E7%9B%91%E7%AE%A1%E5%B9%B6%E4%BF%9D%E6%8C%81AI%E9%A2%86%E5%85%88%EF%BC%8C%E5%8D%B4%E9%81%AD%E5%A4%A7%E7%A9%BA%E5%A4%B4%E5%8F%8D%E6%89%8B%E6%B8%85%E4%BB%93%E5%A4%B4%E5%AF%B8%EF%BC%9BAnthropic%E6%96%B0%E6%A8%A1%E5%9E%8B%E8%A1%A8%E7%8E%B0%E2%80%9C%E5%BC%BA%E5%8A%B2%E2%80%9D%20%E6%B8%AF%E7%BE%8E%E8%82%A1%E8%B5%84%E8%AE%AF%22",
-          "title": "华盛早报｜美众议院通过先进芯片管制法案！黄仁勋承诺加强监管并保持AI领先，却遭大空头反手清仓头寸；Anthropic新模型表现“强劲” 港美股资讯 - www.hstong.com",
-          "source": "www.hstong.com",
           "published_at": "2026-12-22",
           "signal": "context",
           "in_daily": false,
@@ -1847,6 +1847,96 @@
       ],
       "recent": [
         {
+          "url": "https://x.com/tnertz/status/2136871482307281244",
+          "title": "Re Waymo can’t scale quickly so they focus on the biggest cities. Tesla’s robotaxi have initial boots on the group for robotaxi in Detroit and Grand...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-27",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-27"
+        },
+        {
+          "url": "https://x.com/_Super_Schizo_/status/2136935683809796374",
+          "title": "Re OPA™ MEINT Das Video oben zeigt ein goldenes Tesla-Robotaxi in Austin, das auf einen Abschleppwagen gezogen wird und dabei stark zur Seite kippt. ...",
+          "source": "X 搜索 · Robotaxi Round Rock",
+          "published_at": "2026-12-27",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友转述奥斯汀金色 Robotaxi 被拖走视频，时间与原因不明，与朗德罗克事故无已证实关联",
+          "first_seen": "2026-12-27"
+        },
+        {
+          "url": "https://x.com/levihmoore/status/2136965059414798584",
+          "title": "🚨 BREAKING: I just took my first @robotaxi ride in Round Rock, TX. See the GIF below for my reaction along the way. (Also, I forgot to take a video...",
+          "source": "X 搜索 · Robotaxi Round Rock",
+          "published_at": "2026-12-27",
+          "signal": "service",
+          "in_daily": false,
+          "note": "网友称首次在朗德罗克乘坐 Robotaxi；个人说法，与 12-20 部分恢复的情况一致，不改状态表",
+          "first_seen": "2026-12-27"
+        },
+        {
+          "url": "https://x.com/warrenwhite123/status/2136671384264982672",
+          "title": "Re Page 5 of 8 ━━━━━━━━━━━━ 📈 $TSLA INVESTOR PAGE (2) ━━━━━━━━━━━━ Analyst watch, Q4 deliveries, 𝕏 talk, SEC, Cybercab &...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-26",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-27"
+        },
+        {
+          "url": "https://x.com/illiquidcapital/status/2136821263066890711",
+          "title": "Re @cunha_tristan @bzogrammer to answer you directly, Tesla would be better in a year if they add LiDAR. the Round Rock Cybercab crash is clearly an i...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-26",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-27"
+        },
+        {
+          "url": "https://x.com/Rinzler_EMC/status/2136821561000694261",
+          "title": "Tesla’s Cybercab fleet in Austin has grown to about half of Waymo’s size in 90 days, and the coverage is 690 square miles, including Round Rock and ...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-26",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-27"
+        },
+        {
+          "url": "https://x.com/TheTeslaBull/status/2136827007358968211",
+          "title": "WAYMO AUSTIN IS GETTING CRUSHED BY ROBOTAXI 151.3 vs 690.1 Waymo's Austin robotaxi area is 151.3 sq mi. Tesla's hit 690.1 sq mi on Dec 2, reaching Rou...",
+          "source": "X 搜索 · Robotaxi Round Rock",
+          "published_at": "2026-12-26",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-27"
+        },
+        {
+          "url": "https://x.com/wanojer/status/2136835008551895090",
+          "title": "Tesla's Austin Robotaxi zone is now 4.6x larger than Waymo's, turning the city into the largest driverless service area in the U.S. - Expanding 56% fr...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-26",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-27"
+        },
+        {
+          "url": "https://x.com/jlambert/status/2136849189128606170",
+          "title": "Re Tesla started taking riders in Austin on June 22, 2025, and opened its pedal-free, steering-wheel-free Cybercab to public riders there on September...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-26",
+          "signal": "context",
+          "in_daily": false,
+          "note": "网友说法、转载与汇总，无官方新信息",
+          "first_seen": "2026-12-27"
+        },
+        {
           "url": "https://x.com/Mike_the_Elder/status/2135774555616530460",
           "title": "Re @Sublux8tor @niccruzpatane @Tesla @MattHolm3 Posting a lot about Cybercab/Robotaxi right now because it directly impacts me. When it launched in Ro",
           "source": "X 搜索 · Cybercab Round Rock",
@@ -2055,96 +2145,6 @@
           "in_daily": false,
           "note": "网友说法、转载与汇总，无官方新信息",
           "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/Mike_the_Elder/status/2135761907915145346",
-          "title": "Re When facts are counter to your own opinion it becomes about the person. Fact - Robotaxi routing is currently broken, those are real screen shots fr",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-23",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/polaronfinance/status/2135765079475863847",
-          "title": "Re @YahooFinance The pause came after an empty Cybercab hit a barrier in Round Rock, injuring no one. The vehicle, which lacks a brake pedal and side ",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-23",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/rondinausa/status/2135766218149666909",
-          "title": "Re @mendlowicz Vai dar certinho https://cbsaustin.com/news/local/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-23",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/Mike_the_Elder/status/2135767115952955793",
-          "title": "Re @RoboRiderRobo You say that but I've been one of those posting \"Wen Round Rock\" to Robotaxi ever since the Farzads showed up here. The launch up he",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-23",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/RobotaxiRadar/status/2135048133168009254",
-          "title": "Re @apostlejohn Hey John! Are you able to get rides into downtown Austin and back, or is it still difficult to get from downtown to Round Rock? Thanks...",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与周报类汇总",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://x.com/oder_wat/status/2135053306070204790",
-          "title": "⚠️⚠️⚠️ Podcast Folge 83 - Tesla News in unter 5 Minuten vom 21.12.2026 von Et Frei alias OderWat Spotify Link: https://open.spotify.com/episode/...",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与周报类汇总",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://x.com/RobotaxiRadar/status/2135054477715439812",
-          "title": "UPDATE: Robotaxi may be back up and running in Round Rock, TX 👀 📍@apostlejohn reports rides are working again in Round Rock, part of the Austin ...",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与周报类汇总",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://x.com/RobotaxiRadar/status/2135075361561948569",
-          "title": "Re @SSilwanis24 👇🏻Here’s what we know so far. With the recent Round Rock incident, it’s unclear if the timeline has changed on Tesla’s part, ...",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与周报类汇总",
-          "first_seen": "2026-12-22"
-        },
-        {
-          "url": "https://x.com/holanewsatx/status/2135076567969566893",
-          "title": "🚘 ROBOTAXI | Un Tesla Cybercab sin conductor ni pasajeros chocó contra una barrera en Round Rock, Texas. No se reportaron heridos. Las autoridades...",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-22",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与周报类汇总",
-          "first_seen": "2026-12-22"
         }
       ]
     },
