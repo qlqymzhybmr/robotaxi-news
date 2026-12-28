@@ -1,5 +1,274 @@
 [
   {
+    "week_id": "2026-W52",
+    "date_range": "1222-1228",
+    "title": "（W52）无人驾驶行业1222-1228重要新闻",
+    "generated_at": "2026-12-28T11:49:19+08:00",
+    "sections": [
+      {
+        "name": "国外",
+        "entries": [
+          {
+            "company": "Tesla",
+            "company_slug": "tesla",
+            "headline_html": "<b>Tesla：首批个人版Cybercab在奥斯汀交付；个人版Cybercab可空车自行前往充电；FSD（监督版）在德国、瑞士获批并推送；迈阿密Cybercab不再按5美元统一收费；网友报告两起Robotaxi运营异常；FSD v15.2在铁路道口停留超过9分钟；多个未开放地区目击Cybercab</b>",
+            "sub_items": [
+              {
+                "label": "a",
+                "content_html": "<b>12月23日</b>，Tesla<b>在奥斯汀交付首辆个人版Cybercab</b>，Tesla称车辆由工厂自行开到车主家，当天第二位个人买家也称已提车。车辆售价$29,990，另付$299/月订阅费（首月免费），只能在Tesla Robotaxi运营区域内使用，限个人非商业用途，转售须经Tesla书面同意。此前11月13日，Tesla向部分用户开放个人购买Cybercab；NHTSA的Cybercab合规审查尚无结论。",
+                "daily_ids": [
+                  "2026-12-24-001",
+                  "2026-12-22-002"
+                ]
+              },
+              {
+                "label": "b",
+                "content_html": "<b>12月27日</b>，两位个人版Cybercab车主称可<b>通过Tesla App让车辆空车自行前往充电</b>；首位车主称家中4个充电桩均无法为该车充电，需前往有工作人员的超充站由人工插枪。此前12月22日，Tesla App 4.64加入个人版Cybercab叫车、途中停靠及座椅、氛围灯控制功能。",
+                "daily_ids": [
+                  "2026-12-28-001",
+                  "2026-12-27-004",
+                  "2026-12-23-004"
+                ]
+              },
+              {
+                "label": "c",
+                "content_html": "<b>12月21日、22日</b>，瑞士联邦道路局（ASTRA）与德国交通部先后<b>批准FSD（监督版）</b>，Tesla均于当天开始推送，月费分别为CHF 99和€99，其中德国仅限HW4及以上车型。至此该系统已在欧洲14国获批，此前12国为荷兰、立陶宛、爱沙尼亚、丹麦、比利时、斯洛文尼亚、捷克、克罗地亚、斯洛伐克、拉脱维亚、芬兰、意大利；欧盟预计2027年1月正式授权全欧盟型式认证。",
+                "daily_ids": [
+                  "2026-12-23-003",
+                  "2026-12-22-001"
+                ]
+              },
+              {
+                "label": "d",
+                "content_html": "<b>12月26日</b>，网友截图显示<b>迈阿密Cybercab不再按单程5美元统一收费</b>，三段行程报价为$6.18–$15.00，其中两段低于同程Model Y、一段持平。此前12月10日迈阿密Cybercab向公众开放时，单程统一收费5美元。",
+                "daily_ids": [
+                  "2026-12-27-002"
+                ]
+              },
+              {
+                "label": "e",
+                "content_html": "网友报告<b>两起Tesla Robotaxi运营异常</b>：<div>&nbsp; &nbsp; i. <b>12月27日</b>，奥斯汀乘客称一段~25分钟的行程被规划为<b>1小时5分钟的绕行路线</b>，往返两次叫车均如此，客服未能解决。</div><div>&nbsp; &nbsp; ii. <b>12月23日</b>，网络视频显示，疑似在迈阿密，一辆Model Y Robotaxi<b>左后轮无轮胎仍在行驶</b>，轮毂摩擦路面冒火花，当时是否为自动驾驶无法确认。</div><div><table class=\"img-grid-block\" style=\"width: 100%; border-collapse: collapse; margin: 12px 0px; table-layout: fixed;\"><tbody><tr><td style=\"width:100%;padding:6px;text-align:center;vertical-align:top;border:none\"><figure style=\"margin:0;text-align:center\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-robotaxi-missing-tire-sparks-miami.jpg?quality=82&amp;strip=all&amp;w=1200\" title=\"点击调整大小\" style=\"width: 50%; height: auto; display: block; border-radius: 4px; cursor: pointer; margin: 8px auto;\"><figcaption style=\"font-size:12px;color:#6b7280;margin-top:6px;text-align:center\">网友拍摄视频截图</figcaption></figure></td></tr></tbody></table><br></div>",
+                "daily_ids": [
+                  "2026-12-28-002",
+                  "2026-12-24-002"
+                ]
+              },
+              {
+                "label": "f",
+                "content_html": "<b>12月27日</b>，车主发布视频，称<b>FSD v15.2在华盛顿州塔科马（Tacoma）一处铁路道口停留超过9分钟</b>，最后由车主踩油门通过。马斯克回复称FSD对铁路道口\"too paranoid\"，正在修复。",
+                "daily_ids": [
+                  "2026-12-28-004"
+                ]
+              },
+              {
+                "label": "g",
+                "content_html": "<b>12月27日</b>，网友在<b>纽约皇后区、奥兰多、堪萨斯州Lenexa和得州普莱诺（Plano）目击Cybercab</b>，上述地点均未开放Cybercab公众载客。",
+                "daily_ids": [
+                  "2026-12-28-006"
+                ]
+              }
+            ]
+          },
+          {
+            "company": "Waymo",
+            "company_slug": "waymo",
+            "headline_html": "<b>Waymo：因未成年人乘车违规拟被加州CPUC罚款250万美元；车队超7,000辆，周行程超92.5万次；旧金山因风暴积水暂停服务；匹兹堡完成有人测试后将进行车内无人测试；旧金山盗窃案嫌疑人乘Waymo离开</b>",
+            "sub_items": [
+              {
+                "label": "a",
+                "content_html": "<b>12月22日</b>，加州公共事业委员会（CPUC）执法部门提出拟议行政执法令（proposed Administrative Enforcement Order），<b>拟对Waymo罚款250万美元</b>，指其2023年8月至2025年7月387次违反未成年人乘车规定，其中355次为通过未成年人账户叫车，32次为运送无成人陪同的未成年人。12月23日，Waymo表示异议并将申请听证，CPUC定于2027年2月4日审议。",
+                "daily_ids": [
+                  "2026-12-23-001"
+                ]
+              },
+              {
+                "label": "b",
+                "content_html": "<b>12月22日</b>，Waymo公布年度数据，<b>车队超7,000辆，上周行程超92.5万次</b>，每周自动驾驶里程超700万英里，今年商业服务城市由5个增至15个。第三方整理的加州DMV记录显示，Waymo加州无人驾驶许可下车辆由9月2日的2,978辆增至4,936辆，其中Ojai 3,059辆、I-PACE 1,877辆。",
+                "daily_ids": [
+                  "2026-12-23-002",
+                  "2026-12-24-004"
+                ]
+              },
+              {
+                "label": "c",
+                "content_html": "<b>12月26日</b>，风暴叠加特大潮汐（king tide）致旧金山多处街道积水，<b>Waymo暂停当地载客服务</b>，未说明恢复时间；当天一辆载有3名乘客的Ojai受倒树影响被困，无人受伤。此前11月18日、11月23日，Waymo曾两次因暴雨暂停湾区服务。",
+                "daily_ids": [
+                  "2026-12-27-001"
+                ]
+              },
+              {
+                "label": "d",
+                "content_html": "<b>12月24日</b>，媒体报道称Waymo预计近期（near future）完成<b>匹兹堡</b>多阶段测试，通过安全评审后<b>进行车内无人测试</b>，载客时间未定，目前驾驶位仍有员工。此前12月18日，媒体报道Waymo已向宾州交通部申请无人驾驶运行证书。",
+                "daily_ids": [
+                  "2026-12-25-001"
+                ]
+              },
+              {
+                "label": "e",
+                "content_html": "<b>12月25日</b>，媒体援引法庭文件报道称，今年6月<b>旧金山一起公寓邮件室盗窃案的嫌疑人乘Waymo离开</b>。此前1月，当地一起瑜伽馆失窃案的嫌疑人也乘Waymo离开。",
+                "daily_ids": [
+                  "2026-12-26-001"
+                ]
+              }
+            ]
+          },
+          {
+            "company": "Zoox",
+            "company_slug": "zoox",
+            "headline_html": "<b>Zoox：向CPUC申请旧金山无人驾驶收费运营许可；因天气暂停旧金山载客</b>",
+            "sub_items": [
+              {
+                "label": "a",
+                "content_html": "<b>12月22日</b>，媒体报道称Zoox已于12月18日<b>向CPUC申请旧金山无人驾驶部署许可（driverless deployment）</b>，获批后可在旧金山全市向公众收费，异议提交截至2027年1月7日。此前11月5日，Zoox获加州DMV部署许可，12月17日许可范围扩大至旧金山全市；目前在当地仅能免费载客，仍需Waitlist。",
+                "daily_ids": [
+                  "2026-12-23-008"
+                ]
+              },
+              {
+                "label": "b",
+                "content_html": "<b>12月24日</b>，<b>Zoox因天气暂停旧金山载客服务</b>，未公布恢复时间，拉斯维加斯仍正常开放。",
+                "daily_ids": [
+                  "2026-12-25-004"
+                ]
+              }
+            ]
+          },
+          {
+            "company": "Nuro/Lucid/Uber",
+            "company_slug": "nuro",
+            "headline_html": "<b>Nuro/Lucid/Uber：首批面向公众运营的Gravity Robotaxi完成生产并发往加州</b>",
+            "sub_items": [
+              {
+                "label": "a",
+                "content_html": "<b>12月23日</b>，Lucid称<b>首批面向公众运营的Gravity Robotaxi已完成生产并发往加州</b>，数量未披露。Uber计划2027年Q1在湾区向公众开放，初期免费；Nuro仍需取得加州DMV无人驾驶部署许可（driverless deployment permit）。此前11月24日，Nuro宣布在湾区开始无安全员公开道路测试。",
+                "daily_ids": [
+                  "2026-12-24-007"
+                ]
+              }
+            ]
+          },
+          {
+            "company": "Bolt",
+            "company_slug": "bolt",
+            "headline_html": "<b>Bolt：据报道考虑分拆自动驾驶业务并引入外部投资者</b>",
+            "sub_items": [
+              {
+                "label": "a",
+                "content_html": "<b>12月24日</b>，媒体报道称Bolt<b>考虑将自动驾驶业务分拆为独立公司并引入外部投资者</b>，为2035年前部署超10万辆自动驾驶车筹资，Bolt CEO称尚无最终决定。此前9月17日，Bolt/Lucid达成合作，计划在欧洲部署2.5万辆Robotaxi。",
+                "daily_ids": [
+                  "2026-12-25-013"
+                ]
+              }
+            ]
+          },
+          {
+            "company": "监管",
+            "company_slug": "regulation",
+            "headline_html": "<b>监管：日本新规施行，无驾驶席自动驾驶车不再须配备方向盘和踏板</b>",
+            "sub_items": [
+              {
+                "label": "a",
+                "content_html": "<b>12月27日</b>，日本修订后的车辆安全标准施行，<b>无驾驶席、且只能在6 km/h以下手动驾驶的自动驾驶车，不再须配备方向盘、油门和制动踏板</b>，新规未批准任何具体车型。L3/L4自动驾驶系统安全标准将于2027年1月30日起适用于新车型。此前11月4日，日本国土交通省提出该调整方案。",
+                "daily_ids": [
+                  "2026-12-27-005"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "国内",
+        "entries": [
+          {
+            "company": "小马智行",
+            "company_slug": "xiaoma",
+            "headline_html": "<b>小马智行：与Uber、Verne宣布进入德国柏林</b>",
+            "sub_items": [
+              {
+                "label": "a",
+                "content_html": "<b>12月23日</b>，小马智行与Uber、Verne<b>宣布进入德国柏林</b>，Verne已在当地开始道路测绘，计划2027年初启动非商业路测，项目已获德国联邦机动车运输管理局（KBA）全境L4测试许可。小马智行提供第七代自动驾驶系统，Verne运营车队，乘客可通过Verne和Uber App叫车。柏林是三方继萨格勒布、曼彻斯特之后的第三座合作城市；此前10月，Verne CEO确认Uber已投资Verne。",
+                "daily_ids": [
+                  "2026-12-24-008"
+                ]
+              }
+            ]
+          },
+          {
+            "company": "文远知行",
+            "company_slug": "weride",
+            "headline_html": "<b>文远知行：与Uber宣布将Robotaxi GXR引入伦敦</b>",
+            "sub_items": [
+              {
+                "label": "a",
+                "content_html": "<b>12月22日</b>，文远知行与Uber宣布<b>将Robotaxi GXR引入伦敦</b>，车辆预计未来数周抵达，随后开始测绘与道路测试，载客时间未公布。伦敦是双方第六座合作城市。目前Waymo、百度已在伦敦路测，Wayve/Uber已于9月3日起在伦敦开展配安全员的载客服务，小马智行/Uber于10月8日宣布进入伦敦。",
+                "daily_ids": [
+                  "2026-12-23-013"
+                ]
+              }
+            ]
+          },
+          {
+            "company": "小鹏",
+            "company_slug": "xpeng",
+            "headline_html": "<b>小鹏：小鹏悠游Robotaxi在广州面向公众开放；媒体查询同程报价高于小马智行、文远知行</b>",
+            "sub_items": [
+              {
+                "label": "a",
+                "content_html": "<b>12月22日</b>，小鹏悠游（XPENG YOYO）<b>在广州由邀请码制转为面向公众开放</b>，首批覆盖天河、黄埔部分区域，运营时间8am-9pm，主驾配备安全员。此前10月26日，小鹏获广州L4示范运营资质，11月25日以邀请码方式开启主驾无安全员载客体验。<div><table class=\"img-grid-block\" style=\"width: 100%; border-collapse: collapse; margin: 12px 0px; table-layout: fixed;\"><tbody><tr><td style=\"width:100%;padding:6px;text-align:center;vertical-align:top;border:none\"><figure style=\"margin:0;text-align:center\"><img src=\"https://s-cdn.xpeng.com/commoncms/prod/2026-12-22/46135121ac1443a09eb7b18a2bc33d94.PNG?name=YOYO+NEWS+COVER\" title=\"点击调整大小\" style=\"width: 50%; height: auto; display: block; border-radius: 4px; cursor: pointer; margin: 8px auto;\"><figcaption style=\"font-size:12px;color:#6b7280;margin-top:6px;text-align:center\">小鹏悠游Robotaxi</figcaption></figure></td></tr></tbody></table><br></div>",
+                "daily_ids": [
+                  "2026-12-23-017"
+                ]
+              },
+              {
+                "label": "b",
+                "content_html": "<b>12月25日</b>，媒体报道称，记者查询广州国际金融城至萝岗万达广场的同一行程，<b>小鹏悠游报价~93元，小马智行、文远知行Robotaxi~40元，普通网约车~30元</b>，为单次查询结果。",
+                "daily_ids": [
+                  "2026-12-26-006"
+                ]
+              }
+            ]
+          },
+          {
+            "company": "元戎启行",
+            "company_slug": "deeproute",
+            "headline_html": "<b>元戎启行：与越南VinFast达成Robotaxi量产开发合作；新一代Robotaxi在深圳启动示范运营</b>",
+            "sub_items": [
+              {
+                "label": "a",
+                "content_html": "<b>12月24日</b>，元戎启行披露<b>与越南车企VinFast达成Robotaxi量产开发合作</b>，由元戎启行负责自动驾驶技术及量产方案，项目已立项，车型、数量与量产时间未披露。此前6月1日，VinFast与NVIDIA、Autobrains宣布合作开发面向东南亚的L4 Robotaxi。",
+                "daily_ids": [
+                  "2026-12-25-016"
+                ]
+              },
+              {
+                "label": "b",
+                "content_html": "<b>12月21日</b>，元戎启行披露<b>基于量产车打造的新一代Robotaxi已在深圳启动示范运营</b>，采用“量产车+轻地图”路线，运营区域、车队规模与是否配安全员未披露。此前2021年7月，元戎启行曾在深圳福田区投放20辆Robotaxi开展示范运营。",
+                "daily_ids": [
+                  "2026-12-22-006"
+                ]
+              }
+            ]
+          },
+          {
+            "company": "曹操出行",
+            "company_slug": "caocao",
+            "headline_html": "<b>曹操出行：获天津智能网联汽车道路测试牌照</b>",
+            "sub_items": [
+              {
+                "label": "a",
+                "content_html": "<b>12月25日</b>，曹操出行宣布<b>获天津市智能网联汽车道路测试牌照</b>，计划在滨海新区启动L4级Robotaxi道路测试，首批采用极氪品牌车型，配备安全员，开始日期与车辆数量未披露。",
+                "daily_ids": [
+                  "2026-12-26-005"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "week_id": "2026-W51",
     "date_range": "1215-1221",
     "title": "（W51）无人驾驶行业1215-1221重要新闻",
