@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-28",
+  "kind": "week",
+  "label": "周度回顾",
+  "start": "2026-12-21",
+  "end": "2026-12-27",
+  "rows": [
+    {
+      "name": "Uber",
+      "symbol": "UBER",
+      "market": "美股",
+      "first_session": "2026-12-21",
+      "last_session": "2026-12-24",
+      "sessions": 4,
+      "base_close": 59.83,
+      "end_close": 61.67,
+      "return_pct": 3.08,
+      "high": 61.67,
+      "low": 60.42,
+      "best_day": [
+        "2026-12-21",
+        0.99
+      ],
+      "worst_day": [
+        "2026-12-23",
+        0.49
+      ],
+      "index": "纳指",
+      "index_return_pct": 1.2,
+      "excess_pct": 1.88,
+      "attributions": []
+    },
+    {
+      "name": "Lyft",
+      "symbol": "LYFT",
+      "market": "美股",
+      "first_session": "2026-12-21",
+      "last_session": "2026-12-24",
+      "sessions": 4,
+      "base_close": 14.92,
+      "end_close": 16.22,
+      "return_pct": 8.71,
+      "high": 16.22,
+      "low": 15.11,
+      "best_day": [
+        "2026-12-24",
+        3.97
+      ],
+      "worst_day": [
+        "2026-12-23",
+        0.26
+      ],
+      "index": "纳指",
+      "index_return_pct": 1.2,
+      "excess_pct": 7.51,
+      "attributions": [
+        {
+          "session": "2026-12-22",
+          "change_pct": 2.98,
+          "summary": "12月22日 LYFT +2.98%，纳指 -1.08%，UBER 同日 +0.83%；未查到 Lyft 当日公告、评级调整或合作消息，成交量为 20 日均量 0.98 倍，未放量。",
+          "category": "未找到明确原因"
+        }
+      ]
+    },
+    {
+      "name": "小马智行",
+      "symbol": "PONY",
+      "market": "美股",
+      "first_session": "2026-12-21",
+      "last_session": "2026-12-24",
+      "sessions": 4,
+      "base_close": 2.87,
+      "end_close": 3.04,
+      "return_pct": 5.92,
+      "high": 3.1,
+      "low": 2.89,
+      "best_day": [
+        "2026-12-21",
+        8.01
+      ],
+      "worst_day": [
+        "2026-12-22",
+        -6.77
+      ],
+      "index": "中概互联网ETF(KWEB)",
+      "index_return_pct": 3.44,
+      "excess_pct": 2.48,
+      "attributions": [
+        {
+          "session": "2026-12-21",
+          "change_pct": 8.01,
+          "summary": "12月21日美股随港股同步走高：小马港股当日 +10.6%，Tickeron 归因于 Verne 上周五宣布萨格勒布全无人测试由机场线扩至城区 100多公里道路（12/20 日报已收）；同日 KWEB +1.7%、WRD +2.3%，属个股消息叠加中概/Robotaxi 板块反弹。",
+          "category": "公司消息"
+        },
+        {
+          "session": "2026-12-22",
+          "change_pct": -6.77,
+          "summary": "12月22日回吐前一日 +8.0% 的大部分涨幅；港股科技股走弱（恒生科技指数 -2.66%）、小马港股 -3.3%、WRD -2.9%，属 Robotaxi 中概同向回落。KWEB 仅 +0.09%，板块不能完全解释；未查到小马当日利空，当日京津货运消息为正面。",
+          "category": "板块/宏观"
+        }
+      ]
+    },
+    {
+      "name": "小马智行",
+      "symbol": "2026.HK",
+      "market": "港股",
+      "first_session": "2026-12-21",
+      "last_session": "2026-12-24",
+      "sessions": 4,
+      "base_close": 22.0,
+      "end_close": 23.62,
+      "return_pct": 7.36,
+      "high": 24.34,
+      "low": 22.9,
+      "best_day": [
+        "2026-12-21",
+        10.64
+      ],
+      "worst_day": [
+        "2026-12-22",
+        -3.29
+      ],
+      "index": "恒指",
+      "index_return_pct": 3.14,
+      "excess_pct": 4.22,
+      "attributions": [
+        {
+          "session": "2026-12-21",
+          "change_pct": 10.64,
+          "summary": "12月21日港股 AI 与自动驾驶板块集体反弹（Investing.com 称多只同类股两位数上涨、恒指盘中 ~+0.9%），同板块文远知行 +15.2%；个股层面有 Verne 萨格勒布全无人测试扩至城区 100多公里（12/20 日报已收）。未见小马当日公告。",
+          "category": "板块/宏观"
+        },
+        {
+          "session": "2026-12-22",
+          "change_pct": -3.29,
+          "summary": "12月22日恒生科技指数 -2.66%（恒指 +0.07%），科网、芯片股受美国出口管制法案通过等影响走弱；小马前一日刚涨 10.6%，当日放量回落（20 日均量 2.72 倍），文远港股同日 -5.9%。未查到小马利空公告。",
+          "category": "板块/宏观"
+        }
+      ]
+    },
+    {
+      "name": "文远知行",
+      "symbol": "WRD",
+      "market": "美股",
+      "first_session": "2026-12-21",
+      "last_session": "2026-12-24",
+      "sessions": 4,
+      "base_close": 3.08,
+      "end_close": 3.11,
+      "return_pct": 0.97,
+      "high": 3.15,
+      "low": 3.04,
+      "best_day": [
+        "2026-12-24",
+        2.3
+      ],
+      "worst_day": [
+        "2026-12-22",
+        -2.86
+      ],
+      "index": "中概互联网ETF(KWEB)",
+      "index_return_pct": 3.44,
+      "excess_pct": -2.47,
+      "attributions": []
+    },
+    {
+      "name": "文远知行",
+      "symbol": "0800.HK",
+      "market": "港股",
+      "first_session": "2026-12-21",
+      "last_session": "2026-12-24",
+      "sessions": 4,
+      "base_close": 7.535,
+      "end_close": 8.16,
+      "return_pct": 8.29,
+      "high": 8.68,
+      "low": 8.1,
+      "best_day": [
+        "2026-12-21",
+        15.2
+      ],
+      "worst_day": [
+        "2026-12-22",
+        -5.93
+      ],
+      "index": "恒指",
+      "index_return_pct": 3.14,
+      "excess_pct": 5.15,
+      "attributions": [
+        {
+          "session": "2026-12-21",
+          "change_pct": 15.2,
+          "summary": "12月21日港股 AI 与自动驾驶板块反弹，叠加 12月18日 宣布右舵 Robotaxi GXR 启动量产、首批面向新加坡与香港（12/19 日报已收）；Investing.com 称当日成交放大、机构资金净流入，成交量为 20日均量 2.3 倍。",
+          "category": "公司消息"
+        },
+        {
+          "session": "2026-12-22",
+          "change_pct": -5.93,
+          "summary": "12月22日恒生科技指数 -2.66%，文远前一日刚涨 15.2%，当日回落，小马港股同日 -3.3%。未查到利空公告；与 Uber 的伦敦合作于港股收盘后（18:00）公布，未反映在当日股价。",
+          "category": "板块/宏观"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "text": "12月21日至24日为圣诞短周，美股、港股均有4个交易日。六只股票全部收涨：LYFT +8.71%、文远港股 +8.29%、小马港股 +7.36%、PONY +5.92%、UBER +3.08%、WRD +0.97%。涨幅主要来自12月21日，港股AI与自动驾驶板块反弹，叠加小马萨格勒布全无人测试扩至城区、文远右舵GXR量产，两家港股当日分别 +10.64%、+15.20%；12月22日恒生科技指数 -2.66%，两家回落。相对对照指数，只有WRD跑输（KWEB +3.44%，超额 -2.47个百分点）。LYFT跑赢纳指7.51个百分点，未查到对应公告或评级调整。",
+    "drivers": [
+      {
+        "symbols": [
+          "2026.HK",
+          "0800.HK"
+        ],
+        "text": "12月21日港股AI与自动驾驶板块反弹，12月22日随恒生科技指数回落",
+        "category": "板块/宏观",
+        "url": "https://cn.investing.com/news/stock-market-news/article-93CH-3722401"
+      },
+      {
+        "symbols": [
+          "PONY"
+        ],
+        "text": "12月21日 +8.01%，第三方归因于Verne萨格勒布全无人测试扩至城区；次日 -6.77%，未查到公司利空",
+        "category": "公司消息",
+        "url": "https://tickeron.com/blogs/why-is-pony-ai-inc-pony-stock-up-8-71-today-71522/"
+      },
+      {
+        "symbols": [
+          "LYFT",
+          "UBER"
+        ],
+        "text": "UBER全周小幅跑赢纳指；LYFT 12月22日、24日分别 +2.98%、+3.97%，均未放量，未查到对应的公司消息",
+        "category": "未找到明确原因"
+      }
+    ],
+    "confidence": "港股、PONY中；LYFT、UBER低",
+    "written_at": "2026-12-28"
+  }
+}

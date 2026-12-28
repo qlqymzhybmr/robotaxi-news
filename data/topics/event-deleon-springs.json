@@ -291,6 +291,16 @@
       "in_daily": false,
       "note": "网友说法、转载与汇总，无官方新信息",
       "first_seen": "2026-12-23"
+    },
+    {
+      "url": "https://x.com/Amirk177/status/2137193161785249797",
+      "title": "转发 Electrek 12-15 报道",
+      "source": "X @Amirk177",
+      "published_at": "2026-12-27",
+      "signal": "context",
+      "in_daily": false,
+      "note": "旧闻转发",
+      "first_seen": "2026-12-28"
     }
   ]
 }

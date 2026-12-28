@@ -122,11 +122,11 @@
     },
     {
       "question": "服务什么时候恢复？",
-      "answer": "部分恢复：Drive Tesla Canada 12-20 10:41 EST 据 12-19 网友叫车截图称朗德罗克 Cybercab、Model Y 均可再预约，\"some areas remain inaccessible\"（未列范围）；普夫卢格维尔未提及；Tesla 未说明。12-21 X @RobotaxiRadar 称奥斯汀仍避开 45+ mph 道路、圣安东尼奥行程绕开主干道；12-21 网友称朗德罗克与北奥斯汀服务恢复、路线仍不理想，另有网友称普夫卢格维尔、朗德罗克及哈托部分区域仍封锁（说法不一，Tesla 未说明）；12-21 起网友目击带安全员的 Cybercab 在朗德罗克 RM 620 附近测试",
+      "answer": "部分恢复：Drive Tesla Canada 12-20 10:41 EST 据 12-19 网友叫车截图称朗德罗克 Cybercab、Model Y 均可再预约，\"some areas remain inaccessible\"（未列范围）；普夫卢格维尔未提及；Tesla 未说明。12-21 X @RobotaxiRadar 称奥斯汀仍避开 45+ mph 道路、圣安东尼奥行程绕开主干道；12-21 网友称朗德罗克与北奥斯汀服务恢复、路线仍不理想，另有网友称普夫卢格维尔、朗德罗克及哈托部分区域仍封锁（说法不一，Tesla 未说明）；12-21 起网友目击带安全员的 Cybercab 在朗德罗克 RM 620 附近测试；12-27 网友称奥斯汀仍有大幅绕路（约 25 分钟行程变 1 小时 5 分钟），推测与 45+ mph 限制有关",
       "status": "open",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-27",
       "basis": "Drive Tesla Canada（引网友截图）；X @RobotaxiRadar（网友汇总）",
-      "url": "https://driveteslacanada.ca/news/tesla-robotaxi-round-rock-cybercab-crash/"
+      "url": "https://x.com/RobotaxiRadar/status/2137203148548681752"
     },
     {
       "question": "NHTSA SGO 报告怎么写（模式、车速、伤情）？",
@@ -225,6 +225,14 @@
       "source": "X @RobotaxiRadar、@CalvinSellsATX、@teslainvest_01（网友说法）",
       "url": "https://x.com/RobotaxiRadar/status/2135085647388160172",
       "verified": "secondhand"
+    },
+    {
+      "date": "2026-12-27",
+      "event": "X @RobotaxiRadar 转述奥斯汀乘客反馈：约 25 分钟的行程因绕路变为 1 小时 5 分钟，往返两次均如此；账号推测与车辆仍避开 45+ mph 道路有关，Tesla 未说明",
+      "signal": "service",
+      "source": "X @RobotaxiRadar（网友说法）",
+      "url": "https://x.com/RobotaxiRadar/status/2137203148548681752",
+      "verified": "secondhand"
     }
   ],
   "updates": [
@@ -252,6 +260,12 @@
       "summary": "12月21日，X 网友称朗德罗克与北奥斯汀 Robotaxi 服务恢复、路线仍不理想，另有网友称普夫卢格维尔与部分朗德罗克区域仍封锁；多名网友在事故路段 RM 620 附近目击带安全员的 Cybercab 测试车；Tesla、警方均无新表态（网友说法，未证实）——已收进日报（⭐）",
       "signal": "service",
       "url": "https://x.com/RobotaxiRadar/status/2135085647388160172"
+    },
+    {
+      "date": "2026-12-28",
+      "summary": "12月27日，网友称奥斯汀一段约25分钟的 Robotaxi 行程因绕路变为1小时5分钟，推测仍与避开45 mph以上道路有关；Tesla 未说明——已收进日报",
+      "signal": "service",
+      "url": "https://x.com/RobotaxiRadar/status/2137203148548681752"
     }
   ],
   "seen": [
@@ -2114,6 +2128,46 @@
       "in_daily": false,
       "note": "网友称首次在朗德罗克乘坐 Robotaxi；个人说法，与 12-20 部分恢复的情况一致，不改状态表",
       "first_seen": "2026-12-27"
+    },
+    {
+      "url": "https://x.com/RobotaxiRadar/status/2137203148548681752",
+      "title": "A 25 min Robotaxi trip in Austin is now taking over an hour",
+      "source": "X @RobotaxiRadar",
+      "published_at": "2026-12-27",
+      "signal": "service",
+      "in_daily": true,
+      "note": "转述乘客 A.K. Siam；绕路与 45+ mph 限制有关为账号推测，Tesla 未说明",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "url": "https://x.com/kenta_gent/status/2137259259330994322",
+      "title": "Day 4; Saturday in Austin. Cybercab to Round Rock Premium Outlets",
+      "source": "X @kenta_gent",
+      "published_at": "2026-12-28",
+      "signal": "service",
+      "in_daily": false,
+      "note": "乘车日期不明，@CybercabTrackr 追问是否为 12-05，未见答复；不据此判断高速路限制已解除",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "url": "https://x.com/CybercabTrackr/status/2137327115557347812",
+      "title": "Quick check: was this Round Rock ride on Saturday, Dec. 5 or this weekend?",
+      "source": "X @CybercabTrackr",
+      "published_at": "2026-12-28",
+      "signal": "service",
+      "in_daily": false,
+      "note": "追问上条日期",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "url": "https://x.com/Mike_the_Elder/status/2137220323263099165",
+      "title": "Good to see more Robotaxi expansions still happening in Texas",
+      "source": "X @Mike_the_Elder",
+      "published_at": "2026-12-28",
+      "signal": "context",
+      "in_daily": false,
+      "note": "评论，称朗德罗克一带仍有绕路问题",
+      "first_seen": "2026-12-28"
     }
   ]
 }

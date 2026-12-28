@@ -391,6 +391,14 @@
       "source": "CNN / ABC News",
       "url": "https://www.cnn.com/2026/12/24/politics/trump-chip-bill",
       "verified": "media"
+    },
+    {
+      "date": "2026-12-27",
+      "event": "特朗普在社交平台称不会签署《2026年出口管制现代化法案》，但允许其生效；AP 报道法案将于 2027-01-01 成为法律（此前 12-24 称将签署）。法案针对先进 AI 芯片出口，报道未提及车规智驾芯片",
+      "signal": "context",
+      "source": "AP / WESH",
+      "url": "https://www.wesh.com/article/trump-chips-export-control-bill-china/74799377",
+      "verified": "media"
     }
   ],
   "seen": [
@@ -2122,6 +2130,86 @@
       "in_daily": false,
       "note": "芯片法案评论稿，按标题判断，未读原文",
       "first_seen": "2026-12-27"
+    },
+    {
+      "url": "https://www.wesh.com/article/trump-chips-export-control-bill-china/74799377",
+      "title": "President Trump says he won't sign chips export control bill but it can become law without him",
+      "source": "AP / WESH",
+      "published_at": "2026-12-28",
+      "signal": "context",
+      "in_daily": false,
+      "note": "美国时间 12-27 表态；针对先进 AI 芯片，报道未提车规智驾芯片",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "url": "https://finance.eastmoney.com/a/202612273965278195.html",
+      "title": "比亚迪追加投资地平线 双方订立全方位战略合作协议",
+      "source": "新华财经 / 东方财富",
+      "published_at": "2026-12-27",
+      "signal": "context",
+      "in_daily": true,
+      "note": "协议含共建安全可控的合规供应链、探索长期产能保障；未提 BIS、CCATS 或具体芯片获批情况",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "url": "https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d",
+      "title": "Trump says he won't sign chips export control bill but it will become law without him",
+      "source": "AP",
+      "published_at": "2026-12-28",
+      "signal": "context",
+      "in_daily": false,
+      "note": "特朗普不签署法案的同一事件，主来源见 WESH / AP",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+      "title": "Trump says he won't sign AI chips export control bill but it can become law without him",
+      "source": "PBS",
+      "published_at": "2026-12-28",
+      "signal": "context",
+      "in_daily": false,
+      "note": "特朗普不签署法案的同一事件，主来源见 WESH / AP",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "url": "https://international.caixin.com/2026-12-28/102519445.html",
+      "title": "特朗普改口称自己不会签署对华芯片限制法案 批该法破坏中美关系",
+      "source": "财新",
+      "published_at": "2026-12-28",
+      "signal": "context",
+      "in_daily": false,
+      "note": "特朗普不签署法案的同一事件，主来源见 WESH / AP；财新称只要不否决，法案 2027-01-01 生效",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "url": "https://www.caixin.com/2026-12-28/102519448.html",
+      "title": "T早报｜特朗普改口称将不签署、亦不否决出口管制措施",
+      "source": "财新",
+      "published_at": "2026-12-28",
+      "signal": "context",
+      "in_daily": false,
+      "note": "特朗普不签署法案的同一事件，主来源见 WESH / AP",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "url": "https://fund.eastmoney.com/a/202612283965380143.html",
+      "title": "财闻早知道丨特朗普拒绝签署芯片出口管制法案",
+      "source": "东方财富",
+      "published_at": "2026-12-28",
+      "signal": "context",
+      "in_daily": false,
+      "note": "特朗普不签署法案的同一事件，主来源见 WESH / AP",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "url": "https://www.tmtpost.com/8254620.html",
+      "title": "钛晨报（12月28日）",
+      "source": "钛媒体",
+      "published_at": "2026-12-28",
+      "signal": "context",
+      "in_daily": false,
+      "note": "综合早报，无智驾芯片新信息",
+      "first_seen": "2026-12-28"
     }
   ],
   "updates": [
@@ -2165,6 +2253,13 @@
       "summary": "12月24日，特朗普称将签署《2026年出口管制现代化法案》，签署日期未定；法案针对先进 AI 芯片，报道未提及车规智驾芯片；判断未变，仍为「正常申报能拿到，主要是时间问题」",
       "signal": "context",
       "url": "https://www.cnn.com/2026/12/24/politics/trump-chip-bill",
+      "judgment_changed": false
+    },
+    {
+      "date": "2026-12-28",
+      "summary": "12月27日，特朗普称不会签署《2026年出口管制现代化法案》，但允许其生效，AP称将于2027年1月1日成为法律；法案针对先进 AI 芯片，报道未提及车规智驾芯片；判断未变，仍为「正常申报能拿到，主要是时间问题」",
+      "signal": "context",
+      "url": "https://www.wesh.com/article/trump-chips-export-control-bill-china/74799377",
       "judgment_changed": false
     }
   ]
