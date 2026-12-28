@@ -11,11 +11,11 @@
           {
             "company": "Tesla",
             "company_slug": "tesla",
-            "headline_html": "<b>Tesla：首批个人版Cybercab在奥斯汀交付；个人版Cybercab需自行前往超充站充电；FSD（监督版）在德国、瑞士推送；网友报告三起Robotaxi运营异常</b>",
+            "headline_html": "<b>Tesla：首辆个人版Cybercab在奥斯汀交付，需自行前往超充站充电；FSD（监督版）在德国、瑞士推送；网友报告三起Robotaxi运营异常</b>",
             "sub_items": [
               {
                 "label": "a",
-                "content_html": "<b>12月23日</b>，Tesla<b>在奥斯汀交付首辆个人版Cybercab</b>，车辆售价$29,990，另付$299/月订阅费（首月免费），只能在运营区域内使用，限个人非商业用途，转售须经Tesla书面同意。此前11月13日，Tesla向部分用户开放个人购买Cybercab；NHTSA的Cybercab合规审查尚无结论。<br>",
+                "content_html": "<b>12月23日</b>，Tesla<b>在奥斯汀交付首辆个人版Cybercab</b>，车辆售价$29,990，另付$299/月订阅费（首月免费），限指定区域内个人非商业用途使用，转售须经Tesla书面同意。12月27日，<b>车主称可通过Tesla App让车辆前往至超充站</b>，由工作人员插枪充电，目前仅支持直流快充，不支持普通家庭的交流充电。<br>",
                 "daily_ids": [
                   "2026-12-24-001",
                   "2026-12-22-002"
@@ -23,15 +23,6 @@
               },
               {
                 "label": "b",
-                "content_html": "<b>12月27日</b>，个人版Cybercab车主称可<b>通过Tesla App让车辆空车自行前往充电</b>，目前个人版Cybercab只支持直流快充，不支持普通家庭的交流充电，需前往有工作人员的超充站由人工插枪。",
-                "daily_ids": [
-                  "2026-12-28-001",
-                  "2026-12-27-004",
-                  "2026-12-23-004"
-                ]
-              },
-              {
-                "label": "c",
                 "content_html": "<b>12月21日、22日</b>，<b>瑞士联邦道路局与德国交通部先后批准FSD（监督版）</b>，Tesla均于当天开始推送。至此该系统已在欧洲14国获批，欧盟预计2027年1月正式授权全欧盟型式认证。",
                 "daily_ids": [
                   "2026-12-23-003",
@@ -39,7 +30,7 @@
                 ]
               },
               {
-                "label": "d",
+                "label": "c",
                 "content_html": "网友报告<b>三起运营异常事件</b>：<div>&nbsp; &nbsp; i. <b>12月27日</b>，奥斯汀乘客乘坐Tesla Robotaxi，称一段~25分钟的行程被规划为<b>1小时5分钟的绕行路线</b>，往返两次叫车均如此，客服未能解决。</div><div>&nbsp; &nbsp; ii. <b>12月27日</b>，网友发布视频称FSD v15.2在华盛顿州塔科马（Tacoma）一处铁路道口停留超过9分钟，最后由车主踩油门通过。</div><div>&nbsp; &nbsp; iii. <b>12月23日</b>，网络视频显示，疑似在迈阿密，一辆Model Y Robotaxi<b>左后轮无轮胎仍在行驶</b>，轮毂摩擦路面冒火花，当时是否为自动驾驶无法确认。</div><div><table class=\"img-grid-block\" style=\"width: 100%; border-collapse: collapse; margin: 12px 0px; table-layout: fixed;\"><tbody><tr><td style=\"width:100%;padding:6px;text-align:center;vertical-align:top;border:none\"><figure style=\"margin:0;text-align:center\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-robotaxi-missing-tire-sparks-miami.jpg?quality=82&amp;strip=all&amp;w=1200\" title=\"点击调整大小\" style=\"width: 50%; height: auto; display: block; border-radius: 4px; cursor: pointer; margin: 8px auto;\"><figcaption style=\"font-size:12px;color:#6b7280;margin-top:6px;text-align:center\">网友拍摄视频截图</figcaption></figure></td></tr></tbody></table><br></div>",
                 "daily_ids": [
                   "2026-12-28-002",
@@ -55,14 +46,14 @@
             "sub_items": [
               {
                 "label": "a",
-                "content_html": "<b>12月22日</b>，加州公共事业委员会（CPUC）执法部门提出拟议行政执法令（proposed Administrative Enforcement Order），<b>拟对Waymo罚款250万美元，指其2023年8月至2025年7月387次违反未成年人乘车规定</b>，其中355次为涉及使用未成年人开设的账户用车（trips chartered through accounts opened by minors），32次为运送无成人陪同的未成年人（transporting unaccompanied minors）。12月23日，Waymo表示异议并将申请听证，CPUC定于2027年2月4日审议。",
+                "content_html": "<b>12月22日</b>，加州公共事业委员会（CPUC）执法部门提出拟议行政执法令（proposed Administrative Enforcement Order），<b>拟对Waymo罚款250万美元，指其2023年8月至2025年7月387次违反未成年人乘车规定</b>，其中355次涉及使用未成年人开设的账户用车（trips chartered through accounts opened by minors），32次为运送无成人陪同的未成年人（transporting unaccompanied minors）。12月23日，Waymo表示异议并将申请听证，CPUC定于2027年2月4日审议。",
                 "daily_ids": [
                   "2026-12-23-001"
                 ]
               },
               {
                 "label": "b",
-                "content_html": "<b>12月22日</b>，Waymo公布26年年度数据，<b>车队超7,000辆，12.21-28单周累计单量为92.5万，累计行驶里程超4.2亿英里，商业服务城市由5个增至15个</b>。第三方整理的加州DMV记录显示，Waymo加州无人驾驶许可下车辆由9月2日的2,978辆增至4,936辆（Ojai 3,059辆，I-PACE 1,877辆）。",
+                "content_html": "<b>12月22日</b>，Waymo公布2026年度数据，<b>车队超7,000辆，12.14-20单周累计单量为92.5万，累计行驶里程超4.2亿英里，商业服务城市由5个增至15个</b>。第三方整理的加州DMV记录显示，Waymo加州无人驾驶许可下车辆由9月2日的2,978辆增至4,936辆（Ojai 3,059辆，I-PACE 1,877辆）。",
                 "daily_ids": [
                   "2026-12-23-002",
                   "2026-12-24-004"
@@ -147,7 +138,7 @@
             "sub_items": [
               {
                 "label": "a",
-                "content_html": "<b>12月27日</b>，日本修订后的车辆安全标准施行，<b>无驾驶席、且只能在6 km/h以下手动驾驶的自动驾驶车，不再须配备方向盘、油门和制动踏板</b>，L3/L4自动驾驶系统安全标准将于2027年1月30日起适用于新车型。此前11月4日，日本国土交通省提出该调整方案。",
+                "content_html": "<b>12月27日</b>，日本修订后的车辆安全标准施行，<b>无驾驶席且只能在6 km/h以下手动驾驶的自动驾驶车，不再须配备方向盘、油门和制动踏板</b>，L3/L4自动驾驶系统安全标准将于2027年1月30日起适用于新车型。此前11月4日，日本国土交通省提出该调整方案。",
                 "daily_ids": [
                   "2026-12-27-005"
                 ]
@@ -180,7 +171,7 @@
             "sub_items": [
               {
                 "label": "a",
-                "content_html": "<b>12月22日</b>，<b>文远知行与Uber宣布进入英国伦敦</b>，将在当地开展道路测绘。目前Waymo、百度已在伦敦路进行测，Wayve于9月3日起在伦敦开展配安全员的载客服务，小马智行于10月8日宣布进入伦敦。",
+                "content_html": "<b>12月22日</b>，<b>文远知行与Uber宣布进入英国伦敦</b>，将在当地开展道路测绘。目前Waymo、百度已在伦敦进行路测，Wayve于9月3日起在伦敦开展配安全员的载客服务，小马智行于10月8日宣布进入伦敦。",
                 "daily_ids": [
                   "2026-12-23-013"
                 ]
@@ -190,7 +181,7 @@
           {
             "company": "小鹏",
             "company_slug": "xpeng",
-            "headline_html": "<b>小鹏：小鹏悠游Robotaxi在广州提供收费商业运营服务，定价高于小马与文远</b>",
+            "headline_html": "<b>小鹏：悠游Robotaxi在广州提供收费商业运营服务，定价高于小马与文远</b>",
             "sub_items": [
               {
                 "label": "a",
@@ -239,7 +230,7 @@
         ]
       }
     ],
-    "edited_at": "2026-12-28T07:17:40.837Z"
+    "edited_at": "2026-12-28T07:41:47.956Z"
   },
   {
     "week_id": "2026-W51",
