@@ -1716,11 +1716,11 @@
       "watchlist": [
         {
           "question": "当时是自动驾驶还是远程操控？",
-          "answer": "Round Rock 警方初步说明：车辆「采取了规避动作以避免可能的碰撞」（took evasive action to avoid a potential collision），未说明避让对象，也未说明是自动驾驶还是远程操控",
-          "status": "open",
-          "as_of": "2026-12-17",
-          "basis": "Round Rock 警方（KXAN、KVUE）",
-          "url": "https://www.yahoo.com/news/articles/cybercab-paused-round-rock-pflugerville-232158297.html"
+          "answer": "自动驾驶：@RobotaxiRadar 据警方报告称车辆由系统自行驾驶、车内无人；报告节选未提远程操控",
+          "status": "answered",
+          "as_of": "2026-12-28",
+          "basis": "警方报告节选（X @RobotaxiRadar 公布，Electric Vehicles 转述，未见全文）",
+          "url": "https://x.com/RobotaxiRadar/status/2137548372949004733"
         },
         {
           "question": "车内有没有乘客？有没有人受伤？",
@@ -1732,27 +1732,27 @@
         },
         {
           "question": "警方怎么说？",
-          "answer": "RM 620 西行；车辆规避时撞上护栏；未开罚单；仍在调查；已向 Tesla 调取视频；Tesla 人员到场。12-18 警方发言人对 CBS Austin 称 \"expect to have an update next week\"",
-          "status": "open",
-          "as_of": "2026-12-18",
-          "basis": "Round Rock 警方（KXAN、KVUE、CBS Austin）",
-          "url": "https://cbsaustin.com/news/local/tesla-robotaxi-app-blocks-rides-in-round-rock-and-pflugerville-after-cybercab-crash"
+          "answer": "报告节选：车辆试图变道进入出口车道，驶入分流区后撞上护栏；@RobotaxiRadar 称唯一列明因素为 \"Changed lane when unsafe\"，调查已结束，未开罚单。目击者称有皮卡不安全变道所致；Tesla 代表称录像显示没有其他车辆涉及。与 12-17 警方初步说明的「规避动作」不同",
+          "status": "answered",
+          "as_of": "2026-12-28",
+          "basis": "警方报告节选（X @RobotaxiRadar 公布，Electric Vehicles 转述，未见全文）",
+          "url": "https://eletric-vehicles.com/tesla/tesla-cybercab-made-unsafe-lane-change-in-texas-crash-police-report-says/"
         },
         {
           "question": "Tesla 有没有回应？",
-          "answer": "截至 12-21 仍未公开声明，也未说明 App 封锁、部分恢复及 45+ mph 道路限制的原因",
+          "answer": "未公开声明。警方报告节选载，Tesla 代表告诉警方：看过车载录像，没有其他车辆涉及，车辆减速并开始变道，未完成变道即撞上护栏",
           "status": "open",
-          "as_of": "2026-12-21",
-          "basis": "Drive Tesla Canada、X @RobotaxiRadar",
-          "url": "https://driveteslacanada.ca/news/tesla-robotaxi-round-rock-cybercab-crash/"
+          "as_of": "2026-12-28",
+          "basis": "警方报告节选（X @RobotaxiRadar 公布，Electric Vehicles 转述，未见全文）",
+          "url": "https://eletric-vehicles.com/tesla/tesla-cybercab-made-unsafe-lane-change-in-texas-crash-police-report-says/"
         },
         {
           "question": "服务什么时候恢复？",
-          "answer": "部分恢复：Drive Tesla Canada 12-20 10:41 EST 据 12-19 网友叫车截图称朗德罗克 Cybercab、Model Y 均可再预约，\"some areas remain inaccessible\"（未列范围）；普夫卢格维尔未提及；Tesla 未说明。12-21 X @RobotaxiRadar 称奥斯汀仍避开 45+ mph 道路、圣安东尼奥行程绕开主干道；12-21 网友称朗德罗克与北奥斯汀服务恢复、路线仍不理想，另有网友称普夫卢格维尔、朗德罗克及哈托部分区域仍封锁（说法不一，Tesla 未说明）；12-21 起网友目击带安全员的 Cybercab 在朗德罗克 RM 620 附近测试；12-27 网友称奥斯汀仍有大幅绕路（约 25 分钟行程变 1 小时 5 分钟），推测与 45+ mph 限制有关",
+          "answer": "部分恢复：Drive Tesla Canada 12-20 10:41 EST 据 12-19 网友叫车截图称朗德罗克 Cybercab、Model Y 均可再预约，\"some areas remain inaccessible\"（未列范围）；普夫卢格维尔未提及；Tesla 未说明。12-21 X @RobotaxiRadar 称奥斯汀仍避开 45+ mph 道路、圣安东尼奥行程绕开主干道；12-21 网友称朗德罗克与北奥斯汀服务恢复、路线仍不理想，另有网友称普夫卢格维尔、朗德罗克及哈托部分区域仍封锁（说法不一，Tesla 未说明）；12-21 起网友目击带安全员的 Cybercab 在朗德罗克 RM 620 附近测试；12-27 网友称奥斯汀仍有大幅绕路（约 25 分钟行程变 1 小时 5 分钟），推测与 45+ mph 限制有关；12-28 网友称朗德罗克所试上车点均显示 Unavailable，另有网友称圣安东尼奥 Huebner Rd 等沿线多个目的地不可达（未证实）",
           "status": "open",
-          "as_of": "2026-12-27",
-          "basis": "Drive Tesla Canada（引网友截图）；X @RobotaxiRadar（网友汇总）",
-          "url": "https://x.com/RobotaxiRadar/status/2137203148548681752"
+          "as_of": "2026-12-28",
+          "basis": "Drive Tesla Canada；X 网友说法",
+          "url": "https://x.com/Mike_the_Elder/status/2137657896918028375"
         },
         {
           "question": "NHTSA SGO 报告怎么写（模式、车速、伤情）？",
@@ -1772,6 +1772,14 @@
         }
       ],
       "timeline": [
+        {
+          "date": "2026-12-28",
+          "event": "X @RobotaxiRadar 公布警方报告节选：唯一列明因素为 \"Changed lane when unsafe\"，车辆变道进入出口车道时驶入分流区撞护栏；目击者称皮卡变道所致，Tesla 代表称录像显示没有其他车辆涉及；调查结束、未开罚单。最终报告未将此前的「规避动作」列为结论。Electric Vehicles 未见报告全文",
+          "signal": "official",
+          "source": "X @RobotaxiRadar；Electric Vehicles",
+          "url": "https://eletric-vehicles.com/tesla/tesla-cybercab-made-unsafe-lane-change-in-texas-crash-police-report-says/",
+          "verified": "secondhand"
+        },
         {
           "date": "2026-12-27",
           "event": "X @RobotaxiRadar 转述奥斯汀乘客反馈：约 25 分钟的行程因绕路变为 1 小时 5 分钟，往返两次均如此；账号推测与车辆仍避开 45+ mph 道路有关，Tesla 未说明",
@@ -1863,6 +1871,156 @@
       ],
       "recent": [
         {
+          "url": "https://x.com/Mike_the_Elder/status/2137657896918028375",
+          "title": "All pickup locations tested in Round Rock showing Unavailable",
+          "source": "X @Mike_the_Elder",
+          "published_at": "2026-12-29",
+          "signal": "service",
+          "in_daily": false,
+          "note": "网友说法",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/TeslaNewswire/status/2137594830700032392",
+          "title": "New details have emerged from the police report on the December 15 Tesla Cybercab crash in Round Rock, Texas: ✅ The unoccupied Cybercab struck a barr.",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-29",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一警方报告的转述或评论",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/Lil_Thavage/status/2137595763303580032",
+          "title": "Round Rock police first said the empty Cybercab took evasive action. The final report lists one factor: changed lane when unsafe. A witness blamed a p",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-29",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一警方报告的转述或评论",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/RobotaxiRadar/status/2137598668194685221",
+          "title": "Re That’s what Round Rock reported at the time. They were the preliminary findings when I originally contacted the city. In the newly completed polic.",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-29",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一警方报告的转述或评论",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/mylifeonmystyle/status/2137602928508551377",
+          "title": "Cybercab 事故重大进展。 在我这个post里，我分析了cybercab 事故日期：2026年12月15日 当地时间：10:25 AM 地点：Round Rock Ave near N Lake Creek Dr 可能的...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-29",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一警方报告的转述或评论",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/mirelchin15/status/2137602992698216452",
+          "title": "Re Sources: https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/ https://www.kxan.com/news/local/cybercab-service-paused-in-round-ro",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-29",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一警方报告的转述或评论",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/GordonJohnson19/status/2137603579892429258",
+          "title": "Again, as @GLJ_Research originally stated: per the police report excerpts below, the only contributing factor listed for the 12/15/26 Round Rock Cyber",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-29",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一警方报告的转述或评论",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/BEagleAlpha/status/2137604216038260811",
+          "title": "Cybercab incident UPDATE Date: 2026年12月15日 Time: 10:25 AM Location: Round Rock Ave near N Lake Creek Dr Changed lane when unsafe from Round Rock Po...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-29",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一警方报告的转述或评论",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/TU_Crypto_News/status/2137605526187913241",
+          "title": "Police excerpts cited by GLJ Research say an “unsafe lane change” was the sole contributing factor in Tesla’s 12/15/26 Round Rock Cybercab crash. G...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-29",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一警方报告的转述或评论",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/mylifeonmystyle/status/2137610464062308363",
+          "title": "FSD Cybercab事故（Round Rock Ave 12/15）分析1. 我来分析一下FSD的一个重大缺陷，导致这次事故。 在道路拓扑发生变化时，路径决策过晚，导致车辆在剩余安全空...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-29",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一警方报告的转述或评论",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/teslhub/status/2137610936059908549",
+          "title": "𝗖𝘆𝗯𝗲𝗿𝗰𝗮𝗯, 𝗰𝗼𝘀𝗮 𝗱𝗶𝗰𝗲 𝗶𝗹 𝘃𝗲𝗿𝗯𝗮𝗹𝗲 𝗱𝗶 𝗥𝗼𝘂𝗻𝗱 𝗥𝗼𝗰�...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-29",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一警方报告的转述或评论",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/mylifeonmystyle/status/2137624028546211892",
+          "title": "FSD Cybercab事故（Round Rock Ave 12/15）分析2 在《分析1 》里，我指出5个方面FSD的不足。依据我使用FSD的经验和网友们的视频。我认为最大，最关键的原因是 “...",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-29",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一警方报告的转述或评论",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/BEagleAlpha/status/2137634922059755942",
+          "title": "Cybercab Crash Analysis | Is FSD’s Road Sign Comprehension a Fundamental Weakness? The December 15 Cybercab crash on Round Rock Ave may reveal a deep.",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-29",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一警方报告的转述或评论",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/thecryptosharma/status/2137654828918579231",
+          "title": "Re $TSLA is down about 2.4% at about $384 this evening, as attention turns to Q4 deliveries in early January. Visible Alpha's consensus is about 479,6",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-29",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一警方报告的转述或评论",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/QuantAlphaXXX/status/2137703572380758392",
+          "title": "Tesla ($TSLA) said its Cybercab manual controls were developed with Austin first responders to ensure intuitive operation. The move addresses safety c",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-29",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一警方报告的转述或评论",
+          "first_seen": "2026-12-29"
+        },
+        {
           "url": "https://x.com/kenta_gent/status/2137259259330994322",
           "title": "Day 4; Saturday in Austin. Cybercab to Round Rock Premium Outlets",
           "source": "X @kenta_gent",
@@ -1891,6 +2049,66 @@
           "in_daily": false,
           "note": "评论，称朗德罗克一带仍有绕路问题",
           "first_seen": "2026-12-28"
+        },
+        {
+          "url": "https://eletric-vehicles.com/tesla/tesla-cybercab-made-unsafe-lane-change-in-texas-crash-police-report-says/",
+          "title": "Tesla Cybercab Made Unsafe Lane Change in Texas Crash, Police Report Says",
+          "source": "Electric Vehicles",
+          "published_at": "2026-12-28",
+          "signal": "official",
+          "in_daily": true,
+          "note": "未见报告全文，据 X 节选",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/RobotaxiRadar/status/2137548372949004733",
+          "title": "New details from the police report on the Round Rock Cybercab incident on Dec 15th",
+          "source": "X @RobotaxiRadar",
+          "published_at": "2026-12-28",
+          "signal": "official",
+          "in_daily": true,
+          "note": "警方报告节选首发",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/cybrtsla/status/2137575648092705222",
+          "title": "Several destinations along Huebner no longer accessible",
+          "source": "X @cybrtsla",
+          "published_at": "2026-12-28",
+          "signal": "service",
+          "in_daily": false,
+          "note": "圣安东尼奥，网友说法",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/RobotaxiRadar/status/2137567970503045594",
+          "title": "Re They weren’t wrong. That was the preliminary findings when I contacted Round Rock. In the police report, they also mentioned an eye-witness who sa.",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-28",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一警方报告的转述或评论",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/JustMacaluso/status/2137572357002997987",
+          "title": "Re @cybrtsla @robotaxi I’ve noticed the pickups all along Huebner are a bit messed up since the Round Rock crash. I hope Tesla fixes this pretty soon.",
+          "source": "X 搜索 · Robotaxi Round Rock",
+          "published_at": "2026-12-28",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一警方报告的转述或评论",
+          "first_seen": "2026-12-29"
+        },
+        {
+          "url": "https://x.com/DarthJames45762/status/2137577372165472433",
+          "title": "Tesla Cybercab weekly (Dec 21–28) 4/6: A police report on the Dec 15 Round Rock barrier crash lists \"changed lane when unsafe.\" No one was in the car.",
+          "source": "X 搜索 · Cybercab Round Rock",
+          "published_at": "2026-12-28",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一警方报告的转述或评论",
+          "first_seen": "2026-12-29"
         },
         {
           "url": "https://x.com/tnertz/status/2136871482307281244",
@@ -1951,216 +2169,6 @@
           "in_daily": false,
           "note": "网友说法、转载与汇总，无官方新信息",
           "first_seen": "2026-12-27"
-        },
-        {
-          "url": "https://x.com/Rinzler_EMC/status/2136821561000694261",
-          "title": "Tesla’s Cybercab fleet in Austin has grown to about half of Waymo’s size in 90 days, and the coverage is 690 square miles, including Round Rock and ...",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-26",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-27"
-        },
-        {
-          "url": "https://x.com/TheTeslaBull/status/2136827007358968211",
-          "title": "WAYMO AUSTIN IS GETTING CRUSHED BY ROBOTAXI 151.3 vs 690.1 Waymo's Austin robotaxi area is 151.3 sq mi. Tesla's hit 690.1 sq mi on Dec 2, reaching Rou...",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-26",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-27"
-        },
-        {
-          "url": "https://x.com/wanojer/status/2136835008551895090",
-          "title": "Tesla's Austin Robotaxi zone is now 4.6x larger than Waymo's, turning the city into the largest driverless service area in the U.S. - Expanding 56% fr...",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-26",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-27"
-        },
-        {
-          "url": "https://x.com/jlambert/status/2136849189128606170",
-          "title": "Re Tesla started taking riders in Austin on June 22, 2025, and opened its pedal-free, steering-wheel-free Cybercab to public riders there on September...",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-26",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-27"
-        },
-        {
-          "url": "https://x.com/Mike_the_Elder/status/2135774555616530460",
-          "title": "Re @Sublux8tor @niccruzpatane @Tesla @MattHolm3 Posting a lot about Cybercab/Robotaxi right now because it directly impacts me. When it launched in Ro",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-24",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/RoboRiderRobo/status/2135777643844755653",
-          "title": "Re @ana_analytics_ Maybe after the holidays. It was an unfortunate time to have both the Miami and Round Rock incident at this time of the year.",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-24",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/spiredthunder1/status/2135791951202885752",
-          "title": "Just tried to get a cybercab ride from round rock to south austin. Car showed up on time but wouldnt let me start the ride. Support team was fast and ",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-24",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/neuralloot/status/2135818509385085291",
-          "title": "Re How it works: Austin buyer Matt Holm tapped a button in his phone app on Dec 23 after signing delivery paperwork, and the gold two-seat Cybercab dr",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-24",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/hu15110711/status/2135822298640941489",
-          "title": "Re @beedoh30 @StockSavvyShay On December 15, 2026, an unoccupied Tesla Cybercab robotaxi crashed into a barrier/guardrail end cap on RM 620 in Round R",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-24",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/WorldlyReviewer/status/2135841692679045216",
-          "title": "Idk if it is the charge level but Matt’s Cybercab can’t make it to IKEA in round rock. But my robotaxi app lets me book a ride. This is interesting",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-24",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/Mike_the_Elder/status/2135845920596242783",
-          "title": "Re @nicopico5 I've been in a Cybercab doing 60+ on a frontage road in Round Rock as well. Not any more though. Thats the point. This has only happened",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-24",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/Mike_the_Elder/status/2135849429680701626",
-          "title": "Re @JustThink65 @DontStopTheFox Indeed. FSD is spectacular. It still needs help sometimes, but it is light years ahead of the earlier releases. V15 es",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-24",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/JustThink65/status/2135850662676295900",
-          "title": "Re @Mike_the_Elder @DontStopTheFox The police have reviewed the Tesla dashcam footage. No ticket was given. The Cybercab was not at fault and was avoi",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-24",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友称警方已看过视频、认定 Cybercab 无责；未见警方或媒体证实",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/BradMunchen/status/2135859177239244899",
-          "title": "Bro has no proof but chooses to adjudicate the Cybercab crash in Round Rock, Texas, last week. $TSLA fanboys will throw their mothers under the bus to",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-24",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/teslainvest_01/status/2135865623876186589",
-          "title": "A gold Cybercab pulls up outside Lustre Pearl East in East Austin with its butterfly door up and delivery mats still inside, then zooms out to show th",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-24",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/doghimself1/status/2135873025849360724",
-          "title": "Re @wholemars C: Federal regulators haven't accepted that it's street-legal. NHTSA is investigating and could issue recalls or require modifications. ",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-24",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/beedoh30/status/2135875594608865538",
-          "title": "Re @hu15110711 @StockSavvyShay Police findings: Round Rock Police Department (RRPD) said preliminary findings indicate the Cybercab took \"evasive acti",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-24",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/D1RKJVNG3N/status/2135490507233169448",
-          "title": "Re @therestofusYT @faznet 15. Dez. 2026: Ein Cybercab crashte in Round Rock in eine Leitplanke; Tesla setzte den Betrieb in Round Rock und Pflugervill",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-23",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://x.com/karnetas/status/2135538411226419338",
-          "title": "Re @BradMunchen Wouldn’t be surprised if true. (F)@elonmusk is scared. He’s ashamed. As he should be. @Tesla #robotaxi is failing and has stopped op..",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-23",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://x.com/chandernavani/status/2135568701290369333",
-          "title": "Lightest volume in 52 weeks for Tesla. Tesla traded about 0.4 times a usual day after suspending robotaxi service in Round Rock, Texas following a Cyb",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-23",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://x.com/karnetas/status/2135604821755592715",
-          "title": "Re @latimes It’s already been testing in N CA. And no, after the crashes in the last couple days, like Round Rock, TX and halting robotaxi service th.",
-          "source": "X 搜索 · Robotaxi Round Rock",
-          "published_at": "2026-12-23",
-          "signal": "context",
-          "in_daily": false,
-          "note": "网友说法、转载与汇总，无官方新信息",
-          "first_seen": "2026-12-24"
         }
       ]
     },
@@ -2478,6 +2486,16 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-29",
+      "summary": "12月28日，X @RobotaxiRadar 公布警方报告节选：唯一列明因素为「不安全变道」，未将此前的「规避动作」列为结论；Tesla 代表告诉警方录像显示没有其他车辆涉及，目击者则称有皮卡变道。调查已结束、未开罚单（媒体未见报告全文）——已收进日报",
+      "signal": "official",
+      "url": "https://eletric-vehicles.com/tesla/tesla-cybercab-made-unsafe-lane-change-in-texas-crash-police-report-says/",
+      "judgment_changed": false,
+      "topic_id": "event-cybercab-roundrock",
+      "topic_title": "事件跟踪：Cybercab 朗德罗克撞护栏",
+      "signal_label": "官方"
+    },
     {
       "date": "2026-12-28",
       "summary": "12月27日，网友称奥斯汀一段约25分钟的 Robotaxi 行程因绕路变为1小时5分钟，推测仍与避开45 mph以上道路有关；Tesla 未说明——已收进日报",

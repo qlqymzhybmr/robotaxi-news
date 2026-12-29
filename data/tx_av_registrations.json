@@ -3,7 +3,7 @@
   "companies": {
     "Waymo": {
       "latest": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "total": 1615,
         "by_model": {
           "?": 1615
@@ -3728,12 +3728,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-29",
+          "total": 1615,
+          "by_model": {
+            "?": 1615
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Tesla Robotaxi": {
       "latest": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "total": 2862,
         "by_model": {
           "?": 2862
@@ -10077,12 +10090,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-29",
+          "total": 2862,
+          "by_model": {
+            "?": 2862
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Avride": {
       "latest": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "total": 344,
         "by_model": {
           "?": 344
@@ -11761,12 +11787,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-29",
+          "total": 344,
+          "by_model": {
+            "?": 344
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Aurora": {
       "latest": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "total": 91,
         "by_model": {
           "?": 91
@@ -13290,12 +13329,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-29",
+          "total": 91,
+          "by_model": {
+            "?": 91
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Gatik AI": {
       "latest": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "total": 64,
         "by_model": {
           "?": 64
@@ -14743,12 +14795,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-29",
+          "total": 64,
+          "by_model": {
+            "?": 64
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Nuro": {
       "latest": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "total": 47,
         "by_model": {
           "?": 47
@@ -16179,12 +16244,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-29",
+          "total": 47,
+          "by_model": {
+            "?": 47
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Zoox": {
       "latest": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "total": 173,
         "by_model": {
           "?": 173
@@ -17957,12 +18035,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-29",
+          "total": 173,
+          "by_model": {
+            "?": 173
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Kodiak Robotics": {
       "latest": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "total": 36,
         "by_model": {
           "?": 36
@@ -19408,12 +19499,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-29",
+          "total": 36,
+          "by_model": {
+            "?": 36
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Torc Robotics": {
       "latest": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "total": 32,
         "by_model": {
           "?": 32
@@ -20829,12 +20933,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-29",
+          "total": 32,
+          "by_model": {
+            "?": 32
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "May Mobility": {
       "latest": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "total": 22,
         "by_model": {
           "?": 22
@@ -22191,12 +22308,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-29",
+          "total": 22,
+          "by_model": {
+            "?": 22
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Waabi Logistics": {
       "latest": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "total": 21,
         "by_model": {
           "?": 21
@@ -23661,12 +23791,25 @@
             "added_by_model": {},
             "removed_count": 0
           }
+        },
+        {
+          "date": "2026-12-29",
+          "total": 21,
+          "by_model": {
+            "?": 21
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
         }
       ]
     },
     "Bot Auto TX": {
       "latest": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "total": 14,
         "by_model": {
           "?": 14
@@ -25009,6 +25152,19 @@
         },
         {
           "date": "2026-12-28",
+          "total": 14,
+          "by_model": {
+            "?": 14
+          },
+          "added_vins": [],
+          "removed_vins": [],
+          "delta": {
+            "added_by_model": {},
+            "removed_count": 0
+          }
+        },
+        {
+          "date": "2026-12-29",
           "total": 14,
           "by_model": {
             "?": 14

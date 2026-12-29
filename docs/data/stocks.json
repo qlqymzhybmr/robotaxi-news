@@ -1,6 +1,161 @@
 {
   "days": [
     {
+      "date": "2026-12-29",
+      "generated_at": "2026-12-29T09:30:27+08:00",
+      "rows": [
+        {
+          "name": "Uber",
+          "symbol": "UBER",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-28",
+          "close": 60.86,
+          "prev_close": 61.67,
+          "change_pct": -1.31,
+          "change_5d_pct": 1.72,
+          "volume_ratio": 0.7,
+          "index": "纳指",
+          "index_change_pct": -0.38,
+          "excess_pct": -0.93,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        },
+        {
+          "name": "Lyft",
+          "symbol": "LYFT",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-28",
+          "close": 15.99,
+          "prev_close": 16.22,
+          "change_pct": -1.42,
+          "change_5d_pct": 7.17,
+          "volume_ratio": 0.78,
+          "index": "纳指",
+          "index_change_pct": -0.38,
+          "excess_pct": -1.04,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        },
+        {
+          "name": "小马智行",
+          "symbol": "PONY",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-28",
+          "close": 2.855,
+          "prev_close": 3.04,
+          "change_pct": -6.09,
+          "change_5d_pct": -0.52,
+          "volume_ratio": 1.17,
+          "index": "中概互联网ETF(KWEB)",
+          "index_change_pct": -2.35,
+          "excess_pct": -3.74,
+          "new_session": true,
+          "needs_attribution": true,
+          "flags": [
+            "单日 -6.09%"
+          ],
+          "attribution": {
+            "summary": "随板块下跌。12月28日 KWEB -2.35%，此前收盘的港股恒生科技指数 -3.48%；同业文远知行美股 -1.61%，跌幅小于小马。检索未见小马当日公告或评级调整，相对 KWEB 多跌的 3.74 个百分点未找到明确原因。",
+            "category": "板块/宏观",
+            "confidence": "中",
+            "sources": [
+              {
+                "title": "FX168：恒指12月28日收跌1.38%，恒生科技指数跌3.48%",
+                "url": "https://www.fx168news.com/express/fastnews/1492005"
+              },
+              {
+                "title": "Tickeron：Why Is Pony AI Inc. (PONY) Stock Down -5.92% Today?（2026-12-28）",
+                "url": "https://tickeron.com/blogs/why-is-pony-ai-inc-pony-stock-down-5-92-today-79453/"
+              }
+            ],
+            "written_at": "2026-12-29"
+          }
+        },
+        {
+          "name": "小马智行",
+          "symbol": "2026.HK",
+          "market": "港股",
+          "currency": "HKD",
+          "session": "2026-12-28",
+          "close": 22.34,
+          "prev_close": 23.62,
+          "change_pct": -5.42,
+          "change_5d_pct": 1.55,
+          "volume_ratio": 0.96,
+          "index": "恒指",
+          "index_change_pct": null,
+          "excess_pct": null,
+          "new_session": true,
+          "needs_attribution": true,
+          "flags": [
+            "单日 -5.42%"
+          ],
+          "attribution": {
+            "summary": "随板块下跌。12月28日恒生科技指数 -3.48%、恒指 -1.38%，芯片和汽车股普跌；同业文远知行港股 -3.92%，地平线 -4.83%、黑芝麻 -8.80%。检索未见小马当日公告。",
+            "category": "板块/宏观",
+            "confidence": "中",
+            "sources": [
+              {
+                "title": "FX168：恒指12月28日收跌1.38%，恒生科技指数跌3.48%",
+                "url": "https://www.fx168news.com/express/fastnews/1492005"
+              },
+              {
+                "title": "Tickeron：Why Is Pony AI Inc. (PONY) Stock Down -5.92% Today?（2026-12-28）",
+                "url": "https://tickeron.com/blogs/why-is-pony-ai-inc-pony-stock-down-5-92-today-79453/"
+              }
+            ],
+            "written_at": "2026-12-29"
+          }
+        },
+        {
+          "name": "文远知行",
+          "symbol": "WRD",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-28",
+          "close": 3.06,
+          "prev_close": 3.11,
+          "change_pct": -1.61,
+          "change_5d_pct": -0.65,
+          "volume_ratio": 0.64,
+          "index": "中概互联网ETF(KWEB)",
+          "index_change_pct": -2.35,
+          "excess_pct": 0.74,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        },
+        {
+          "name": "文远知行",
+          "symbol": "0800.HK",
+          "market": "港股",
+          "currency": "HKD",
+          "session": "2026-12-28",
+          "close": 7.84,
+          "prev_close": 8.16,
+          "change_pct": -3.92,
+          "change_5d_pct": 4.05,
+          "volume_ratio": 0.72,
+          "index": "恒指",
+          "index_change_pct": null,
+          "excess_pct": null,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        }
+      ],
+      "errors": []
+    },
+    {
       "date": "2026-12-28",
       "generated_at": "2026-12-28T09:30:20+08:00",
       "rows": [
