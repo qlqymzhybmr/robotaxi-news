@@ -2210,6 +2210,66 @@
       "in_daily": false,
       "note": "综合早报，无智驾芯片新信息",
       "first_seen": "2026-12-28"
+    },
+    {
+      "url": "https://cj.sina.com.cn/articles/view/7879996029/1d5af327d06801gpgv",
+      "title": "极睿智芯独立后，小鹏现有车型的芯片供应和OTA升级会受影响吗？",
+      "source": "cj.sina.com.cn",
+      "published_at": "2026-12-29",
+      "signal": "context",
+      "in_daily": false,
+      "note": "小鹏极睿智芯 FAQ 稿，重提 T100/T200 已获 CCATS，无新进展",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "url": "https://www.csis.org/analysis/chips-and-minerals-limits-us-china-economic-statecraft",
+      "title": "Chips and Minerals: The Limits of U.S.-China Economic Statecraft",
+      "source": "csis.org",
+      "published_at": "2026-12-29",
+      "signal": "context",
+      "in_daily": false,
+      "note": "CSIS 分析，原文 403，按标题判断",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "url": "https://cj.sina.com.cn/articles/view/1961718870/74ed745602001k21p",
+      "title": "331票对0票后，中国智驾最需要补的一课",
+      "source": "cj.sina.com.cn",
+      "published_at": "2026-12-29",
+      "signal": "context",
+      "in_daily": false,
+      "note": "评论稿：汇总 S.6088、11-19 新规与各家 CCATS 状态，无新披露",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "url": "https://www.nbcnews.com/tech/tech-news/effort-track-americas-powerful-ai-chips-bill-law-export-rcna616286",
+      "title": "Inside the race to track America’s most powerful AI chips",
+      "source": "nbcnews.com",
+      "published_at": "2026-12-29",
+      "signal": "context",
+      "in_daily": false,
+      "note": "先进 AI 芯片位置追踪条款，不涉车规智驾芯片",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "url": "https://www.techtimes.com/articles/333126/20261229/nand-flash-prices-face-deeper-3-8-drop-us-chip-rule-curbs-chinese-server-buying.htm",
+      "title": "NAND Flash Prices Face Deeper 3% to 8% Drop as US Chip Rule Curbs Chinese Server Buying",
+      "source": "Tech Times",
+      "published_at": "2026-12-30",
+      "signal": "context",
+      "in_daily": false,
+      "note": "TrendForce 下调 NAND 合约价预期，不涉车规智驾芯片",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "url": "https://www.tmtpost.com/8257124.html",
+      "title": "Edge AI Daily 早报（12月30日）",
+      "source": "钛媒体 最新",
+      "published_at": "2026-12-30",
+      "signal": "context",
+      "in_daily": false,
+      "note": "综合早报，无智驾芯片新信息",
+      "first_seen": "2026-12-30"
     }
   ],
   "updates": [

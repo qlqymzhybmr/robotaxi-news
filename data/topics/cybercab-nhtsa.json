@@ -699,6 +699,16 @@
       "in_daily": false,
       "note": "首辆个人版交付的转载，按标题判断，NHTSA 审查无新进展",
       "first_seen": "2026-12-26"
+    },
+    {
+      "url": "https://www.slashgear.com/2359490/first-tesla-cybercab-delivered/",
+      "title": "A Tesla Cybercab Has Been Delivered To Its First Customer, Ignoring Bad Press & Safety Concerns",
+      "source": "slashgear.com",
+      "published_at": "2026-12-29",
+      "signal": "context",
+      "in_daily": false,
+      "note": "首辆个人版交付的评论稿，NHTSA 审查无新进展",
+      "first_seen": "2026-12-30"
     }
   ]
 }
