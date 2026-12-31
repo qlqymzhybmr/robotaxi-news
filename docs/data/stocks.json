@@ -1,6 +1,141 @@
 {
   "days": [
     {
+      "date": "2026-12-31",
+      "generated_at": "2026-12-31T09:30:31+08:00",
+      "rows": [
+        {
+          "name": "Uber",
+          "symbol": "UBER",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-30",
+          "close": 58.27,
+          "prev_close": 58.86,
+          "change_pct": -1.0,
+          "change_5d_pct": -4.35,
+          "volume_ratio": 0.99,
+          "index": "纳指",
+          "index_change_pct": -0.83,
+          "excess_pct": -0.17,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        },
+        {
+          "name": "Lyft",
+          "symbol": "LYFT",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-30",
+          "close": 15.42,
+          "prev_close": 15.65,
+          "change_pct": -1.47,
+          "change_5d_pct": -0.9,
+          "volume_ratio": 0.74,
+          "index": "纳指",
+          "index_change_pct": -0.83,
+          "excess_pct": -0.64,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        },
+        {
+          "name": "小马智行",
+          "symbol": "PONY",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-30",
+          "close": 2.68,
+          "prev_close": 2.79,
+          "change_pct": -3.94,
+          "change_5d_pct": -7.27,
+          "volume_ratio": 1.77,
+          "index": "中概互联网ETF(KWEB)",
+          "index_change_pct": -0.55,
+          "excess_pct": -3.39,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        },
+        {
+          "name": "小马智行",
+          "symbol": "2026.HK",
+          "market": "港股",
+          "currency": "HKD",
+          "session": "2026-12-30",
+          "close": 21.44,
+          "prev_close": 22.18,
+          "change_pct": -3.34,
+          "change_5d_pct": -8.92,
+          "volume_ratio": 1.08,
+          "index": "恒指",
+          "index_change_pct": null,
+          "excess_pct": null,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        },
+        {
+          "name": "文远知行",
+          "symbol": "WRD",
+          "market": "美股",
+          "currency": "USD",
+          "session": "2026-12-30",
+          "close": 2.88,
+          "prev_close": 3.07,
+          "change_pct": -6.19,
+          "change_5d_pct": -5.88,
+          "volume_ratio": 0.81,
+          "index": "中概互联网ETF(KWEB)",
+          "index_change_pct": -0.55,
+          "excess_pct": -5.64,
+          "new_session": true,
+          "needs_attribution": true,
+          "flags": [
+            "单日 -6.19%",
+            "跑输大盘 -5.64 个百分点"
+          ],
+          "attribution": {
+            "summary": "12月30日 WRD -6.19%，同类股 PONY -3.94%，对照指数 KWEB 仅 -0.55%，板块指数不能解释跌幅；成交量为20日均量0.81倍，未放量。未查到公司公告、评级调整或合作变动，Tickeron 也称未找到可核实的消息面催化，推测与自动驾驶股避险和流动性偏低有关。",
+            "category": "未找到明确原因",
+            "confidence": "低",
+            "sources": [
+              {
+                "title": "Tickeron 2026-12-30 Why Is WeRide Inc. (WRD) Stock Down -6.84% Today?（盘中稿）",
+                "url": "https://tickeron.com/blogs/why-is-weride-inc-wrd-stock-down-6-84-today-82458/"
+              }
+            ],
+            "written_at": "2026-12-31"
+          }
+        },
+        {
+          "name": "文远知行",
+          "symbol": "0800.HK",
+          "market": "港股",
+          "currency": "HKD",
+          "session": "2026-12-30",
+          "close": 7.88,
+          "prev_close": 7.925,
+          "change_pct": -0.57,
+          "change_5d_pct": -3.49,
+          "volume_ratio": 0.78,
+          "index": "恒指",
+          "index_change_pct": null,
+          "excess_pct": null,
+          "new_session": true,
+          "needs_attribution": false,
+          "flags": [],
+          "attribution": null
+        }
+      ],
+      "errors": []
+    },
+    {
       "date": "2026-12-30",
       "generated_at": "2026-12-30T09:30:21+08:00",
       "rows": [

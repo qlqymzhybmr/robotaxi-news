@@ -122,11 +122,11 @@
     },
     {
       "question": "服务什么时候恢复？",
-      "answer": "部分恢复：Drive Tesla Canada 12-20 10:41 EST 据 12-19 网友叫车截图称朗德罗克 Cybercab、Model Y 均可再预约，\"some areas remain inaccessible\"（未列范围）；普夫卢格维尔未提及；Tesla 未说明。12-21 X @RobotaxiRadar 称奥斯汀仍避开 45+ mph 道路、圣安东尼奥行程绕开主干道；12-21 网友称朗德罗克与北奥斯汀服务恢复、路线仍不理想，另有网友称普夫卢格维尔、朗德罗克及哈托部分区域仍封锁（说法不一，Tesla 未说明）；12-21 起网友目击带安全员的 Cybercab 在朗德罗克 RM 620 附近测试；12-27 网友称奥斯汀仍有大幅绕路（约 25 分钟行程变 1 小时 5 分钟），推测与 45+ mph 限制有关；12-28 网友称朗德罗克所试上车点均显示 Unavailable，另有网友称圣安东尼奥 Huebner Rd 等沿线多个目的地不可达（未证实）；12-29 网友称朗德罗克 RM 620 附近仍显示 \"Pickup location not reachable\"，另有网友称 183 与 I-35 之间叫不到车、两侧以外可用（未证实，Tesla 未说明）",
+      "answer": "部分恢复：Drive Tesla Canada 12-20 10:41 EST 据 12-19 网友叫车截图称朗德罗克 Cybercab、Model Y 均可再预约，\"some areas remain inaccessible\"（未列范围）；普夫卢格维尔未提及；Tesla 未说明。12-21 X @RobotaxiRadar 称奥斯汀仍避开 45+ mph 道路、圣安东尼奥行程绕开主干道；12-21 网友称朗德罗克与北奥斯汀服务恢复、路线仍不理想，另有网友称普夫卢格维尔、朗德罗克及哈托部分区域仍封锁（说法不一，Tesla 未说明）；12-21 起网友目击带安全员的 Cybercab 在朗德罗克 RM 620 附近测试；12-27 网友称奥斯汀仍有大幅绕路（约 25 分钟行程变 1 小时 5 分钟），推测与 45+ mph 限制有关；12-28 网友称朗德罗克所试上车点均显示 Unavailable，另有网友称圣安东尼奥 Huebner Rd 等沿线多个目的地不可达（未证实）；12-29 网友称朗德罗克 RM 620 附近仍显示 \"Pickup location not reachable\"，另有网友称 183 与 I-35 之间叫不到车、两侧以外可用（未证实，Tesla 未说明）；12-30 网友称朗德罗克 183 与 I-35 之间此前两天叫不到车，恢复可预约后须步行 2 小时到上车点（未证实，Tesla 未说明）",
       "status": "open",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "basis": "X 网友说法",
-      "url": "https://x.com/nocontextmode25/status/2137927516564136304"
+      "url": "https://x.com/Mike_the_Elder/status/2138096381222953468"
     },
     {
       "question": "NHTSA SGO 报告怎么写（模式、车速、伤情）？",
@@ -249,6 +249,14 @@
       "source": "X @nocontextmode25、@Mike_the_Elder（网友说法）",
       "url": "https://x.com/nocontextmode25/status/2137927516564136304",
       "verified": "secondhand"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "网友称朗德罗克 183 与 I-35 之间此前两天叫不到车，恢复可预约后须步行 2 小时到上车点（未证实，Tesla 未说明）",
+      "signal": "service",
+      "source": "X @Mike_the_Elder（网友说法）",
+      "url": "https://x.com/Mike_the_Elder/status/2138096381222953468",
+      "verified": "secondhand"
     }
   ],
   "updates": [
@@ -295,6 +303,13 @@
       "summary": "12月29日，网友称朗德罗克部分区域仍叫不到 Robotaxi（RM 620 附近、183 与 I-35 之间），Tesla 未说明；警方报告方面只有转述，无新官方信息",
       "signal": "service",
       "url": "https://x.com/nocontextmode25/status/2137927516564136304",
+      "judgment_changed": false
+    },
+    {
+      "date": "2026-12-31",
+      "summary": "12月30日（北京时间），网友称朗德罗克 183 与 I-35 之间恢复可预约，但须步行 2 小时到上车点，Tesla 未说明；警方和 NHTSA 无新信息——已收进日报",
+      "signal": "service",
+      "url": "https://x.com/Mike_the_Elder/status/2138096381222953468",
       "judgment_changed": false
     }
   ],
@@ -2628,6 +2643,86 @@
       "in_daily": false,
       "note": "同一警方报告的转述或评论",
       "first_seen": "2026-12-30"
+    },
+    {
+      "url": "https://x.com/Mike_the_Elder/status/2138096381222953468",
+      "title": "Please tell me this is a joke @robotaxi !! The last two days I've seen zero service in Round Rock between 183 and I35. Now I can book, but with a TWO ...",
+      "source": "X 搜索 · Robotaxi Round Rock",
+      "published_at": "2026-12-30",
+      "signal": "service",
+      "in_daily": true,
+      "note": "网友反映上车点过远",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "url": "https://x.com/Mike_the_Elder/status/2138100980562399535",
+      "title": "Re I can understand his point of view though. Now is a terrible time to take delivery of a personal Cybercab. The wreck in Round Rock has severely com...",
+      "source": "X 搜索 · Cybercab Round Rock",
+      "published_at": "2026-12-30",
+      "signal": "context",
+      "in_daily": false,
+      "note": "同一事故的转述或评论",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "url": "https://x.com/warrenwhite123/status/2138116723014520862",
+      "title": "Re Page 5 of 8 ━━━━━━━━━━━━ 📈 $TSLA INVESTOR PAGE (2) ━━━━━━━━━━━━ Analyst watch, Q4 deliveries, 𝕏 talk, SEC, Cybercab &...",
+      "source": "X 搜索 · Cybercab Round Rock",
+      "published_at": "2026-12-30",
+      "signal": "context",
+      "in_daily": false,
+      "note": "同一事故的转述或评论",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "url": "https://x.com/bradknowles/status/2138134243561611594",
+      "title": "What the Round Rock Cybercab police report reveals about the barrier crash https://buff.ly/lk42ihj",
+      "source": "X 搜索 · Cybercab Round Rock",
+      "published_at": "2026-12-30",
+      "signal": "context",
+      "in_daily": false,
+      "note": "同一事故的转述或评论",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "url": "https://x.com/prime0319/status/2138137445187424739",
+      "title": "Re @donerkebab7 @MRpoproppo @RobotaxiRadar Cybercab has just been suspended in Round Rock, what does that say?",
+      "source": "X 搜索 · Cybercab Round Rock",
+      "published_at": "2026-12-30",
+      "signal": "context",
+      "in_daily": false,
+      "note": "同一事故的转述或评论",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "url": "https://x.com/Kisalay_/status/2138160658575130808",
+      "title": "On Dec 15, a Tesla Cybercab with nobody inside tried to take an exit in Round Rock, Texas, and drove into a crash barrier instead. It happened at 9:55...",
+      "source": "X 搜索 · Cybercab Round Rock",
+      "published_at": "2026-12-30",
+      "signal": "context",
+      "in_daily": false,
+      "note": "同一事故的转述或评论",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "url": "https://x.com/johnsmithtwxz/status/2138317285433483266",
+      "title": "Re @Sublux8tor @fsdneedslidar Tesla Robotaxi doesn't go on roads with above 45mph speed limit because crashed in Round Rock TX, similar problem, can't...",
+      "source": "X 搜索 · Robotaxi Round Rock",
+      "published_at": "2026-12-31",
+      "signal": "context",
+      "in_daily": false,
+      "note": "同一事故的转述或评论",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "url": "https://x.com/nymbusjp/status/2138370774939685366",
+      "title": "It is possible that Tesla is not perfectly scaling exponentially but by \"steps\" when they deploy a new batch of Cybercabs. Nevertheless, JC’s observa...",
+      "source": "X 搜索 · Cybercab Round Rock",
+      "published_at": "2026-12-31",
+      "signal": "context",
+      "in_daily": false,
+      "note": "同一事故的转述或评论",
+      "first_seen": "2026-12-31"
     }
   ]
 }

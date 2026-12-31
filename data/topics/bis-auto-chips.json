@@ -2270,6 +2270,46 @@
       "in_daily": false,
       "note": "综合早报，无智驾芯片新信息",
       "first_seen": "2026-12-30"
+    },
+    {
+      "url": "https://kalkinemedia.com/us/stocks/technology/baidu-nasdaqbidu-falls-on-the-nasdaq-composite-as-chinese-adrs-react-to-the-us-chip-law",
+      "title": "Baidu (NASDAQ:BIDU) Falls on the Nasdaq Composite as Chinese ADRs React to the US Chip Law",
+      "source": "kalkinemedia.com",
+      "published_at": "2026-12-30",
+      "signal": "context",
+      "in_daily": false,
+      "note": "评论或股价稿，无智驾芯片新信息",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "url": "https://www.tmtpost.com/8258223.html",
+      "title": "中国十年前买的光刻机，美国不让修？",
+      "source": "钛媒体 最新",
+      "published_at": "2026-12-30",
+      "signal": "context",
+      "in_daily": false,
+      "note": "评论或股价稿，无智驾芯片新信息",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20261230A0HN7I00",
+      "title": "美国半导体管制新规，改写中国智驾成本曲线",
+      "source": "news.qq.com",
+      "published_at": "2026-12-30",
+      "signal": "context",
+      "in_daily": false,
+      "note": "《财经》专栏综述：台积电、三星暂停部分未获许可订单等均为已有信息，无新增审批事实",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+      "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know.",
+      "source": "cbsnews.com",
+      "published_at": "2026-12-30",
+      "signal": "context",
+      "in_daily": false,
+      "note": "法案 2027-01-01 成为法律，针对先进 AI 芯片，未提及车规智驾芯片；12-27 已记",
+      "first_seen": "2026-12-31"
     }
   ],
   "updates": [

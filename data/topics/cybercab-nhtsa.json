@@ -709,6 +709,26 @@
       "in_daily": false,
       "note": "首辆个人版交付的评论稿，NHTSA 审查无新进展",
       "first_seen": "2026-12-30"
+    },
+    {
+      "url": "https://electrek.co/2026/12/30/tesla-cybercab-mkbhd-no-highways-28-degrees/",
+      "title": "Tesla Cybercab won't drive on highways or below 28°F, MKBHD says",
+      "source": "Electrek",
+      "published_at": "2026-12-30",
+      "signal": "context",
+      "in_daily": true,
+      "note": "个人版使用限制（不上高速、50 mph、大雨、28°F）；NHTSA 审查无新进展",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "url": "https://www.caixin.com/2026-12-31/102520783.html",
+      "title": "T早报｜华为预计2026年销售收入破万亿元；美团外卖、淘宝闪购被罚款；市场监管总局规范外卖平台补贴",
+      "source": "财新 最新",
+      "published_at": "2026-12-31",
+      "signal": "context",
+      "in_daily": false,
+      "note": "综合早报，无 NHTSA 新信息",
+      "first_seen": "2026-12-31"
     }
   ]
 }

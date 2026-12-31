@@ -765,6 +765,21 @@
       "city": "Philadelphia PA",
       "site": "phillyvoice.com",
       "name": "PhillyVoice"
+    },
+    {
+      "city": "Boston MA",
+      "site": "bostonglobe.com",
+      "name": "Boston Globe"
+    },
+    {
+      "city": "Boston MA",
+      "site": "wbur.org",
+      "name": "WBUR NPR Boston"
+    },
+    {
+      "city": "Boston MA",
+      "site": "wcvb.com",
+      "name": "WCVB ABC Boston"
     }
   ],
   "Tesla": [
@@ -1082,6 +1097,21 @@
       "city": "Orlando FL",
       "site": "bizjournals.com",
       "name": "Orlando Business Journal"
+    },
+    {
+      "city": "Boston MA",
+      "site": "bostonglobe.com",
+      "name": "Boston Globe"
+    },
+    {
+      "city": "Boston MA",
+      "site": "wbur.org",
+      "name": "WBUR NPR Boston"
+    },
+    {
+      "city": "Boston MA",
+      "site": "wcvb.com",
+      "name": "WCVB ABC Boston"
     }
   ],
   "Aurora Innovation": [
