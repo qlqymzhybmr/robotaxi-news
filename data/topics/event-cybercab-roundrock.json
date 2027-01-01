@@ -122,11 +122,11 @@
     },
     {
       "question": "服务什么时候恢复？",
-      "answer": "部分恢复：Drive Tesla Canada 12-20 10:41 EST 据 12-19 网友叫车截图称朗德罗克 Cybercab、Model Y 均可再预约，\"some areas remain inaccessible\"（未列范围）；普夫卢格维尔未提及；Tesla 未说明。12-21 X @RobotaxiRadar 称奥斯汀仍避开 45+ mph 道路、圣安东尼奥行程绕开主干道；12-21 网友称朗德罗克与北奥斯汀服务恢复、路线仍不理想，另有网友称普夫卢格维尔、朗德罗克及哈托部分区域仍封锁（说法不一，Tesla 未说明）；12-21 起网友目击带安全员的 Cybercab 在朗德罗克 RM 620 附近测试；12-27 网友称奥斯汀仍有大幅绕路（约 25 分钟行程变 1 小时 5 分钟），推测与 45+ mph 限制有关；12-28 网友称朗德罗克所试上车点均显示 Unavailable，另有网友称圣安东尼奥 Huebner Rd 等沿线多个目的地不可达（未证实）；12-29 网友称朗德罗克 RM 620 附近仍显示 \"Pickup location not reachable\"，另有网友称 183 与 I-35 之间叫不到车、两侧以外可用（未证实，Tesla 未说明）；12-30 网友称朗德罗克 183 与 I-35 之间此前两天叫不到车，恢复可预约后须步行 2 小时到上车点（未证实，Tesla 未说明）",
+      "answer": "部分恢复：Drive Tesla Canada 12-20 10:41 EST 据 12-19 网友叫车截图称朗德罗克 Cybercab、Model Y 均可再预约，\"some areas remain inaccessible\"（未列范围）；普夫卢格维尔未提及；Tesla 未说明。12-21 X @RobotaxiRadar 称奥斯汀仍避开 45+ mph 道路、圣安东尼奥行程绕开主干道；12-21 网友称朗德罗克与北奥斯汀服务恢复、路线仍不理想，另有网友称普夫卢格维尔、朗德罗克及哈托部分区域仍封锁（说法不一，Tesla 未说明）；12-21 起网友目击带安全员的 Cybercab 在朗德罗克 RM 620 附近测试；12-27 网友称奥斯汀仍有大幅绕路（约 25 分钟行程变 1 小时 5 分钟），推测与 45+ mph 限制有关；12-28 网友称朗德罗克所试上车点均显示 Unavailable，另有网友称圣安东尼奥 Huebner Rd 等沿线多个目的地不可达（未证实）；12-29 网友称朗德罗克 RM 620 附近仍显示 \"Pickup location not reachable\"，另有网友称 183 与 I-35 之间叫不到车、两侧以外可用（未证实，Tesla 未说明）；12-30 网友称朗德罗克 183 与 I-35 之间此前两天叫不到车，恢复可预约后须步行 2 小时到上车点（未证实，Tesla 未说明）；1-1（北京时间）网友称朗德罗克服务好转、路线有变化但尚未恢复正常，另有网友称叫车显示等待 20–30 分钟（未证实，Tesla 未说明）",
       "status": "open",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "basis": "X 网友说法",
-      "url": "https://x.com/Mike_the_Elder/status/2138096381222953468"
+      "url": "https://x.com/Mike_the_Elder/status/2138682093408502091"
     },
     {
       "question": "NHTSA SGO 报告怎么写（模式、车速、伤情）？",
@@ -257,6 +257,14 @@
       "source": "X @Mike_the_Elder（网友说法）",
       "url": "https://x.com/Mike_the_Elder/status/2138096381222953468",
       "verified": "secondhand"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "网友称朗德罗克 Robotaxi 服务好转、路线有变化，带方向盘和驾驶员的 Cybercab 测试车增多；另有网友称叫车显示等待 20–30 分钟（未证实，Tesla 未说明）",
+      "signal": "service",
+      "source": "X @Mike_the_Elder、@apostlejohn（网友说法）",
+      "url": "https://x.com/Mike_the_Elder/status/2138682093408502091",
+      "verified": "secondhand"
     }
   ],
   "updates": [
@@ -310,6 +318,13 @@
       "summary": "12月30日（北京时间），网友称朗德罗克 183 与 I-35 之间恢复可预约，但须步行 2 小时到上车点，Tesla 未说明；警方和 NHTSA 无新信息——已收进日报",
       "signal": "service",
       "url": "https://x.com/Mike_the_Elder/status/2138096381222953468",
+      "judgment_changed": false
+    },
+    {
+      "date": "2027-01-01",
+      "summary": "1月1日（北京时间），网友称朗德罗克 Robotaxi 服务好转但尚未恢复正常，另有网友称叫车显示等待 20–30 分钟；Tesla 未说明，警方和 NHTSA 无新信息",
+      "signal": "service",
+      "url": "https://x.com/Mike_the_Elder/status/2138682093408502091",
       "judgment_changed": false
     }
   ],
@@ -2723,6 +2738,36 @@
       "in_daily": false,
       "note": "同一事故的转述或评论",
       "first_seen": "2026-12-31"
+    },
+    {
+      "url": "https://x.com/Mike_the_Elder/status/2138682093408502091",
+      "title": "Things are definitely changing for @robotaxi up here in Round Rock, TX. For the better.",
+      "source": "X @Mike_the_Elder",
+      "published_at": "2027-01-01",
+      "signal": "service",
+      "in_daily": false,
+      "note": "网友称当地服务好转、路线有变化，带方向盘和驾驶员的测试车增多；未证实",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "url": "https://x.com/apostlejohn/status/2138718422024482900",
+      "title": "Robotaxi shows a 20-30 minute wait time in Round Rock Texas right now",
+      "source": "X @apostlejohn",
+      "published_at": "2027-01-01",
+      "signal": "service",
+      "in_daily": false,
+      "note": "网友称朗德罗克叫车显示等待 20–30 分钟；未证实",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "url": "https://x.com/kapualabs/status/2138602091908038954",
+      "title": "For #TSLA, this tail-risk brief separates regulatory scrutiny from proven failure",
+      "source": "X @kapualabs",
+      "published_at": "2026-12-31",
+      "signal": "context",
+      "in_daily": false,
+      "note": "投资评论，无新事实",
+      "first_seen": "2027-01-01"
     }
   ]
 }

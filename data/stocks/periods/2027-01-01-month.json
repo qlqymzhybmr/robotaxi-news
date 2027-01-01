@@ -1,0 +1,367 @@
+{
+  "date": "2027-01-01",
+  "kind": "month",
+  "label": "月度回顾",
+  "start": "2026-12-01",
+  "end": "2026-12-31",
+  "rows": [
+    {
+      "name": "Uber",
+      "symbol": "UBER",
+      "market": "美股",
+      "first_session": "2026-12-01",
+      "last_session": "2026-12-31",
+      "sessions": 22,
+      "base_close": 65.84,
+      "end_close": 58.37,
+      "return_pct": -11.35,
+      "high": 66.13,
+      "low": 57.61,
+      "best_day": [
+        "2026-12-18",
+        1.53
+      ],
+      "worst_day": [
+        "2026-12-15",
+        -4.35
+      ],
+      "index": "纳指",
+      "index_return_pct": 0.06,
+      "excess_pct": -11.41,
+      "attributions": []
+    },
+    {
+      "name": "Lyft",
+      "symbol": "LYFT",
+      "market": "美股",
+      "first_session": "2026-12-01",
+      "last_session": "2026-12-31",
+      "sessions": 22,
+      "base_close": 17.42,
+      "end_close": 15.51,
+      "return_pct": -10.96,
+      "high": 17.42,
+      "low": 14.11,
+      "best_day": [
+        "2026-12-24",
+        3.97
+      ],
+      "worst_day": [
+        "2026-12-08",
+        -6.89
+      ],
+      "index": "纳指",
+      "index_return_pct": 0.06,
+      "excess_pct": -11.02,
+      "attributions": [
+        {
+          "session": "2026-12-15",
+          "change_pct": -5.05,
+          "summary": "未找到 Lyft 当日个股消息。同日 Uber -4.35% 创 52 周新低，报道归因于特斯拉 Cybercab 在奥斯汀的车费远低于 Uber 加价时段报价（博主实测对比，差距近 70%）及欧盟成员国支持特斯拉辅助驾驶系统，引发对网约车定价压力的担忧（相关报道未提及 Lyft）；纳指当日 -0.87%（核心 PPI 超预期，道指 -1.62%）。此前 12 月 8 日 MoffettNathanson、12 月 11 日 Wells Fargo 已以 Robotaxi 竞争为由下调 Lyft 评级。",
+          "category": "关联事件"
+        },
+        {
+          "session": "2026-12-22",
+          "change_pct": 2.98,
+          "summary": "12月22日 LYFT +2.98%，纳指 -1.08%，UBER 同日 +0.83%；未查到 Lyft 当日公告、评级调整或合作消息，成交量为 20 日均量 0.98 倍，未放量。",
+          "category": "未找到明确原因"
+        }
+      ]
+    },
+    {
+      "name": "小马智行",
+      "symbol": "PONY",
+      "market": "美股",
+      "first_session": "2026-12-01",
+      "last_session": "2026-12-31",
+      "sessions": 22,
+      "base_close": 3.36,
+      "end_close": 2.84,
+      "return_pct": -15.48,
+      "high": 3.37,
+      "low": 2.68,
+      "best_day": [
+        "2026-12-21",
+        8.01
+      ],
+      "worst_day": [
+        "2026-12-15",
+        -7.67
+      ],
+      "index": "中概互联网ETF(KWEB)",
+      "index_return_pct": -0.5,
+      "excess_pct": -14.98,
+      "attributions": [
+        {
+          "session": "2026-12-11",
+          "change_pct": 6.25,
+          "summary": "主要随中概股板块普涨，未见公司层面消息。当日纳斯达克中国金龙指数涨超 2%、中概互联网 ETF（KWEB）涨 3.27%，市场归因于国际油价大幅回落等宏观因素；小马智行涨幅高出板块约 3 个百分点，此前港股 12 月 9 日跌至上市新低，存在超跌反弹成分。",
+          "category": "板块/宏观"
+        },
+        {
+          "session": "2026-12-15",
+          "change_pct": -7.67,
+          "summary": "未找到小马智行当日公告或公司消息。同日港股小马智行 -6.82%、文远知行 -7.07%，港股异动稿将智驾股齐跌与「特斯拉官网 FSD 监督版开放订阅地区名单已包含中国」相关联（特斯拉中国客服称未收到相关通知）；美股当日中概股普跌，纳斯达克中国金龙指数 -1.20%、KWEB -1.27%，WRD -4.46%。小马智行跌幅明显大于板块。",
+          "category": "关联事件"
+        },
+        {
+          "session": "2026-12-17",
+          "change_pct": 4.8,
+          "summary": "随美股科技股普涨：12月17日纳指 +4.14%（NVIDIA +11.9% 带动芯片股反弹），WRD 同日 +5.9%；KWEB 仅 +0.65%，故相对中概 ETF 超额。未见小马智行个股新消息。",
+          "category": "板块/宏观"
+        },
+        {
+          "session": "2026-12-21",
+          "change_pct": 8.01,
+          "summary": "12月21日美股随港股同步走高：小马港股当日 +10.6%，Tickeron 归因于 Verne 上周五宣布萨格勒布全无人测试由机场线扩至城区 100多公里道路（12/20 日报已收）；同日 KWEB +1.7%、WRD +2.3%，属个股消息叠加中概/Robotaxi 板块反弹。",
+          "category": "公司消息"
+        },
+        {
+          "session": "2026-12-22",
+          "change_pct": -6.77,
+          "summary": "12月22日回吐前一日 +8.0% 的大部分涨幅；港股科技股走弱（恒生科技指数 -2.66%）、小马港股 -3.3%、WRD -2.9%，属 Robotaxi 中概同向回落。KWEB 仅 +0.09%，板块不能完全解释；未查到小马当日利空，当日京津货运消息为正面。",
+          "category": "板块/宏观"
+        },
+        {
+          "session": "2026-12-28",
+          "change_pct": -6.09,
+          "summary": "随板块下跌。12月28日 KWEB -2.35%，此前收盘的港股恒生科技指数 -3.48%；同业文远知行美股 -1.61%，跌幅小于小马。检索未见小马当日公告或评级调整，相对 KWEB 多跌的 3.74 个百分点未找到明确原因。",
+          "category": "板块/宏观"
+        }
+      ]
+    },
+    {
+      "name": "小马智行",
+      "symbol": "2026.HK",
+      "market": "港股",
+      "first_session": "2026-12-01",
+      "last_session": "2026-12-31",
+      "sessions": 22,
+      "base_close": 27.48,
+      "end_close": 21.58,
+      "return_pct": -21.47,
+      "high": 26.28,
+      "low": 21.44,
+      "best_day": [
+        "2026-12-21",
+        10.64
+      ],
+      "worst_day": [
+        "2026-12-15",
+        -6.82
+      ],
+      "index": "恒指",
+      "index_return_pct": -0.56,
+      "excess_pct": -20.91,
+      "attributions": [
+        {
+          "session": "2026-12-14",
+          "change_pct": 8.97,
+          "summary": "12月14日港股汽车与智驾板块走强（恒指 +0.47%、恒生科技 +2.04%，同日文远知行港股 +5.76%、长城汽车涨约15%），券商点评把催化归于中央经济工作会议「优化消费品以旧换新」与特斯拉FSD（监督版）入华带动的智驾付费预期；未见小马智行当日公告或新业务消息，盘中报道仅复述其北上广深运营等背景。同日美股 PONY -1.96%，未延续。归为随板块。",
+          "category": "板块/宏观"
+        },
+        {
+          "session": "2026-12-15",
+          "change_pct": -6.82,
+          "summary": "恒指 -0.92%、恒生科技 -1.00%，小马智行与文远知行同日跌约 7%，回吐 12 月 14 日的板块涨幅（+8.97%）。异动稿将智驾股齐跌与「特斯拉官网 FSD 监督版开放订阅地区名单已包含中国」相关联，称特斯拉 FSD 入华持续挑战本土智驾概念（特斯拉中国客服称未收到相关通知）；同日佑驾创新 -1.2%、地平线机器人 -1.3%。未见小马智行当日公告。",
+          "category": "关联事件"
+        },
+        {
+          "session": "2026-12-16",
+          "change_pct": -5.47,
+          "summary": "随板块与跨市场联动：前一晚（12-15）美股PONY跌7.67%，12-16港股开盘即跌超5%（9:46报22.44港元）；当日港股受美国核心PPI偏热、美联储偏鹰表态拖累，恒指跌0.77%收21,956.81点、失守22,000点。未找到公司层面公告或评级调整；华泰12-15刊发以小马为正股的权证补充上市文件属常规发行，未见与下跌相关的报道。",
+          "category": "板块/宏观"
+        },
+        {
+          "session": "2026-12-21",
+          "change_pct": 10.64,
+          "summary": "12月21日港股 AI 与自动驾驶板块集体反弹（Investing.com 称多只同类股两位数上涨、恒指盘中 ~+0.9%），同板块文远知行 +15.2%；个股层面有 Verne 萨格勒布全无人测试扩至城区 100多公里（12/20 日报已收）。未见小马当日公告。",
+          "category": "板块/宏观"
+        },
+        {
+          "session": "2026-12-22",
+          "change_pct": -3.29,
+          "summary": "12月22日恒生科技指数 -2.66%（恒指 +0.07%），科网、芯片股受美国出口管制法案通过等影响走弱；小马前一日刚涨 10.6%，当日放量回落（20 日均量 2.72 倍），文远港股同日 -5.9%。未查到小马利空公告。",
+          "category": "板块/宏观"
+        },
+        {
+          "session": "2026-12-28",
+          "change_pct": -5.42,
+          "summary": "随板块下跌。12月28日恒生科技指数 -3.48%、恒指 -1.38%，芯片和汽车股普跌；同业文远知行港股 -3.92%，地平线 -4.83%、黑芝麻 -8.80%。检索未见小马当日公告。",
+          "category": "板块/宏观"
+        }
+      ]
+    },
+    {
+      "name": "文远知行",
+      "symbol": "WRD",
+      "market": "美股",
+      "first_session": "2026-12-01",
+      "last_session": "2026-12-31",
+      "sessions": 22,
+      "base_close": 3.24,
+      "end_close": 2.98,
+      "return_pct": -8.02,
+      "high": 3.38,
+      "low": 2.71,
+      "best_day": [
+        "2026-12-18",
+        7.32
+      ],
+      "worst_day": [
+        "2026-12-16",
+        -9.67
+      ],
+      "index": "中概互联网ETF(KWEB)",
+      "index_return_pct": -0.5,
+      "excess_pct": -7.52,
+      "attributions": [
+        {
+          "session": "2026-12-16",
+          "change_pct": -9.67,
+          "summary": "未找到明确原因：12-16（美东）WRD跌9.67%收2.71美元，KWEB仅跌0.37%、同类PONY跌2.17%，纳指涨1.48%；当日未检索到文远知行公告、评级调整或负面新闻。股价已连续走弱（5日-12.01%，MarketBeat称50日均价3.90美元、200日均价5.87美元），港股0800.HK同日仅跌2.60%。",
+          "category": "未找到明确原因"
+        },
+        {
+          "session": "2026-12-17",
+          "change_pct": 5.9,
+          "summary": "随美股科技股普涨：12月17日纳指 +4.14%（NVIDIA +11.9% 带动芯片股反弹），PONY 同日 +4.8%；前一日 WRD 跌 9.67% 后反弹。未见文远知行个股新消息。",
+          "category": "板块/宏观"
+        },
+        {
+          "session": "2026-12-18",
+          "change_pct": 7.32,
+          "summary": "12月18日（周五）美股收涨 7.32% 至 3.08 美元，跑赢 KWEB（+0.14%）约 7 个百分点；纳指同日 +1.92%，小马智行 PONY 仅 +1.06%，非板块同涨。公司层面消息：北京时间 12月18日上午（首批转载 09:57），文远知行发布新闻稿称首款前装量产右舵 Robotaxi GXR 下线，首批投放新加坡、香港，预计 2027 年右舵车队 200–300 辆。全天成交量为 20 日均量的 1.65 倍；计入当日后 5 日涨跌仍为 -3.14%。",
+          "category": "公司消息"
+        },
+        {
+          "session": "2026-12-30",
+          "change_pct": -6.19,
+          "summary": "12月30日 WRD -6.19%，同类股 PONY -3.94%，对照指数 KWEB 仅 -0.55%，板块指数不能解释跌幅；成交量为20日均量0.81倍，未放量。未查到公司公告、评级调整或合作变动，Tickeron 也称未找到可核实的消息面催化，推测与自动驾驶股避险和流动性偏低有关。",
+          "category": "未找到明确原因"
+        }
+      ]
+    },
+    {
+      "name": "文远知行",
+      "symbol": "0800.HK",
+      "market": "港股",
+      "first_session": "2026-12-01",
+      "last_session": "2026-12-31",
+      "sessions": 22,
+      "base_close": 8.52,
+      "end_close": 7.805,
+      "return_pct": -8.39,
+      "high": 8.91,
+      "low": 7.535,
+      "best_day": [
+        "2026-12-21",
+        15.2
+      ],
+      "worst_day": [
+        "2026-12-15",
+        -7.07
+      ],
+      "index": "恒指",
+      "index_return_pct": -0.56,
+      "excess_pct": -7.83,
+      "attributions": [
+        {
+          "session": "2026-12-14",
+          "change_pct": 5.76,
+          "summary": "随港股智驾/汽车板块上涨（恒指 +0.47%、恒生科技 +2.04%，小马智行港股同日 +8.97%）。盘中异动稿列出的个股因素为华龙证券汽车行业点评点名推荐，以及 WeRide GENESIS 2.0 世界模型——后者为 12月9日 已发布的旧消息，非当日新事件。同日美股 WRD -1.26%。",
+          "category": "板块/宏观"
+        },
+        {
+          "session": "2026-12-15",
+          "change_pct": -7.07,
+          "summary": "恒指 -0.92%、恒生科技 -1.00%，文远知行与小马智行同日跌约 7%，回吐 12 月 14 日的板块涨幅（+5.76%）。异动稿将智驾股齐跌与「特斯拉官网 FSD 监督版开放订阅地区名单已包含中国」相关联，称特斯拉 FSD 入华持续挑战本土智驾概念（特斯拉中国客服称未收到相关通知）。未见文远知行当日公告。",
+          "category": "关联事件"
+        },
+        {
+          "session": "2026-12-17",
+          "change_pct": -6.26,
+          "summary": "随港股汽车股走弱：12月17日恒指 -0.38%，汽车、科网股下挫；同类小马智行港股 -3.03%、收 21.78 港元创上市新低。港股收盘早于当晚美股反弹。未找到文远知行个股消息。",
+          "category": "板块/宏观"
+        },
+        {
+          "session": "2026-12-21",
+          "change_pct": 15.2,
+          "summary": "12月21日港股 AI 与自动驾驶板块反弹，叠加 12月18日 宣布右舵 Robotaxi GXR 启动量产、首批面向新加坡与香港（12/19 日报已收）；Investing.com 称当日成交放大、机构资金净流入，成交量为 20日均量 2.3 倍。",
+          "category": "公司消息"
+        },
+        {
+          "session": "2026-12-22",
+          "change_pct": -5.93,
+          "summary": "12月22日恒生科技指数 -2.66%，文远前一日刚涨 15.2%，当日回落，小马港股同日 -3.3%。未查到利空公告；与 Uber 的伦敦合作于港股收盘后（18:00）公布，未反映在当日股价。",
+          "category": "板块/宏观"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "text": "12月六只股票全部下跌，且全部跑输对照指数。UBER -11.35%、LYFT -10.96%，同期纳指 +0.06%；PONY -15.48%、WRD -8.02%，KWEB -0.50%；港股小马智行 -21.47%、文远知行 -8.39%，恒指 -0.56%。跌幅集中在上半月：Uber、Lyft 因卖方以 Waymo、Tesla 竞争为由下调评级而走低；小马、文远在 12月15日 Tesla 官网 FSD 订阅名单列入中国后跌约 4–8%。下半月 LYFT 反弹 9.92%，小马港股继续走低，为六只中全月最弱。",
+    "drivers": [
+      {
+        "symbols": [
+          "LYFT",
+          "UBER"
+        ],
+        "text": "12月8日 MoffettNathanson 将 Lyft 降至卖出、Uber 降至中性，LYFT 当日 -6.89%",
+        "category": "评级调整",
+        "url": "https://gazewire.com/economy/capital-markets/lyft-shares-slide-on-dual-downgrades-and-robotaxi-threat"
+      },
+      {
+        "symbols": [
+          "UBER",
+          "LYFT"
+        ],
+        "text": "12月11日 Wells Fargo 同时下调两家，理由为 Waymo 与 Tesla 的 Robotaxi 竞争",
+        "category": "评级调整",
+        "url": "https://ca.investing.com/news/stock-market-news/wells-fargo-cuts-uber-lyft-on-tesla-waymo-robotaxi-threat-to-us-rideshare-5009388"
+      },
+      {
+        "symbols": [
+          "UBER",
+          "LYFT"
+        ],
+        "text": "12月15日 Tesla Cybercab 奥斯汀低价对比报道，UBER -4.35%、LYFT -5.05%（未见 Lyft 个股消息）",
+        "category": "关联事件",
+        "url": "https://www.gurufocus.com/news/9257737/why-uber-uber-stock-is-down-today-tesla-cybercab-pricing-concerns"
+      },
+      {
+        "symbols": [
+          "PONY",
+          "2026.HK",
+          "WRD",
+          "0800.HK"
+        ],
+        "text": "12月15日 Tesla 官网 FSD（监督版）订阅地区名单列入中国，PONY -7.67%、WRD -4.46%，港股小马 -6.82%、文远 -7.07%",
+        "category": "关联事件",
+        "url": "https://longbridge.com/zh-HK/news/308764296"
+      },
+      {
+        "symbols": [
+          "WRD",
+          "0800.HK",
+          "PONY",
+          "2026.HK"
+        ],
+        "text": "12月18日至21日因文远右舵 GXR 量产、小马萨格勒布测试扩区反弹，未收复月内跌幅",
+        "category": "公司消息",
+        "url": "https://www.stocktitan.net/news/WRD/we-ride-unveils-the-world-s-first-mass-produced-right-hand-drive-qs1hc6zjs0uj.html"
+      },
+      {
+        "symbols": [
+          "UBER",
+          "LYFT"
+        ],
+        "text": "彭博社 12月30日报道，截至当时两家全年分别下跌 29% 和 21%，为 2022 年以来最大年度跌幅",
+        "category": "关联事件",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/uber-lyft-suffer-worst-years-161938822.html"
+      }
+    ],
+    "confidence": "UBER/LYFT 中；PONY/WRD 及港股 中（FSD 关联来自异动稿表述）",
+    "written_at": "2027-01-01"
+  }
+}

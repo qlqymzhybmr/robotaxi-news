@@ -2310,6 +2310,76 @@
       "in_daily": false,
       "note": "法案 2027-01-01 成为法律，针对先进 AI 芯片，未提及车规智驾芯片；12-27 已记",
       "first_seen": "2026-12-31"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20261231A08S7U00",
+      "title": "BIS新规落地，智驾供应链自主可控价值几何？",
+      "source": "news.qq.com",
+      "published_at": "2026-12-31",
+      "signal": "context",
+      "in_daily": false,
+      "note": "综述，无新增审批事实",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+      "title": "What's in the chip bill that Trump says he won't sign?",
+      "source": "cbsnews.com",
+      "published_at": "2026-12-30",
+      "signal": "context",
+      "in_daily": false,
+      "note": "法案 2027-01-01 成为法律，针对先进 AI 芯片；12-27 已记",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "url": "https://wtxnews.com/trump-announces-he-will-not-sign-bill-restricting-ai-chip-sales-to-china/",
+      "title": "Trump announces he will not sign bill restricting AI chip sales to China",
+      "source": "wtxnews.com",
+      "published_at": "2026-12-31",
+      "signal": "context",
+      "in_daily": false,
+      "note": "同一法案的转述，未打开原文",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "url": "https://news.qq.com/rain/a/20261231A0CMN700",
+      "title": "央视《焦点访谈》聚焦国产智驾芯片出海，黑芝麻智能华山A2000可面向全球销售",
+      "source": "news.qq.com",
+      "published_at": "2026-12-31",
+      "signal": "context",
+      "in_daily": false,
+      "note": "A2000 于 2025 年底取得 CCATS，台账已记；无新增审批事实",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "url": "https://www.sohu.com/a/1122508317_121653759",
+      "title": "湖北芯片公司黑芝麻智能成为2026年外贸突破代表企业",
+      "source": "sohu.com",
+      "published_at": "2026-12-31",
+      "signal": "context",
+      "in_daily": false,
+      "note": "同一节目的转述，未打开原文",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "url": "https://www.sohu.com/a/1122534148_121372103",
+      "title": "央视《焦点访谈》聚焦国产智驾芯片出海 提到这家武汉企业",
+      "source": "sohu.com",
+      "published_at": "2026-12-31",
+      "signal": "context",
+      "in_daily": false,
+      "note": "同一节目的转述，未打开原文",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "url": "https://cj.sina.com.cn/articles/view/8385803148/1f3d5338c07201re4f",
+      "title": "做车载芯片的，星宸12nm能不能进车企供应链啊？",
+      "source": "cj.sina.com.cn",
+      "published_at": "2026-12-31",
+      "signal": "context",
+      "in_daily": false,
+      "note": "问答稿，未打开原文",
+      "first_seen": "2027-01-01"
     }
   ],
   "updates": [

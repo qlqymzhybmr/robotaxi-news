@@ -311,6 +311,66 @@
       ],
       "recent": [
         {
+          "url": "https://news.qq.com/rain/a/20261231A08S7U00",
+          "title": "BIS新规落地，智驾供应链自主可控价值几何？",
+          "source": "news.qq.com",
+          "published_at": "2026-12-31",
+          "signal": "context",
+          "in_daily": false,
+          "note": "综述，无新增审批事实",
+          "first_seen": "2027-01-01"
+        },
+        {
+          "url": "https://wtxnews.com/trump-announces-he-will-not-sign-bill-restricting-ai-chip-sales-to-china/",
+          "title": "Trump announces he will not sign bill restricting AI chip sales to China",
+          "source": "wtxnews.com",
+          "published_at": "2026-12-31",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一法案的转述，未打开原文",
+          "first_seen": "2027-01-01"
+        },
+        {
+          "url": "https://news.qq.com/rain/a/20261231A0CMN700",
+          "title": "央视《焦点访谈》聚焦国产智驾芯片出海，黑芝麻智能华山A2000可面向全球销售",
+          "source": "news.qq.com",
+          "published_at": "2026-12-31",
+          "signal": "context",
+          "in_daily": false,
+          "note": "A2000 于 2025 年底取得 CCATS，台账已记；无新增审批事实",
+          "first_seen": "2027-01-01"
+        },
+        {
+          "url": "https://www.sohu.com/a/1122508317_121653759",
+          "title": "湖北芯片公司黑芝麻智能成为2026年外贸突破代表企业",
+          "source": "sohu.com",
+          "published_at": "2026-12-31",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一节目的转述，未打开原文",
+          "first_seen": "2027-01-01"
+        },
+        {
+          "url": "https://www.sohu.com/a/1122534148_121372103",
+          "title": "央视《焦点访谈》聚焦国产智驾芯片出海 提到这家武汉企业",
+          "source": "sohu.com",
+          "published_at": "2026-12-31",
+          "signal": "context",
+          "in_daily": false,
+          "note": "同一节目的转述，未打开原文",
+          "first_seen": "2027-01-01"
+        },
+        {
+          "url": "https://cj.sina.com.cn/articles/view/8385803148/1f3d5338c07201re4f",
+          "title": "做车载芯片的，星宸12nm能不能进车企供应链啊？",
+          "source": "cj.sina.com.cn",
+          "published_at": "2026-12-31",
+          "signal": "context",
+          "in_daily": false,
+          "note": "问答稿，未打开原文",
+          "first_seen": "2027-01-01"
+        },
+        {
           "url": "https://www.techtimes.com/articles/333126/20261229/nand-flash-prices-face-deeper-3-8-drop-us-chip-rule-curbs-chinese-server-buying.htm",
           "title": "NAND Flash Prices Face Deeper 3% to 8% Drop as US Chip Rule Curbs Chinese Server Buying",
           "source": "Tech Times",
@@ -369,6 +429,16 @@
           "in_daily": false,
           "note": "法案 2027-01-01 成为法律，针对先进 AI 芯片，未提及车规智驾芯片；12-27 已记",
           "first_seen": "2026-12-31"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+          "title": "What's in the chip bill that Trump says he won't sign?",
+          "source": "cbsnews.com",
+          "published_at": "2026-12-30",
+          "signal": "context",
+          "in_daily": false,
+          "note": "法案 2027-01-01 成为法律，针对先进 AI 芯片；12-27 已记",
+          "first_seen": "2027-01-01"
         },
         {
           "url": "https://cj.sina.com.cn/articles/view/7879996029/1d5af327d06801gpgv",
@@ -539,76 +609,6 @@
           "in_daily": false,
           "note": "AI 生成稿，自述 N3A 抢订无公开型号和订单细节，不采信",
           "first_seen": "2026-12-26"
-        },
-        {
-          "url": "https://m.huxiu.com/article/4916369.html",
-          "title": "美国上一次用出口管制保护高科技产业，发生了什么？",
-          "source": "m.huxiu.com",
-          "published_at": "2026-12-24",
-          "signal": "context",
-          "in_daily": false,
-          "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://www.caixin.com/2026-12-24/102518407.html",
-          "title": "两家在华日企因违反中国出口管制法被查处 合计被罚超5亿元",
-          "source": "财新 最新",
-          "published_at": "2026-12-24",
-          "signal": "context",
-          "in_daily": false,
-          "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://www.tmtpost.com/8251138.html",
-          "title": "Edge AI Daily 早报（12月24日）",
-          "source": "钛媒体 最新",
-          "published_at": "2026-12-24",
-          "signal": "context",
-          "in_daily": false,
-          "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
-          "first_seen": "2026-12-24"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/24/politics/trump-chip-bill",
-          "title": "Trump says he'll sign bill restricting export of advanced chips",
-          "source": "CNN",
-          "published_at": "2026-12-24",
-          "signal": "context",
-          "in_daily": false,
-          "note": "特朗普称将签署《2026年出口管制现代化法案》（此前曾暗示可能否决），未给出签署日期；法案针对先进 AI 芯片（如英伟达 Blackwell、H200）对华出口，报道未提及车规智驾芯片。辅助源：ABC News、AP、Reuters 2026-12-24",
-          "first_seen": "2026-12-25"
-        },
-        {
-          "url": "https://news.qq.com/rain/a/20261224A0EX4300",
-          "title": "库存能撑4–6个月......BIS新规下国产智驾芯片的处境",
-          "source": "腾讯新闻 / 芯师爷",
-          "published_at": "2026-12-24",
-          "signal": "context",
-          "in_daily": false,
-          "note": "综述稿，内容均为已收录信息",
-          "first_seen": "2026-12-25"
-        },
-        {
-          "url": "https://www.tmtpost.com/8249992.html",
-          "title": "Edge AI Daily 早报（12月23日）",
-          "source": "钛媒体 最新",
-          "published_at": "2026-12-23",
-          "signal": "context",
-          "in_daily": false,
-          "note": "AI 芯片出口管制法案、实体清单的后续报道与解读，不涉车规智驾芯片，无新答案",
-          "first_seen": "2026-12-23"
-        },
-        {
-          "url": "https://ee.ofweek.com/2026-12/ART-8420-2801-30717998.html",
-          "title": "331:0！美对华芯片封锁全面升级，特朗普无能为力",
-          "source": "ee.ofweek.com",
-          "published_at": "2026-12-23",
-          "signal": "context",
-          "in_daily": false,
-          "note": "出口管制法案、日本与中国的对应措施或 11月19日 新规的回顾解读，未披露新的车规智驾芯片审批结果",
-          "first_seen": "2026-12-24"
         }
       ]
     },
@@ -1258,6 +1258,14 @@
       ],
       "timeline": [
         {
+          "date": "2027-01-01",
+          "event": "德州 DMV 快照：Tesla 单日新增登记 219 辆，VIN 前缀均与 Cybercab 一致，Cybercab 累计 2,347 辆（12-24 起为 2,128 辆）。登记不等于实际运营；NHTSA 合规审查未见新结论",
+          "signal": "deploy",
+          "source": "德州 DMV TxMCCS",
+          "url": "https://txmccs.txdmv.gov/api/TruckStop/companies?searchValue=Tesla&searchType=company_name",
+          "verified": "official"
+        },
+        {
           "date": "2026-12-23",
           "event": "Tesla 在奥斯汀向 Matt Holm 交付首辆个人版 Cybercab（$29,990，另加 $299/月），当天第二位买家也称已提车；车辆仅限 Robotaxi 运营区域内使用。同日得州登记新增 416 辆 Cybercab，累计 2,128 辆。NHTSA 合规审查仍无结论",
           "signal": "deploy",
@@ -1396,6 +1404,16 @@
           "in_daily": false,
           "note": "综合早报，无 NHTSA 新信息",
           "first_seen": "2026-12-31"
+        },
+        {
+          "url": "https://www.msn.com/en-us/news/other/tesla-cybercab-brake-pedal-questions-from-nhtsa/vi-AA2dpFca",
+          "title": "Tesla CyberCab brake pedal questions from NHTSA",
+          "source": "msn.com",
+          "published_at": "2026-12-31",
+          "signal": "context",
+          "in_daily": false,
+          "note": "视频稿，未打开核实；NHTSA 审查未见新进展",
+          "first_seen": "2027-01-01"
         },
         {
           "url": "https://electrek.co/2026/12/30/tesla-cybercab-mkbhd-no-highways-28-degrees/",
@@ -1674,15 +1692,6 @@
           "in_daily": true,
           "first_seen": "2026-12-17",
           "note": "12-15 Cybercab 撞护栏端头，App 将朗德罗克/普夫卢格维尔标为 service blocked；仅 Electrek 报道，伤情与警方记录未证实"
-        },
-        {
-          "url": "https://www.nbcmiami.com/news/local/video-tesla-cybercab-miami-beach-beachwalk/3901439/",
-          "title": "Caught on video: Tesla Cybercab drives onto Miami Beach Beachwalk",
-          "published_at": "2026-12-16",
-          "signal": "incident",
-          "in_daily": true,
-          "first_seen": "2026-12-17",
-          "note": "无人 Cybercab 驶入海滨步道被骑行者拦停，警方要求设地理围栏；无人受伤"
         }
       ]
     },
@@ -1751,11 +1760,11 @@
         },
         {
           "question": "服务什么时候恢复？",
-          "answer": "部分恢复：Drive Tesla Canada 12-20 10:41 EST 据 12-19 网友叫车截图称朗德罗克 Cybercab、Model Y 均可再预约，\"some areas remain inaccessible\"（未列范围）；普夫卢格维尔未提及；Tesla 未说明。12-21 X @RobotaxiRadar 称奥斯汀仍避开 45+ mph 道路、圣安东尼奥行程绕开主干道；12-21 网友称朗德罗克与北奥斯汀服务恢复、路线仍不理想，另有网友称普夫卢格维尔、朗德罗克及哈托部分区域仍封锁（说法不一，Tesla 未说明）；12-21 起网友目击带安全员的 Cybercab 在朗德罗克 RM 620 附近测试；12-27 网友称奥斯汀仍有大幅绕路（约 25 分钟行程变 1 小时 5 分钟），推测与 45+ mph 限制有关；12-28 网友称朗德罗克所试上车点均显示 Unavailable，另有网友称圣安东尼奥 Huebner Rd 等沿线多个目的地不可达（未证实）；12-29 网友称朗德罗克 RM 620 附近仍显示 \"Pickup location not reachable\"，另有网友称 183 与 I-35 之间叫不到车、两侧以外可用（未证实，Tesla 未说明）；12-30 网友称朗德罗克 183 与 I-35 之间此前两天叫不到车，恢复可预约后须步行 2 小时到上车点（未证实，Tesla 未说明）",
+          "answer": "部分恢复：Drive Tesla Canada 12-20 10:41 EST 据 12-19 网友叫车截图称朗德罗克 Cybercab、Model Y 均可再预约，\"some areas remain inaccessible\"（未列范围）；普夫卢格维尔未提及；Tesla 未说明。12-21 X @RobotaxiRadar 称奥斯汀仍避开 45+ mph 道路、圣安东尼奥行程绕开主干道；12-21 网友称朗德罗克与北奥斯汀服务恢复、路线仍不理想，另有网友称普夫卢格维尔、朗德罗克及哈托部分区域仍封锁（说法不一，Tesla 未说明）；12-21 起网友目击带安全员的 Cybercab 在朗德罗克 RM 620 附近测试；12-27 网友称奥斯汀仍有大幅绕路（约 25 分钟行程变 1 小时 5 分钟），推测与 45+ mph 限制有关；12-28 网友称朗德罗克所试上车点均显示 Unavailable，另有网友称圣安东尼奥 Huebner Rd 等沿线多个目的地不可达（未证实）；12-29 网友称朗德罗克 RM 620 附近仍显示 \"Pickup location not reachable\"，另有网友称 183 与 I-35 之间叫不到车、两侧以外可用（未证实，Tesla 未说明）；12-30 网友称朗德罗克 183 与 I-35 之间此前两天叫不到车，恢复可预约后须步行 2 小时到上车点（未证实，Tesla 未说明）；1-1（北京时间）网友称朗德罗克服务好转、路线有变化但尚未恢复正常，另有网友称叫车显示等待 20–30 分钟（未证实，Tesla 未说明）",
           "status": "open",
-          "as_of": "2026-12-30",
+          "as_of": "2026-12-31",
           "basis": "X 网友说法",
-          "url": "https://x.com/Mike_the_Elder/status/2138096381222953468"
+          "url": "https://x.com/Mike_the_Elder/status/2138682093408502091"
         },
         {
           "question": "NHTSA SGO 报告怎么写（模式、车速、伤情）？",
@@ -1775,6 +1784,14 @@
         }
       ],
       "timeline": [
+        {
+          "date": "2026-12-31",
+          "event": "网友称朗德罗克 Robotaxi 服务好转、路线有变化，带方向盘和驾驶员的 Cybercab 测试车增多；另有网友称叫车显示等待 20–30 分钟（未证实，Tesla 未说明）",
+          "signal": "service",
+          "source": "X @Mike_the_Elder、@apostlejohn（网友说法）",
+          "url": "https://x.com/Mike_the_Elder/status/2138682093408502091",
+          "verified": "secondhand"
+        },
         {
           "date": "2026-12-30",
           "event": "网友称朗德罗克 183 与 I-35 之间此前两天叫不到车，恢复可预约后须步行 2 小时到上车点（未证实，Tesla 未说明）",
@@ -1890,6 +1907,26 @@
       ],
       "recent": [
         {
+          "url": "https://x.com/Mike_the_Elder/status/2138682093408502091",
+          "title": "Things are definitely changing for @robotaxi up here in Round Rock, TX. For the better.",
+          "source": "X @Mike_the_Elder",
+          "published_at": "2027-01-01",
+          "signal": "service",
+          "in_daily": false,
+          "note": "网友称当地服务好转、路线有变化，带方向盘和驾驶员的测试车增多；未证实",
+          "first_seen": "2027-01-01"
+        },
+        {
+          "url": "https://x.com/apostlejohn/status/2138718422024482900",
+          "title": "Robotaxi shows a 20-30 minute wait time in Round Rock Texas right now",
+          "source": "X @apostlejohn",
+          "published_at": "2027-01-01",
+          "signal": "service",
+          "in_daily": false,
+          "note": "网友称朗德罗克叫车显示等待 20–30 分钟；未证实",
+          "first_seen": "2027-01-01"
+        },
+        {
           "url": "https://x.com/johnsmithtwxz/status/2138317285433483266",
           "title": "Re @Sublux8tor @fsdneedslidar Tesla Robotaxi doesn't go on roads with above 45mph speed limit because crashed in Round Rock TX, similar problem, can't...",
           "source": "X 搜索 · Robotaxi Round Rock",
@@ -1908,6 +1945,16 @@
           "in_daily": false,
           "note": "同一事故的转述或评论",
           "first_seen": "2026-12-31"
+        },
+        {
+          "url": "https://x.com/kapualabs/status/2138602091908038954",
+          "title": "For #TSLA, this tail-risk brief separates regulatory scrutiny from proven failure",
+          "source": "X @kapualabs",
+          "published_at": "2026-12-31",
+          "signal": "context",
+          "in_daily": false,
+          "note": "投资评论，无新事实",
+          "first_seen": "2027-01-01"
         },
         {
           "url": "https://x.com/AustinTeslaClub/status/2137956067514491356",
@@ -2158,36 +2205,6 @@
           "in_daily": false,
           "note": "同一警方报告的转述或评论",
           "first_seen": "2026-12-29"
-        },
-        {
-          "url": "https://x.com/mylifeonmystyle/status/2137624028546211892",
-          "title": "FSD Cybercab事故（Round Rock Ave 12/15）分析2 在《分析1 》里，我指出5个方面FSD的不足。依据我使用FSD的经验和网友们的视频。我认为最大，最关键的原因是 “...",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-29",
-          "signal": "context",
-          "in_daily": false,
-          "note": "同一警方报告的转述或评论",
-          "first_seen": "2026-12-29"
-        },
-        {
-          "url": "https://x.com/BEagleAlpha/status/2137634922059755942",
-          "title": "Cybercab Crash Analysis | Is FSD’s Road Sign Comprehension a Fundamental Weakness? The December 15 Cybercab crash on Round Rock Ave may reveal a deep.",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-29",
-          "signal": "context",
-          "in_daily": false,
-          "note": "同一警方报告的转述或评论",
-          "first_seen": "2026-12-29"
-        },
-        {
-          "url": "https://x.com/thecryptosharma/status/2137654828918579231",
-          "title": "Re $TSLA is down about 2.4% at about $384 this evening, as attention turns to Q4 deliveries in early January. Visible Alpha's consensus is about 479,6",
-          "source": "X 搜索 · Cybercab Round Rock",
-          "published_at": "2026-12-29",
-          "signal": "context",
-          "in_daily": false,
-          "note": "同一警方报告的转述或评论",
-          "first_seen": "2026-12-29"
         }
       ]
     },
@@ -2290,6 +2307,16 @@
         }
       ],
       "recent": [
+        {
+          "url": "https://x.com/ObserverNJNYC/status/2138684855215112584",
+          "title": "De Leon Springs crash repost",
+          "source": "X @ObserverNJNYC",
+          "published_at": "2027-01-01",
+          "signal": "context",
+          "in_daily": false,
+          "note": "转发 Electrek 12-15 旧文，无新信息",
+          "first_seen": "2027-01-01"
+        },
         {
           "url": "https://x.com/Amirk177/status/2137193161785249797",
           "title": "转发 Electrek 12-15 报道",
@@ -2505,6 +2532,26 @@
     }
   ],
   "updates": [
+    {
+      "date": "2027-01-01",
+      "summary": "1月1日（北京时间），网友称朗德罗克 Robotaxi 服务好转但尚未恢复正常，另有网友称叫车显示等待 20–30 分钟；Tesla 未说明，警方和 NHTSA 无新信息",
+      "signal": "service",
+      "url": "https://x.com/Mike_the_Elder/status/2138682093408502091",
+      "judgment_changed": false,
+      "topic_id": "event-cybercab-roundrock",
+      "topic_title": "事件跟踪：Cybercab 朗德罗克撞护栏",
+      "signal_label": "服务"
+    },
+    {
+      "date": "2027-01-01",
+      "summary": "1月1日，德州登记的 Cybercab 增加 219 辆，累计 2,347 辆；NHTSA 审查未见新结论，判断未变——已收进日报（德州 DMV 条目）",
+      "signal": "deploy",
+      "url": "https://txmccs.txdmv.gov/api/TruckStop/companies?searchValue=Tesla&searchType=company_name",
+      "judgment_changed": false,
+      "topic_id": "cybercab-nhtsa",
+      "topic_title": "Cybercab 合规与 NHTSA 审查",
+      "signal_label": "部署"
+    },
     {
       "date": "2026-12-31",
       "summary": "12月30日（北京时间），网友称朗德罗克 183 与 I-35 之间恢复可预约，但须步行 2 小时到上车点，Tesla 未说明；警方和 NHTSA 无新信息——已收进日报",

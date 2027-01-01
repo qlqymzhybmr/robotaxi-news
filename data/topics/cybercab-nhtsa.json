@@ -319,6 +319,14 @@
       "source": "TechCrunch、EVXL；德州 DMV",
       "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
       "verified": "media"
+    },
+    {
+      "date": "2027-01-01",
+      "event": "德州 DMV 快照：Tesla 单日新增登记 219 辆，VIN 前缀均与 Cybercab 一致，Cybercab 累计 2,347 辆（12-24 起为 2,128 辆）。登记不等于实际运营；NHTSA 合规审查未见新结论",
+      "signal": "deploy",
+      "source": "德州 DMV TxMCCS",
+      "url": "https://txmccs.txdmv.gov/api/TruckStop/companies?searchValue=Tesla&searchType=company_name",
+      "verified": "official"
     }
   ],
   "updates": [
@@ -348,6 +356,13 @@
       "summary": "12月23日，Tesla 在奥斯汀交付首辆个人版 Cybercab，当天第二位买家也称已提车；同日得州登记单日新增 416 辆，Cybercab 累计 2,128 辆；NHTSA 审查仍无结论，判断未变——已收进日报",
       "signal": "deploy",
       "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "judgment_changed": false
+    },
+    {
+      "date": "2027-01-01",
+      "summary": "1月1日，德州登记的 Cybercab 增加 219 辆，累计 2,347 辆；NHTSA 审查未见新结论，判断未变——已收进日报（德州 DMV 条目）",
+      "signal": "deploy",
+      "url": "https://txmccs.txdmv.gov/api/TruckStop/companies?searchValue=Tesla&searchType=company_name",
       "judgment_changed": false
     }
   ],
@@ -729,6 +744,16 @@
       "in_daily": false,
       "note": "综合早报，无 NHTSA 新信息",
       "first_seen": "2026-12-31"
+    },
+    {
+      "url": "https://www.msn.com/en-us/news/other/tesla-cybercab-brake-pedal-questions-from-nhtsa/vi-AA2dpFca",
+      "title": "Tesla CyberCab brake pedal questions from NHTSA",
+      "source": "msn.com",
+      "published_at": "2026-12-31",
+      "signal": "context",
+      "in_daily": false,
+      "note": "视频稿，未打开核实；NHTSA 审查未见新进展",
+      "first_seen": "2027-01-01"
     }
   ]
 }

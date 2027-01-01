@@ -301,6 +301,16 @@
       "in_daily": false,
       "note": "旧闻转发",
       "first_seen": "2026-12-28"
+    },
+    {
+      "url": "https://x.com/ObserverNJNYC/status/2138684855215112584",
+      "title": "De Leon Springs crash repost",
+      "source": "X @ObserverNJNYC",
+      "published_at": "2027-01-01",
+      "signal": "context",
+      "in_daily": false,
+      "note": "转发 Electrek 12-15 旧文，无新信息",
+      "first_seen": "2027-01-01"
     }
   ]
 }
