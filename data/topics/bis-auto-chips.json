@@ -2380,6 +2380,36 @@
       "in_daily": false,
       "note": "问答稿，未打开原文",
       "first_seen": "2027-01-01"
+    },
+    {
+      "url": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhecvw4025973.shtml",
+      "title": "黑芝麻智能国产智驾芯片加速出海",
+      "source": "新浪财经",
+      "published_at": "2027-01-01",
+      "signal": "context",
+      "in_daily": false,
+      "note": "A2000 于 2025 年底取得 CCATS，台账已记；无新增审批事实",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+      "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "source": "Reuters",
+      "published_at": "2027-01-01",
+      "signal": "context",
+      "in_daily": false,
+      "note": "《2026年出口管制现代化法案》不经签署即将成为法律，12-27 已记；按 Yahoo 转载核读，未提及车规智驾芯片",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "url": "https://3g.china.com/act/military/13004177/20270101/50111100.html",
+      "title": "美国把欧洲车企也逼入绝境了吗 盟友反弹加剧",
+      "source": "3g.china.com",
+      "published_at": "2027-01-01",
+      "signal": "context",
+      "in_daily": false,
+      "note": "评论稿，未打开原文",
+      "first_seen": "2027-01-02"
     }
   ],
   "updates": [

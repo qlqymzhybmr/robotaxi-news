@@ -122,11 +122,11 @@
     },
     {
       "question": "服务什么时候恢复？",
-      "answer": "部分恢复：Drive Tesla Canada 12-20 10:41 EST 据 12-19 网友叫车截图称朗德罗克 Cybercab、Model Y 均可再预约，\"some areas remain inaccessible\"（未列范围）；普夫卢格维尔未提及；Tesla 未说明。12-21 X @RobotaxiRadar 称奥斯汀仍避开 45+ mph 道路、圣安东尼奥行程绕开主干道；12-21 网友称朗德罗克与北奥斯汀服务恢复、路线仍不理想，另有网友称普夫卢格维尔、朗德罗克及哈托部分区域仍封锁（说法不一，Tesla 未说明）；12-21 起网友目击带安全员的 Cybercab 在朗德罗克 RM 620 附近测试；12-27 网友称奥斯汀仍有大幅绕路（约 25 分钟行程变 1 小时 5 分钟），推测与 45+ mph 限制有关；12-28 网友称朗德罗克所试上车点均显示 Unavailable，另有网友称圣安东尼奥 Huebner Rd 等沿线多个目的地不可达（未证实）；12-29 网友称朗德罗克 RM 620 附近仍显示 \"Pickup location not reachable\"，另有网友称 183 与 I-35 之间叫不到车、两侧以外可用（未证实，Tesla 未说明）；12-30 网友称朗德罗克 183 与 I-35 之间此前两天叫不到车，恢复可预约后须步行 2 小时到上车点（未证实，Tesla 未说明）；1-1（北京时间）网友称朗德罗克服务好转、路线有变化但尚未恢复正常，另有网友称叫车显示等待 20–30 分钟（未证实，Tesla 未说明）",
+      "answer": "部分恢复：Drive Tesla Canada 12-20 10:41 EST 据 12-19 网友叫车截图称朗德罗克 Cybercab、Model Y 均可再预约，\"some areas remain inaccessible\"（未列范围）；普夫卢格维尔未提及；Tesla 未说明。12-21 X @RobotaxiRadar 称奥斯汀仍避开 45+ mph 道路、圣安东尼奥行程绕开主干道；12-21 网友称朗德罗克与北奥斯汀服务恢复、路线仍不理想，另有网友称普夫卢格维尔、朗德罗克及哈托部分区域仍封锁（说法不一，Tesla 未说明）；12-21 起网友目击带安全员的 Cybercab 在朗德罗克 RM 620 附近测试；12-27 网友称奥斯汀仍有大幅绕路（约 25 分钟行程变 1 小时 5 分钟），推测与 45+ mph 限制有关；12-28 网友称朗德罗克所试上车点均显示 Unavailable，另有网友称圣安东尼奥 Huebner Rd 等沿线多个目的地不可达（未证实）；12-29 网友称朗德罗克 RM 620 附近仍显示 \"Pickup location not reachable\"，另有网友称 183 与 I-35 之间叫不到车、两侧以外可用（未证实，Tesla 未说明）；12-30 网友称朗德罗克 183 与 I-35 之间此前两天叫不到车，恢复可预约后须步行 2 小时到上车点（未证实，Tesla 未说明）；1-1（北京时间）网友称朗德罗克服务好转、路线有变化但尚未恢复正常，另有网友称叫车显示等待 20–30 分钟（未证实，Tesla 未说明）；1-2（北京时间）网友称朗德罗克带方向盘的 Cybercab 测试车增多，服务仍只部分恢复；另有网友称路线仍不如事故前，Model Y 可走部分 Cybercab 不能走的道路（未证实，Tesla 未说明）",
       "status": "open",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "basis": "X 网友说法",
-      "url": "https://x.com/Mike_the_Elder/status/2138682093408502091"
+      "url": "https://x.com/RobotaxiRadar/status/2139116516289249599"
     },
     {
       "question": "NHTSA SGO 报告怎么写（模式、车速、伤情）？",
@@ -265,6 +265,14 @@
       "source": "X @Mike_the_Elder、@apostlejohn（网友说法）",
       "url": "https://x.com/Mike_the_Elder/status/2138682093408502091",
       "verified": "secondhand"
+    },
+    {
+      "date": "2027-01-01",
+      "event": "网友称朗德罗克带方向盘的 Cybercab 测试车增多，服务仍只部分恢复；另有网友称路线仍不如事故前，Model Y 可走部分 Cybercab 不能走的道路（未证实，Tesla 未说明）",
+      "signal": "service",
+      "source": "X @RobotaxiRadar、@cola_dr42101（网友说法）",
+      "url": "https://x.com/RobotaxiRadar/status/2139116516289249599",
+      "verified": "secondhand"
     }
   ],
   "updates": [
@@ -325,6 +333,13 @@
       "summary": "1月1日（北京时间），网友称朗德罗克 Robotaxi 服务好转但尚未恢复正常，另有网友称叫车显示等待 20–30 分钟；Tesla 未说明，警方和 NHTSA 无新信息",
       "signal": "service",
       "url": "https://x.com/Mike_the_Elder/status/2138682093408502091",
+      "judgment_changed": false
+    },
+    {
+      "date": "2027-01-02",
+      "summary": "1月2日（北京时间），网友称朗德罗克带方向盘的 Cybercab 测试车增多，服务仍只部分恢复；另有网友称路线仍不如事故前，Model Y 可走部分 Cybercab 不能走的道路；Tesla 未说明，警方和 NHTSA 无新信息",
+      "signal": "service",
+      "url": "https://x.com/RobotaxiRadar/status/2139116516289249599",
       "judgment_changed": false
     }
   ],
@@ -2768,6 +2783,56 @@
       "in_daily": false,
       "note": "投资评论，无新事实",
       "first_seen": "2027-01-01"
+    },
+    {
+      "url": "https://x.com/cola_dr42101/status/2138857460639408135",
+      "title": "Sadly they aren’t on the ideal routing like they were before the round rock accident",
+      "source": "X @cola_dr42101",
+      "published_at": "2027-01-01",
+      "signal": "service",
+      "in_daily": false,
+      "note": "网友称路线仍不如事故前，Model Y 可走部分 Cybercab 不能走的道路；未证实",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "url": "https://x.com/Mike_the_Elder/status/2139063103111188673",
+      "title": "I've been posting a lot about Cybercabs in Round Rock",
+      "source": "X @Mike_the_Elder",
+      "published_at": "2027-01-02",
+      "signal": "service",
+      "in_daily": false,
+      "note": "网友称当地带方向盘的测试车继续增多；未证实",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "url": "https://x.com/RobotaxiRadar/status/2139116516289249599",
+      "title": "Increased Cybercab testing spotted in Round Rock",
+      "source": "X @RobotaxiRadar",
+      "published_at": "2027-01-02",
+      "signal": "service",
+      "in_daily": false,
+      "note": "转述网友说法；称服务仅部分恢复",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "url": "https://x.com/FreeAndBuilding/status/2139147647143346627",
+      "title": "Re Thanks for sharing this (Round Rock crash comment)",
+      "source": "X @FreeAndBuilding",
+      "published_at": "2027-01-02",
+      "signal": "context",
+      "in_daily": false,
+      "note": "评论，无新事实",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "url": "https://www.notateslaapp.com/news/5287/texas-cybercab-crash-report-police-cite-unsafe-lane-change",
+      "title": "Texas Cybercab Crash Report: Police Cite Unsafe Lane Change",
+      "source": "Not a Tesla App",
+      "published_at": "2027-01-02",
+      "signal": "context",
+      "in_daily": false,
+      "note": "12-28 已收录的警方报告转述，无新事实",
+      "first_seen": "2027-01-02"
     }
   ]
 }

@@ -327,6 +327,14 @@
       "source": "德州 DMV TxMCCS",
       "url": "https://txmccs.txdmv.gov/api/TruckStop/companies?searchValue=Tesla&searchType=company_name",
       "verified": "official"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "跨年夜奥斯汀、迈阿密、沃斯堡多辆 Robotaxi（Cybercab 与 Model Y）停在路中阻塞交通，警察到场；达拉斯一辆 Cybercab 停在救护车前方。原因和数量未获证实，Tesla 未说明",
+      "signal": "incident",
+      "source": "Electric Vehicles、CybercabTrackr（汇总网友视频）",
+      "url": "https://eletric-vehicles.com/tesla/tesla-cybercabs-robotaxis-block-streets-in-three-cities-on-new-years-eve/",
+      "verified": "media"
     }
   ],
   "updates": [
@@ -363,6 +371,13 @@
       "summary": "1月1日，德州登记的 Cybercab 增加 219 辆，累计 2,347 辆；NHTSA 审查未见新结论，判断未变——已收进日报（德州 DMV 条目）",
       "signal": "deploy",
       "url": "https://txmccs.txdmv.gov/api/TruckStop/companies?searchValue=Tesla&searchType=company_name",
+      "judgment_changed": false
+    },
+    {
+      "date": "2027-01-02",
+      "summary": "12月31日跨年夜，奥斯汀、迈阿密、沃斯堡多辆 Robotaxi 停在路中阻塞交通，达拉斯一辆 Cybercab 停在救护车前方，Tesla 未说明原因；NHTSA 未见表态，判断未变——已收进日报",
+      "signal": "incident",
+      "url": "https://eletric-vehicles.com/tesla/tesla-cybercabs-robotaxis-block-streets-in-three-cities-on-new-years-eve/",
       "judgment_changed": false
     }
   ],
@@ -754,6 +769,36 @@
       "in_daily": false,
       "note": "视频稿，未打开核实；NHTSA 审查未见新进展",
       "first_seen": "2027-01-01"
+    },
+    {
+      "url": "https://eletric-vehicles.com/tesla/tesla-cybercabs-robotaxis-block-streets-in-three-cities-on-new-years-eve/",
+      "title": "Tesla Cybercabs, Robotaxis Block Streets in Three Cities on New Year's Eve",
+      "source": "Electric Vehicles",
+      "published_at": "2027-01-01",
+      "signal": "incident",
+      "in_daily": true,
+      "note": "跨年夜奥斯汀、迈阿密、沃斯堡多辆 Robotaxi（Cybercab 与 Model Y）停在路中阻塞交通，警察到场；达拉斯一辆 Cybercab 停在救护车前方。原因和数量未获证实，Tesla 未说明。IBT 称已就此询问 NHTSA，未见答复",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "url": "https://cybercabtrackr.com/news/cybercab-blocks-ambulance-dallas-new-years-eve-video/",
+      "title": "Videos show Cybercab stopped in front of an ambulance in Dallas",
+      "source": "CybercabTrackr",
+      "published_at": "2027-01-02",
+      "signal": "incident",
+      "in_daily": true,
+      "note": "是否与同晚其他城市停车有关未获证实",
+      "first_seen": "2027-01-02"
+    },
+    {
+      "url": "https://cybercabtrackr.com/news/cybercab-off-road-sparks-nevada-snowstorm/",
+      "title": "Photos show apparent Cybercab badly damaged off a road in Sparks, Nevada",
+      "source": "CybercabTrackr",
+      "published_at": "2027-01-01",
+      "signal": "incident",
+      "in_daily": true,
+      "note": "网友照片，原因、伤亡、驾驶状态不明；Tesla 未说明",
+      "first_seen": "2027-01-02"
     }
   ]
 }
